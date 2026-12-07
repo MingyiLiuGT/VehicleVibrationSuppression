@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    [
+      "nominal",
+      0.0,
+      0.0
+    ],
+    [
+      "reference_minus005",
+      -0.05,
+      0.0
+    ],
+    [
+      "reference_plus005",
+      0.05,
+      0.0
+    ],
+    [
+      "reference_minus02",
+      -0.2,
+      0.0
+    ],
+    [
+      "reference_plus02",
+      0.2,
+      0.0
+    ],
+    [
+      "mass_minus2",
+      0.0,
+      -2.0
+    ],
+    [
+      "mass_plus2",
+      0.0,
+      2.0
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "measured",
+    "low",
+    "flat"
+  ],
+  "distinction": "Independent body-reference errors are added after stationary origin measurement, without changing mass. Mass errors are added without moving the origin. Same errors supplied to NN and MPC.",
+  "rationale": "0.05 mm is the body-position standard error from 100 independent 0.5 mm samples; 0.2 mm is a larger residual offset. These errors do not cancel against shared driving-sensor offsets."
+}

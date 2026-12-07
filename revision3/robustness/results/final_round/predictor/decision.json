@@ -1,0 +1,184 @@
+{
+  "selected": "prior",
+  "preview_handling": "Timestamp alignment of the received finite vector",
+  "rationale": "Full current correction suppresses road-input errors but destabilizes local modes under reduced damping and raises noise-driven acceleration. Partial correction offers modest input-error improvements with less damping margin. Retain the existing predictor and correct the independently known timing offset at the input; no state, gain or learned-weight change.",
+  "local_scope": "Unsaturated equilibrium linearization; nominal, individual parameter perturbations and a combined corner. The combined corner is not uniformly stable and is not claimed as a robust operating envelope.",
+  "methods": {
+    "prior": {
+      "single_parameter_max": 0.9988474452245959,
+      "combined_max": 1.0036283940385795,
+      "development": {
+        "exact": 0.10444722304918544,
+        "reference": 0.10469997421269976,
+        "road_plus": 0.1083104848358906,
+        "road_minus": 0.10507636775369437,
+        "road_noise": 0.19103048982108156,
+        "road_lag": 0.20020129358095523,
+        "road_lead": 0.1691340582536351,
+        "common_lag": 0.20081686130167897,
+        "common_lead": 0.1808553682361761,
+        "velocity_high": 0.11245038446705721,
+        "spring_minus": 0.10031011854296623,
+        "spring_plus": 0.11370412850186624,
+        "damping_minus": 0.08867863343660048,
+        "damping_plus": 0.14883164412525468,
+        "tire_minus": 0.10978186866694051,
+        "tire_plus": 0.10358615695720556,
+        "mass_minus": 0.10446492867999262,
+        "mass_plus": 0.10443233777979725,
+        "velocity_lag": 0.12326118522113128
+      }
+    },
+    "current0": {
+      "single_parameter_max": 1.0099938531665644,
+      "combined_max": 1.0125735015510406,
+      "development": {
+        "exact": 0.10592074086607735,
+        "reference": 0.10613514370858439,
+        "road_plus": 0.10559758799826505,
+        "road_minus": 0.10678159562561458,
+        "road_noise": 0.11709029980979957,
+        "road_lag": 0.11624846505532567,
+        "road_lead": 0.11353675749808964,
+        "common_lag": 0.12544456880614874,
+        "common_lead": 0.12013565423985964,
+        "velocity_high": 0.1206783289802252,
+        "spring_minus": 0.1013819692335686,
+        "spring_plus": 0.11535054748127346,
+        "damping_minus": 0.18234597819201942,
+        "damping_plus": 0.154655693202045,
+        "tire_minus": 0.10959140513773571,
+        "tire_plus": 0.10359352970512929,
+        "mass_minus": 0.1059408028280104,
+        "mass_plus": 0.10590322478326586,
+        "velocity_lag": 0.1362645238011278
+      }
+    },
+    "current05": {
+      "single_parameter_max": 1.0124752905189287,
+      "combined_max": 1.0144702183895349,
+      "development": {
+        "exact": 0.10651620674380216,
+        "reference": 0.10692456312025737,
+        "road_plus": 0.10650952920752302,
+        "road_minus": 0.10653725580547294,
+        "road_noise": 0.10649222582443918,
+        "road_lag": 0.10654050800735407,
+        "road_lead": 0.10653083001366762,
+        "common_lag": 0.11679401807693476,
+        "common_lead": 0.12014080084395393,
+        "velocity_high": 0.12425000094482375,
+        "spring_minus": 0.1033190836336991,
+        "spring_plus": 0.11565037334314128,
+        "damping_minus": 0.192648225372458,
+        "damping_plus": 0.15695143474537168,
+        "tire_minus": 0.11013333287283711,
+        "tire_plus": 0.10411119621305831,
+        "mass_minus": 0.1065340210124313,
+        "mass_plus": 0.10650014237392662,
+        "velocity_lag": 0.14727166851233378
+      }
+    },
+    "current2": {
+      "single_parameter_max": 1.0125065678372798,
+      "combined_max": 1.0144952178916133,
+      "development": {
+        "exact": 0.10651389281821858,
+        "reference": 0.10693231936501066,
+        "road_plus": 0.10654839640523099,
+        "road_minus": 0.10644943987106889,
+        "road_noise": 0.10650173194647798,
+        "road_lag": 0.10652205033312259,
+        "road_lead": 0.10650909380384754,
+        "common_lag": 0.11694387231078684,
+        "common_lead": 0.12069834524937459,
+        "velocity_high": 0.12428984020169435,
+        "spring_minus": 0.10430454409387244,
+        "spring_plus": 0.11563217119124888,
+        "damping_minus": 0.19271049927057923,
+        "damping_plus": 0.15709271558740104,
+        "tire_minus": 0.11013101764570796,
+        "tire_plus": 0.10410729268308208,
+        "mass_minus": 0.10653200360874104,
+        "mass_plus": 0.10649735452169659,
+        "velocity_lag": 0.14743488528901447
+      }
+    },
+    "partial10": {
+      "single_parameter_max": 0.9988286052428466,
+      "combined_max": 1.0046891415418933,
+      "development": {
+        "exact": 0.1043222767054834,
+        "reference": 0.10457604872857225,
+        "road_plus": 0.10766079980714423,
+        "road_minus": 0.10495943703625313,
+        "road_noise": 0.18131511612188547,
+        "road_lag": 0.18664587046538242,
+        "road_lead": 0.16062623388021152,
+        "common_lag": 0.18904788115352408,
+        "common_lead": 0.17187042812382364,
+        "velocity_high": 0.11169639205982088,
+        "spring_minus": 0.10009257500138899,
+        "spring_plus": 0.11360124558476911,
+        "damping_minus": 0.08962991439864017,
+        "damping_plus": 0.14918793751198461,
+        "tire_minus": 0.10941380396018918,
+        "tire_plus": 0.10324916822258563,
+        "mass_minus": 0.10433986587405417,
+        "mass_plus": 0.10430748852249268,
+        "velocity_lag": 0.12274282782434723
+      }
+    },
+    "partial15": {
+      "single_parameter_max": 0.9992112526676279,
+      "combined_max": 1.0052186835529173,
+      "development": {
+        "exact": 0.10429124090291086,
+        "reference": 0.10454510573811844,
+        "road_plus": 0.1073574385816138,
+        "road_minus": 0.10492266269595382,
+        "road_noise": 0.17651814323087428,
+        "road_lag": 0.180048379638301,
+        "road_lead": 0.15648240974790587,
+        "common_lag": 0.1833792010315225,
+        "common_lead": 0.1674004923587247,
+        "velocity_high": 0.11149518084967706,
+        "spring_minus": 0.1000198828857805,
+        "spring_plus": 0.11358201344559826,
+        "damping_minus": 0.09027324597518518,
+        "damping_plus": 0.14940452049610356,
+        "tire_minus": 0.1092632069698994,
+        "tire_plus": 0.10311329315756587,
+        "mass_minus": 0.10430873622214179,
+        "mass_plus": 0.10427658524593367,
+        "velocity_lag": 0.12269394621590216
+      }
+    }
+  },
+  "exact_confirmation_corner": [
+    {
+      "mass": 255,
+      "mass_error": 2,
+      "kind": "MPC",
+      "radius": 1.0033860528984413
+    },
+    {
+      "mass": 255,
+      "mass_error": 2,
+      "kind": "NN",
+      "radius": 1.003513640460864
+    },
+    {
+      "mass": 345,
+      "mass_error": 2,
+      "kind": "MPC",
+      "radius": 1.0027461773273527
+    },
+    {
+      "mass": 345,
+      "mass_error": 2,
+      "kind": "NN",
+      "radius": 1.0028637022152382
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "policy_sha256": "e765442b6a4f3ca87c67f5a88bfdfccc925904088a31bcf7d42f30679daac338",
+  "families": [
+    "sine",
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "switch_masses": [
+    200,
+    420
+  ],
+  "constant_masses": [
+    200,
+    300,
+    420
+  ],
+  "modes": [
+    "fixed",
+    "adaptive",
+    "oracle",
+    "reference_only",
+    "adaptive_reference_only"
+  ],
+  "interpretations": [
+    "inertial",
+    "payload"
+  ],
+  "sensor_noise_std": 0.05,
+  "selection": "All cases retained. Existing sinusoidal ranges are labeled focused; broader families use the full existing sets. No model retraining or estimator tuning.",
+  "coordinates": "Fixed 300 kg equilibrium; upward positive. Payload gravity -(m-300)g. Load transfer has body velocity, no impact.",
+  "controller": "Same final frozen NN. Payload reference e(clipped estimate) is subtracted from nominal state; road unchanged. Reference-only controls change equilibrium reference but hold output interpolation at 300 kg.",
+  "windows": "Sine/multisine/low/flat switch 4\u201320 s of 24 s; bump 0.5\u20135 s of 6 s; measured 2\u20136 s of 8 s; constant measured excludes 2 s run-in, others full duration."
+}

@@ -1,0 +1,212 @@
+{
+  "cases": [
+    [
+      "exact",
+      {
+        "velocity_sd": 0.0
+      }
+    ],
+    [
+      "noise_1",
+      {}
+    ],
+    [
+      "noise_5",
+      {
+        "velocity_sd": 0.005
+      }
+    ],
+    [
+      "reference_plus",
+      {
+        "error_mm": 0.2
+      }
+    ],
+    [
+      "reference_minus",
+      {
+        "error_mm": -0.2
+      }
+    ],
+    [
+      "road_plus",
+      {
+        "road_bias": 0.0005
+      }
+    ],
+    [
+      "road_minus",
+      {
+        "road_bias": -0.0005
+      }
+    ],
+    [
+      "road_noise_01",
+      {
+        "road_noise": 0.0001
+      }
+    ],
+    [
+      "road_noise_05",
+      {
+        "road_noise": 0.0005
+      }
+    ],
+    [
+      "road_lag10",
+      {
+        "road_shift": -1
+      }
+    ],
+    [
+      "road_lag20",
+      {
+        "road_shift": -2
+      }
+    ],
+    [
+      "road_lead20",
+      {
+        "road_shift": 2
+      }
+    ],
+    [
+      "common_lag20",
+      {
+        "road_shift": -2,
+        "preview_shift": -2
+      }
+    ],
+    [
+      "aligned_lag20",
+      {
+        "road_shift": -2,
+        "preview_shift": -2,
+        "aligned": true
+      }
+    ],
+    [
+      "common_lead20",
+      {
+        "road_shift": 2,
+        "preview_shift": 2
+      }
+    ],
+    [
+      "aligned_lead20",
+      {
+        "road_shift": 2,
+        "preview_shift": 2,
+        "aligned": true
+      }
+    ],
+    [
+      "velocity_lag10",
+      {
+        "velocity_shift": -1
+      }
+    ],
+    [
+      "velocity_bias_plus",
+      {
+        "velocity_bias": 0.001
+      }
+    ],
+    [
+      "velocity_bias_minus",
+      {
+        "velocity_bias": -0.001
+      }
+    ],
+    [
+      "speed_plus2",
+      {
+        "speed_error": 0.02
+      }
+    ],
+    [
+      "speed_minus2",
+      {
+        "speed_error": -0.02
+      }
+    ],
+    [
+      "spring_minus",
+      {
+        "ks": 0.9
+      }
+    ],
+    [
+      "spring_plus",
+      {
+        "ks": 1.1
+      }
+    ],
+    [
+      "damping_minus",
+      {
+        "cs": 0.8
+      }
+    ],
+    [
+      "damping_plus",
+      {
+        "cs": 1.2
+      }
+    ],
+    [
+      "tire_minus",
+      {
+        "kt": 0.9
+      }
+    ],
+    [
+      "tire_plus",
+      {
+        "kt": 1.1
+      }
+    ],
+    [
+      "mass_minus",
+      {
+        "mass_error": -2
+      }
+    ],
+    [
+      "mass_plus",
+      {
+        "mass_error": 2
+      }
+    ],
+    [
+      "combined",
+      {
+        "ks": 0.9,
+        "cs": 0.8,
+        "kt": 0.9,
+        "mass_error": 2
+      }
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "methods": [
+    "NN",
+    "MPC"
+  ],
+  "predictor": "prior",
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "selection": "Predictor and policy frozen before this confirmation. All original roads retained.",
+  "alignment": "The supplied 30 elevations, their timestamps and two previously received frames are used. Leading gaps use cached elevations (the parked height at startup); linear extrapolation covers at most two missing far-horizon samples for lagging frames. No true future samples or fitted delay are supplied.",
+  "noise": "Identical independent body/wheel velocity noise for NN/MPC, default SD 0.001 m/s. Current road noise affects the predictor input only. Speed error rescales the preview sampling distance. Body velocity bias and measurement delay tested separately.",
+  "limitations": "Single-parameter tests do not imply a joint uncertainty guarantee; a combined corner is also retained."
+}

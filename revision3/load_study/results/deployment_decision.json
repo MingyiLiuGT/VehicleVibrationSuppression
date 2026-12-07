@@ -1,0 +1,49 @@
+{
+  "accepted": true,
+  "policy_path": "revision3/load_study/results/wheelhop/policy_final.npz",
+  "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "baseline_validation": {
+    "original_validation": {
+      "action_rmse_N": 2.7789871051992825,
+      "difference_rmse_N": 1.007764200403043
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.9459172929989926,
+      "difference_rmse_N": 0.28050195392769595
+    },
+    "wheelhop_validation": {
+      "action_rmse_N": 0.7718913961284832,
+      "difference_rmse_N": 0.07609226463640575
+    }
+  },
+  "candidate_validation": {
+    "name": "final",
+    "weight": 25,
+    "seconds": 21.02814370894339,
+    "initial_sha256": "e765442b6a4f3ca87c67f5a88bfdfccc925904088a31bcf7d42f30679daac338",
+    "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+    "original_validation": {
+      "action_rmse_N": 2.76657182162767,
+      "difference_rmse_N": 1.0181442666565688
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.9345426978970347,
+      "difference_rmse_N": 0.2783464008188642
+    },
+    "wheelhop_validation": {
+      "action_rmse_N": 0.5388366146576666,
+      "difference_rmse_N": 0.0645055064805831
+    }
+  },
+  "action_rmse_ratios": {
+    "original_validation": 0.9955324429003702,
+    "expanded_validation": 0.9879750637966506,
+    "wheelhop_validation": 0.6980730933914645
+  },
+  "development_cost": {
+    "previous": 0.05587857826363767,
+    "candidate": 0.0558538045307619
+  },
+  "criterion": "No measured roads. Final 300-epoch checkpoint. Require at least 10% new synthetic validation action-RMSE improvement, no more than 5% deterioration on either original validation split, and no more than 1% higher mean cost on the earlier 36000-series development roads.",
+  "final_test_used": false
+}

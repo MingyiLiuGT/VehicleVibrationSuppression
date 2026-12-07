@@ -1,0 +1,306 @@
+[
+  {
+    "condition": "exact",
+    "method": "partial10",
+    "acc_rms": 0.1043222767054834,
+    "stage_cost": 0.03042772988530309,
+    "force_rms": 145.05650324857288,
+    "contact_min": 0.5790391572718359
+  },
+  {
+    "condition": "exact",
+    "method": "partial15",
+    "acc_rms": 0.10429124090291086,
+    "stage_cost": 0.030435371091642606,
+    "force_rms": 144.42940526336037,
+    "contact_min": 0.5790192608563419
+  },
+  {
+    "condition": "reference",
+    "method": "partial10",
+    "acc_rms": 0.10457604872857225,
+    "stage_cost": 0.030504755384509176,
+    "force_rms": 145.23810730619897,
+    "contact_min": 0.579027114206642
+  },
+  {
+    "condition": "reference",
+    "method": "partial15",
+    "acc_rms": 0.10454510573811844,
+    "stage_cost": 0.03051165858879485,
+    "force_rms": 144.64136909206783,
+    "contact_min": 0.5790072616090981
+  },
+  {
+    "condition": "road_plus",
+    "method": "partial10",
+    "acc_rms": 0.10766079980714423,
+    "stage_cost": 0.030944065846102896,
+    "force_rms": 152.88159979505525,
+    "contact_min": 0.5766108483366682
+  },
+  {
+    "condition": "road_plus",
+    "method": "partial15",
+    "acc_rms": 0.1073574385816138,
+    "stage_cost": 0.03089044617879025,
+    "force_rms": 151.78454113806538,
+    "contact_min": 0.5766026401740827
+  },
+  {
+    "condition": "road_minus",
+    "method": "partial10",
+    "acc_rms": 0.10495943703625313,
+    "stage_cost": 0.030029522960674293,
+    "force_rms": 152.70835525595402,
+    "contact_min": 0.5811571931369743
+  },
+  {
+    "condition": "road_minus",
+    "method": "partial15",
+    "acc_rms": 0.10492266269595382,
+    "stage_cost": 0.030075704543821018,
+    "force_rms": 151.19035796290854,
+    "contact_min": 0.5811309624657739
+  },
+  {
+    "condition": "road_noise",
+    "method": "partial10",
+    "acc_rms": 0.18131511612188547,
+    "stage_cost": 0.043445654420316185,
+    "force_rms": 166.75357280557267,
+    "contact_min": 0.5722719916736811
+  },
+  {
+    "condition": "road_noise",
+    "method": "partial15",
+    "acc_rms": 0.17651814323087428,
+    "stage_cost": 0.042073530415085665,
+    "force_rms": 164.91203105362564,
+    "contact_min": 0.5726671817493676
+  },
+  {
+    "condition": "road_lag",
+    "method": "partial10",
+    "acc_rms": 0.18664587046538242,
+    "stage_cost": 0.09456108558782612,
+    "force_rms": 126.10353462537225,
+    "contact_min": 0.5168834904878374
+  },
+  {
+    "condition": "road_lag",
+    "method": "partial15",
+    "acc_rms": 0.180048379638301,
+    "stage_cost": 0.08783662206873331,
+    "force_rms": 126.41606523803144,
+    "contact_min": 0.5234811330323732
+  },
+  {
+    "condition": "road_lead",
+    "method": "partial10",
+    "acc_rms": 0.16062623388021152,
+    "stage_cost": 0.0659090648101298,
+    "force_rms": 150.8639082204953,
+    "contact_min": 0.6282832449873614
+  },
+  {
+    "condition": "road_lead",
+    "method": "partial15",
+    "acc_rms": 0.15648240974790587,
+    "stage_cost": 0.0626539672631055,
+    "force_rms": 149.76358305818843,
+    "contact_min": 0.631289085946344
+  },
+  {
+    "condition": "common_lag",
+    "method": "partial10",
+    "acc_rms": 0.18904788115352408,
+    "stage_cost": 0.09619513096341917,
+    "force_rms": 128.57158092435245,
+    "contact_min": 0.4270439308072893
+  },
+  {
+    "condition": "common_lag",
+    "method": "partial15",
+    "acc_rms": 0.1833792010315225,
+    "stage_cost": 0.09041343896739498,
+    "force_rms": 129.47555484064412,
+    "contact_min": 0.43133780297849855
+  },
+  {
+    "condition": "common_lead",
+    "method": "partial10",
+    "acc_rms": 0.17187042812382364,
+    "stage_cost": 0.07688045076926728,
+    "force_rms": 150.749220978633,
+    "contact_min": 0.6222871346936318
+  },
+  {
+    "condition": "common_lead",
+    "method": "partial15",
+    "acc_rms": 0.1674004923587247,
+    "stage_cost": 0.07302386685138054,
+    "force_rms": 149.46648162397932,
+    "contact_min": 0.6245915088446776
+  },
+  {
+    "condition": "velocity_high",
+    "method": "partial10",
+    "acc_rms": 0.11169639205982088,
+    "stage_cost": 0.030486341583993833,
+    "force_rms": 166.29475722779756,
+    "contact_min": 0.5793675672163587
+  },
+  {
+    "condition": "velocity_high",
+    "method": "partial15",
+    "acc_rms": 0.11149518084967706,
+    "stage_cost": 0.030500404220122075,
+    "force_rms": 162.81728842983097,
+    "contact_min": 0.5792737143920103
+  },
+  {
+    "condition": "spring_minus",
+    "method": "partial10",
+    "acc_rms": 0.10009257500138899,
+    "stage_cost": 0.027718790690289673,
+    "force_rms": 153.5674080824161,
+    "contact_min": 0.5680721258713701
+  },
+  {
+    "condition": "spring_minus",
+    "method": "partial15",
+    "acc_rms": 0.1000198828857805,
+    "stage_cost": 0.02771585562137257,
+    "force_rms": 152.62194046207776,
+    "contact_min": 0.5679913248746166
+  },
+  {
+    "condition": "spring_plus",
+    "method": "partial10",
+    "acc_rms": 0.11360124558476911,
+    "stage_cost": 0.035515041112232526,
+    "force_rms": 141.22058706161354,
+    "contact_min": 0.5899162327634986
+  },
+  {
+    "condition": "spring_plus",
+    "method": "partial15",
+    "acc_rms": 0.11358201344559826,
+    "stage_cost": 0.03552835846128715,
+    "force_rms": 140.7347822457059,
+    "contact_min": 0.5899352724042897
+  },
+  {
+    "condition": "damping_minus",
+    "method": "partial10",
+    "acc_rms": 0.08962991439864017,
+    "stage_cost": 0.020075597540354817,
+    "force_rms": 145.66587394038777,
+    "contact_min": 0.6291759970279672
+  },
+  {
+    "condition": "damping_minus",
+    "method": "partial15",
+    "acc_rms": 0.09027324597518518,
+    "stage_cost": 0.02024954821614007,
+    "force_rms": 145.40566485715092,
+    "contact_min": 0.6301141748740996
+  },
+  {
+    "condition": "damping_plus",
+    "method": "partial10",
+    "acc_rms": 0.14918793751198461,
+    "stage_cost": 0.06250536052889538,
+    "force_rms": 144.76878609452328,
+    "contact_min": 0.527940412721627
+  },
+  {
+    "condition": "damping_plus",
+    "method": "partial15",
+    "acc_rms": 0.14940452049610356,
+    "stage_cost": 0.06265508278948527,
+    "force_rms": 144.09609528885548,
+    "contact_min": 0.5272852860155025
+  },
+  {
+    "condition": "tire_minus",
+    "method": "partial10",
+    "acc_rms": 0.10941380396018918,
+    "stage_cost": 0.032986621190282686,
+    "force_rms": 145.57456782610282,
+    "contact_min": 0.5912618745788363
+  },
+  {
+    "condition": "tire_minus",
+    "method": "partial15",
+    "acc_rms": 0.1092632069698994,
+    "stage_cost": 0.032976538841382304,
+    "force_rms": 144.96410697317106,
+    "contact_min": 0.5909704102482746
+  },
+  {
+    "condition": "tire_plus",
+    "method": "partial10",
+    "acc_rms": 0.10324916822258563,
+    "stage_cost": 0.02878125942297739,
+    "force_rms": 145.15184756544488,
+    "contact_min": 0.5717701335812599
+  },
+  {
+    "condition": "tire_plus",
+    "method": "partial15",
+    "acc_rms": 0.10311329315756587,
+    "stage_cost": 0.028780001418694173,
+    "force_rms": 144.54733263511596,
+    "contact_min": 0.5720519426600674
+  },
+  {
+    "condition": "mass_minus",
+    "method": "partial10",
+    "acc_rms": 0.10433986587405417,
+    "stage_cost": 0.030435960022571467,
+    "force_rms": 145.00652381560994,
+    "contact_min": 0.578959096548527
+  },
+  {
+    "condition": "mass_minus",
+    "method": "partial15",
+    "acc_rms": 0.10430873622214179,
+    "stage_cost": 0.030443627397556385,
+    "force_rms": 144.3749770507432,
+    "contact_min": 0.5789418408643965
+  },
+  {
+    "condition": "mass_plus",
+    "method": "partial10",
+    "acc_rms": 0.10430748852249268,
+    "stage_cost": 0.030420867697221753,
+    "force_rms": 145.10584756068442,
+    "contact_min": 0.579119657345315
+  },
+  {
+    "condition": "mass_plus",
+    "method": "partial15",
+    "acc_rms": 0.10427658524593367,
+    "stage_cost": 0.03042849766983404,
+    "force_rms": 144.48308209041187,
+    "contact_min": 0.5790972581571138
+  },
+  {
+    "condition": "velocity_lag",
+    "method": "partial10",
+    "acc_rms": 0.12274282782434723,
+    "stage_cost": 0.03532936610825384,
+    "force_rms": 148.14585033680288,
+    "contact_min": 0.5632638028919079
+  },
+  {
+    "condition": "velocity_lag",
+    "method": "partial15",
+    "acc_rms": 0.12269394621590216,
+    "stage_cost": 0.035402344105518554,
+    "force_rms": 147.21679400941136,
+    "contact_min": 0.5613103143205989
+  }
+]

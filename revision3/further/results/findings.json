@@ -1,0 +1,1587 @@
+{
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "primary_masses": [
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0,
+    360.0
+  ],
+  "counts": {
+    "parked": 3060,
+    "uniform": 200,
+    "fair": 816,
+    "reference": 1120
+  },
+  "uniform": [
+    {
+      "group": "in_domain",
+      "passive": 1.6273977948421954,
+      "FFPD": 0.23844279062199314,
+      "MPC_no_preview": 0.236096057984748,
+      "MPC": 0.20905033426873215,
+      "NN": 0.2091315856826899
+    },
+    {
+      "group": "unseen_sine",
+      "passive": 2.3126368825618164,
+      "FFPD": 0.9839206567622599,
+      "MPC_no_preview": 0.9259202152449806,
+      "MPC": 0.9074383200136327,
+      "NN": 0.9072791695917375
+    },
+    {
+      "group": "unseen_mass",
+      "passive": 1.0748779730971847,
+      "FFPD": 0.24775690473997053,
+      "MPC_no_preview": 0.29036665950707075,
+      "MPC": 0.2137155486792786,
+      "NN": 0.2137742810171242
+    },
+    {
+      "group": "bump",
+      "passive": 0.5863912490041272,
+      "FFPD": 0.2985544326525554,
+      "MPC_no_preview": 0.2586409864494409,
+      "MPC": 0.21887375394874292,
+      "NN": 0.22027006863451387
+    },
+    {
+      "group": "preview_delay",
+      "passive": 1.181242407459139,
+      "FFPD": 0.22113577626375563,
+      "MPC_no_preview": 0.26169657890744025,
+      "MPC": 0.23384606033820732,
+      "NN": 0.23417531220532756
+    }
+  ],
+  "parked": [
+    {
+      "family": "sine",
+      "fixed": 0.21153200324492583,
+      "calibrated": 0.2114375124231446,
+      "continuous": 0.21250671843217042,
+      "true": 0.2114375867517755,
+      "mpc_calibrated": 0.2113233940999046,
+      "cost_ratio": 0.9996978057315702
+    },
+    {
+      "family": "multisine",
+      "fixed": 0.2813376375390376,
+      "calibrated": 0.28144129869218926,
+      "continuous": 0.2823102023787712,
+      "true": 0.28144195155835683,
+      "mpc_calibrated": 0.28112863573797436,
+      "cost_ratio": 1.002078491995524
+    },
+    {
+      "family": "bump",
+      "fixed": 0.2223585005308562,
+      "calibrated": 0.2223787176785028,
+      "continuous": 0.2228536948764918,
+      "true": 0.22237889199151478,
+      "mpc_calibrated": 0.22088785915244685,
+      "cost_ratio": 1.0090924559612617
+    },
+    {
+      "family": "measured",
+      "fixed": 0.015726943043877006,
+      "calibrated": 0.015735616843627013,
+      "continuous": 0.017682031510596878,
+      "true": 0.01573512806483118,
+      "mpc_calibrated": 0.012247257041205658,
+      "cost_ratio": 1.083267006418712
+    },
+    {
+      "family": "low",
+      "fixed": 6.670093836338586e-05,
+      "calibrated": 6.58771060488933e-05,
+      "continuous": 0.0065961813030557025,
+      "true": 6.588084776934943e-05,
+      "mpc_calibrated": 5.7417297640475854e-05,
+      "cost_ratio": 1.0028673207139291
+    },
+    {
+      "family": "flat",
+      "fixed": 1.5337637563525295e-16,
+      "calibrated": 1.489723055012482e-16,
+      "continuous": 0.006595278348886641,
+      "true": 1.3431945754339643e-16,
+      "mpc_calibrated": 1.5135875991638016e-16,
+      "cost_ratio": 6.342870150353848e-07
+    }
+  ],
+  "by_mass": [
+    {
+      "family": "sine",
+      "mass": 240.0,
+      "fixed": 0.25362203204951606,
+      "calibrated": 0.25237190367218365,
+      "continuous": 0.253441385454162,
+      "true": 0.2523733981422026,
+      "mpc_calibrated": 0.2521338848169479,
+      "cost_ratio": 1.0003899878858171,
+      "rms_gain_pct": 0.49291000755341907,
+      "cal_vs_true_pct": -0.0005921662227319597
+    },
+    {
+      "family": "sine",
+      "mass": 255.0,
+      "fixed": 0.2411618859376695,
+      "calibrated": 0.24033038380883548,
+      "continuous": 0.24140176772820388,
+      "true": 0.240331183075834,
+      "mpc_calibrated": 0.24015783147101324,
+      "cost_ratio": 1.0000061452467792,
+      "rms_gain_pct": 0.34479002583721713,
+      "cal_vs_true_pct": -0.00033256899429399793
+    },
+    {
+      "family": "sine",
+      "mass": 270.0,
+      "fixed": 0.2296496584454722,
+      "calibrated": 0.22915685573979735,
+      "continuous": 0.23022887890085345,
+      "true": 0.229157238160836,
+      "mpc_calibrated": 0.22901268677967218,
+      "cost_ratio": 0.9997993200151017,
+      "rms_gain_pct": 0.21458891296015106,
+      "cal_vs_true_pct": -0.00016688150097759777
+    },
+    {
+      "family": "sine",
+      "mass": 285.0,
+      "fixed": 0.2189983936373978,
+      "calibrated": 0.21875980249869875,
+      "continuous": 0.2198293891774023,
+      "true": 0.21875980049769006,
+      "mpc_calibrated": 0.21865748629041828,
+      "cost_ratio": 0.9995259802758432,
+      "rms_gain_pct": 0.10894652455491395,
+      "cal_vs_true_pct": 9.147058497602903e-07
+    },
+    {
+      "family": "sine",
+      "mass": 300.0,
+      "fixed": 0.2091315856826899,
+      "calibrated": 0.2091318378695335,
+      "continuous": 0.2101982317132477,
+      "true": 0.2091315856826899,
+      "mpc_calibrated": 0.20905061747919898,
+      "cost_ratio": 0.9993851698130335,
+      "rms_gain_pct": -0.00012058763995466848,
+      "cal_vs_true_pct": 0.00012058763995466848
+    },
+    {
+      "family": "sine",
+      "mass": 315.0,
+      "fixed": 0.19997788279584094,
+      "calibrated": 0.20018618255690254,
+      "continuous": 0.20125260745665574,
+      "true": 0.20018572452818656,
+      "mpc_calibrated": 0.20012493018959815,
+      "cost_ratio": 0.9992558240105006,
+      "rms_gain_pct": -0.10416139932547075,
+      "cal_vs_true_pct": 0.00022880188737847834
+    },
+    {
+      "family": "sine",
+      "mass": 330.0,
+      "fixed": 0.19147592413525033,
+      "calibrated": 0.1918940139050525,
+      "continuous": 0.1929614528467396,
+      "true": 0.19189361755492318,
+      "mpc_calibrated": 0.19181969886697145,
+      "cost_ratio": 0.9993786010881663,
+      "rms_gain_pct": -0.2183510912352909,
+      "cal_vs_true_pct": 0.00020654680149254884
+    },
+    {
+      "family": "sine",
+      "mass": 345.0,
+      "fixed": 0.18356745923202678,
+      "calibrated": 0.18415139609793285,
+      "continuous": 0.18522103007756074,
+      "true": 0.18415086124994093,
+      "mpc_calibrated": 0.18408315023349808,
+      "cost_ratio": 0.9993648938063358,
+      "rms_gain_pct": -0.3181047819417645,
+      "cal_vs_true_pct": 0.0002904401251739089
+    },
+    {
+      "family": "sine",
+      "mass": 360.0,
+      "fixed": 0.1762032072884687,
+      "calibrated": 0.1769552356593648,
+      "continuous": 0.1780257225347085,
+      "true": 0.17695487187367637,
+      "mpc_calibrated": 0.17687026077182313,
+      "cost_ratio": 0.9995471367457064,
+      "rms_gain_pct": -0.42679607395848035,
+      "cal_vs_true_pct": 0.0002055810527182893
+    },
+    {
+      "family": "multisine",
+      "mass": 240.0,
+      "fixed": 0.330078759314448,
+      "calibrated": 0.3315617747813025,
+      "continuous": 0.33238701738257864,
+      "true": 0.33156332269162186,
+      "mpc_calibrated": 0.3311943507414109,
+      "cost_ratio": 1.002312501986735,
+      "rms_gain_pct": -0.4492913963729753,
+      "cal_vs_true_pct": -0.00046685209534039587
+    },
+    {
+      "family": "multisine",
+      "mass": 255.0,
+      "fixed": 0.3150441074511146,
+      "calibrated": 0.31617574017892497,
+      "continuous": 0.31705220134194406,
+      "true": 0.3161771467366661,
+      "mpc_calibrated": 0.3158302366626459,
+      "cost_ratio": 1.002261181688631,
+      "rms_gain_pct": -0.35919818877614035,
+      "cal_vs_true_pct": -0.00044486382258491423
+    },
+    {
+      "family": "multisine",
+      "mass": 270.0,
+      "fixed": 0.3014970199992865,
+      "calibrated": 0.3022438036551168,
+      "continuous": 0.3031692206328921,
+      "true": 0.3022448408314184,
+      "mpc_calibrated": 0.30198187096350754,
+      "cost_ratio": 1.0020606693813379,
+      "rms_gain_pct": -0.24769188625216754,
+      "cal_vs_true_pct": -0.00034315765281977737
+    },
+    {
+      "family": "multisine",
+      "mass": 285.0,
+      "fixed": 0.2892289427635444,
+      "calibrated": 0.28959880109176594,
+      "continuous": 0.29054319082666286,
+      "true": 0.28959958693330307,
+      "mpc_calibrated": 0.2893373236663304,
+      "cost_ratio": 1.0019614810856408,
+      "rms_gain_pct": -0.12787735718549265,
+      "cal_vs_true_pct": -0.0002713545089765262
+    },
+    {
+      "family": "multisine",
+      "mass": 300.0,
+      "fixed": 0.27801837408347,
+      "calibrated": 0.27801804451677975,
+      "continuous": 0.27893431614118613,
+      "true": 0.27801837408347,
+      "mpc_calibrated": 0.27770794647717745,
+      "cost_ratio": 1.0019682645831043,
+      "rms_gain_pct": 0.00011854133431211726,
+      "cal_vs_true_pct": -0.00011854133431211726
+    },
+    {
+      "family": "multisine",
+      "mass": 315.0,
+      "fixed": 0.2677777479335362,
+      "calibrated": 0.2674965946664544,
+      "continuous": 0.26838087300258257,
+      "true": 0.2674968324513395,
+      "mpc_calibrated": 0.2671642029113231,
+      "cost_ratio": 1.0020130169389008,
+      "rms_gain_pct": 0.1049950077074975,
+      "cal_vs_true_pct": -8.889259842100485e-05
+    },
+    {
+      "family": "multisine",
+      "mass": 330.0,
+      "fixed": 0.2584804320518013,
+      "calibrated": 0.25791291013316436,
+      "continuous": 0.25873336165575755,
+      "true": 0.25791310579522164,
+      "mpc_calibrated": 0.25758034566784505,
+      "cost_ratio": 1.0020398377408308,
+      "rms_gain_pct": 0.21956088286142453,
+      "cal_vs_true_pct": -7.586355748585059e-05
+    },
+    {
+      "family": "multisine",
+      "mass": 345.0,
+      "fixed": 0.24992485424635635,
+      "calibrated": 0.24908217979971833,
+      "continuous": 0.24988387804993353,
+      "true": 0.24908237074588735,
+      "mpc_calibrated": 0.24875916546413393,
+      "cost_ratio": 1.0020316675427916,
+      "rms_gain_pct": 0.3371711265688595,
+      "cal_vs_true_pct": -7.665984888592287e-05
+    },
+    {
+      "family": "multisine",
+      "mass": 360.0,
+      "fixed": 0.24198850000778085,
+      "calibrated": 0.24088183940647603,
+      "continuous": 0.24170776237540334,
+      "true": 0.24088198375628367,
+      "mpc_calibrated": 0.24060227908739487,
+      "cost_ratio": 1.0018152441129438,
+      "rms_gain_pct": 0.45731950124457876,
+      "cal_vs_true_pct": -5.9925530910949636e-05
+    },
+    {
+      "family": "bump",
+      "mass": 240.0,
+      "fixed": 0.26121961563112867,
+      "calibrated": 0.2610881659108498,
+      "continuous": 0.26178912784649594,
+      "true": 0.261088671644239,
+      "mpc_calibrated": 0.2592319923246029,
+      "cost_ratio": 1.0096152896116333,
+      "rms_gain_pct": 0.050321534989341686,
+      "cal_vs_true_pct": -0.00019370177418337876
+    },
+    {
+      "family": "bump",
+      "mass": 255.0,
+      "fixed": 0.24977253235681351,
+      "calibrated": 0.2497727116554701,
+      "continuous": 0.2503873980751098,
+      "true": 0.24977317944397545,
+      "mpc_calibrated": 0.24804583761477886,
+      "cost_ratio": 1.0094803808585777,
+      "rms_gain_pct": -7.178477749201118e-05,
+      "cal_vs_true_pct": -0.0001872853227835333
+    },
+    {
+      "family": "bump",
+      "mass": 270.0,
+      "fixed": 0.23918367061801205,
+      "calibrated": 0.2392474841724572,
+      "continuous": 0.239795495610361,
+      "true": 0.2392479367640083,
+      "mpc_calibrated": 0.2376194762566254,
+      "cost_ratio": 1.0087368432287673,
+      "rms_gain_pct": -0.026679728712360847,
+      "cal_vs_true_pct": -0.00018917260362592484
+    },
+    {
+      "family": "bump",
+      "mass": 285.0,
+      "fixed": 0.22937762219702174,
+      "calibrated": 0.2294199797673689,
+      "continuous": 0.22992114863293395,
+      "true": 0.22942029360737579,
+      "mpc_calibrated": 0.227918414122723,
+      "cost_ratio": 1.0076075167036584,
+      "rms_gain_pct": -0.0184663045773352,
+      "cal_vs_true_pct": -0.00013679696855250982
+    },
+    {
+      "family": "bump",
+      "mass": 300.0,
+      "fixed": 0.22027006863451387,
+      "calibrated": 0.22027010703945255,
+      "continuous": 0.22073167451021494,
+      "true": 0.22027006863451387,
+      "mpc_calibrated": 0.2188734350958744,
+      "cost_ratio": 1.0076041568063356,
+      "rms_gain_pct": -1.743538689199309e-05,
+      "cal_vs_true_pct": 1.743538689199309e-05
+    },
+    {
+      "family": "bump",
+      "mass": 315.0,
+      "fixed": 0.21177476473308623,
+      "calibrated": 0.21179589113468783,
+      "continuous": 0.21221554619061744,
+      "true": 0.2117957986095576,
+      "mpc_calibrated": 0.2104215036421615,
+      "cost_ratio": 1.0082676135371007,
+      "rms_gain_pct": -0.00997588245616635,
+      "cal_vs_true_pct": 4.368600833047847e-05
+    },
+    {
+      "family": "bump",
+      "mass": 330.0,
+      "fixed": 0.20383265932693245,
+      "calibrated": 0.20388434381080295,
+      "continuous": 0.20426340810871646,
+      "true": 0.20388435333876734,
+      "mpc_calibrated": 0.2025341030786806,
+      "cost_ratio": 1.0101972443818854,
+      "rms_gain_pct": -0.025356331041924658,
+      "cal_vs_true_pct": -4.67322000617529e-06
+    },
+    {
+      "family": "bump",
+      "mass": 345.0,
+      "fixed": 0.1963888133800157,
+      "calibrated": 0.1964487313228651,
+      "continuous": 0.1967885256452495,
+      "true": 0.19644868491755527,
+      "mpc_calibrated": 0.19513914766761367,
+      "cost_ratio": 1.0104856033831737,
+      "rms_gain_pct": -0.030509855331454182,
+      "cal_vs_true_pct": 2.36221025680387e-05
+    },
+    {
+      "family": "bump",
+      "mass": 360.0,
+      "fixed": 0.18940675790018116,
+      "calibrated": 0.18948104429257073,
+      "continuous": 0.18979092926872726,
+      "true": 0.18948104096364055,
+      "mpc_calibrated": 0.18820682256896148,
+      "cost_ratio": 1.0104424274602972,
+      "rms_gain_pct": -0.03922056066696497,
+      "cal_vs_true_pct": 1.7568671620829537e-06
+    },
+    {
+      "family": "measured",
+      "mass": 240.0,
+      "fixed": 0.017479354597525615,
+      "calibrated": 0.01679981919947769,
+      "continuous": 0.018628318913188852,
+      "true": 0.016799328665628305,
+      "mpc_calibrated": 0.011949174493046099,
+      "cost_ratio": 1.1210107587645375,
+      "rms_gain_pct": 3.8876458181363387,
+      "cal_vs_true_pct": 0.0029199610243193946
+    },
+    {
+      "family": "measured",
+      "mass": 255.0,
+      "fixed": 0.016989695229708716,
+      "calibrated": 0.016446990660072807,
+      "continuous": 0.01831737841360301,
+      "true": 0.016446512216462043,
+      "mpc_calibrated": 0.012028342286629003,
+      "cost_ratio": 1.109395433956596,
+      "rms_gain_pct": 3.1943160974831324,
+      "cal_vs_true_pct": 0.002909088592567871
+    },
+    {
+      "family": "measured",
+      "mass": 270.0,
+      "fixed": 0.016514707140734358,
+      "calibrated": 0.016138401196307047,
+      "continuous": 0.01804136686905351,
+      "true": 0.01613789863707725,
+      "mpc_calibrated": 0.01210438551473418,
+      "cost_ratio": 1.0994158043537334,
+      "rms_gain_pct": 2.2786110660063326,
+      "cal_vs_true_pct": 0.0031141553252955153
+    },
+    {
+      "family": "measured",
+      "mass": 285.0,
+      "fixed": 0.01606284750322398,
+      "calibrated": 0.01587412829014415,
+      "continuous": 0.017808412474038134,
+      "true": 0.015873640226837692,
+      "mpc_calibrated": 0.01217995385924961,
+      "cost_ratio": 1.0906027401883385,
+      "rms_gain_pct": 1.1748801888454337,
+      "cal_vs_true_pct": 0.0030746778904060293
+    },
+    {
+      "family": "measured",
+      "mass": 300.0,
+      "fixed": 0.015638061801336027,
+      "calibrated": 0.015638558959611824,
+      "continuous": 0.01760080949898631,
+      "true": 0.015638061801336037,
+      "mpc_calibrated": 0.012253557465616733,
+      "cost_ratio": 1.0813368000887522,
+      "rms_gain_pct": -0.0031791553333984945,
+      "cal_vs_true_pct": 0.0031791553333319345
+    },
+    {
+      "family": "measured",
+      "mass": 315.0,
+      "fixed": 0.015240862656380883,
+      "calibrated": 0.015434009863130344,
+      "continuous": 0.01741629506838828,
+      "true": 0.015433535555514822,
+      "mpc_calibrated": 0.012325974959650376,
+      "cost_ratio": 1.0734600656827196,
+      "rms_gain_pct": -1.267298387920292,
+      "cal_vs_true_pct": 0.00307322721884307
+    },
+    {
+      "family": "measured",
+      "mass": 330.0,
+      "fixed": 0.014874329308053566,
+      "calibrated": 0.01524785491909452,
+      "continuous": 0.017248728010585728,
+      "true": 0.015247339687370227,
+      "mpc_calibrated": 0.012395889769493601,
+      "cost_ratio": 1.0660026583854698,
+      "rms_gain_pct": -2.5112097715808375,
+      "cal_vs_true_pct": 0.0033791581669742406
+    },
+    {
+      "family": "measured",
+      "mass": 345.0,
+      "fixed": 0.01452848871277315,
+      "calibrated": 0.015091892518452582,
+      "continuous": 0.01710436086882232,
+      "true": 0.015091423923390773,
+      "mpc_calibrated": 0.012461729557970494,
+      "cost_ratio": 1.05966971939571,
+      "rms_gain_pct": -3.8779243789073434,
+      "cal_vs_true_pct": 0.003105042070169128
+    },
+    {
+      "family": "measured",
+      "mass": 360.0,
+      "fixed": 0.014214140445156757,
+      "calibrated": 0.014948895986352162,
+      "continuous": 0.01697261347870577,
+      "true": 0.014948411869863473,
+      "mpc_calibrated": 0.01252630546446082,
+      "cost_ratio": 1.0534471291612149,
+      "rms_gain_pct": -5.169187289448522,
+      "cal_vs_true_pct": 0.003238581415225326
+    },
+    {
+      "family": "low",
+      "mass": 240.0,
+      "fixed": 8.144376210660295e-05,
+      "calibrated": 6.555733335395008e-05,
+      "continuous": 0.006493959260337204,
+      "true": 6.556176617040389e-05,
+      "mpc_calibrated": 5.416708361508611e-05,
+      "cost_ratio": 1.0039632546563249,
+      "rms_gain_pct": 19.506010456465507,
+      "cal_vs_true_pct": -0.006761282852386465
+    },
+    {
+      "family": "low",
+      "mass": 255.0,
+      "fixed": 7.679627670055067e-05,
+      "calibrated": 6.550023849691894e-05,
+      "continuous": 0.0065222993937850155,
+      "true": 6.550444628195147e-05,
+      "mpc_calibrated": 5.49986914381082e-05,
+      "cost_ratio": 1.003610416616583,
+      "rms_gain_pct": 14.709096181417774,
+      "cal_vs_true_pct": -0.006423663234122292
+    },
+    {
+      "family": "low",
+      "mass": 270.0,
+      "fixed": 7.266309357530875e-05,
+      "calibrated": 6.547650415086683e-05,
+      "continuous": 0.006549253542842147,
+      "true": 6.548041529507401e-05,
+      "mpc_calibrated": 5.5815109568741606e-05,
+      "cost_ratio": 1.0032910830296495,
+      "rms_gain_pct": 9.89028827542784,
+      "cal_vs_true_pct": -0.00597299847527967
+    },
+    {
+      "family": "low",
+      "mass": 285.0,
+      "fixed": 6.896153606683393e-05,
+      "calibrated": 6.55418409901088e-05,
+      "continuous": 0.006575197628497847,
+      "true": 6.55457542711899e-05,
+      "mpc_calibrated": 5.662208010194247e-05,
+      "cost_ratio": 1.0030162111715912,
+      "rms_gain_pct": 4.958844120599255,
+      "cal_vs_true_pct": -0.005970304445512837
+    },
+    {
+      "family": "low",
+      "mass": 300.0,
+      "fixed": 6.562605836435196e-05,
+      "calibrated": 6.562259126808537e-05,
+      "continuous": 0.006599993601197146,
+      "true": 6.562605836435196e-05,
+      "mpc_calibrated": 5.7424123794979636e-05,
+      "cost_ratio": 1.0027619381888362,
+      "rms_gain_pct": 0.005283109107884585,
+      "cal_vs_true_pct": -0.005283109107884585
+    },
+    {
+      "family": "low",
+      "mass": 315.0,
+      "fixed": 6.260396509564982e-05,
+      "calibrated": 6.583426814562272e-05,
+      "continuous": 0.006623780078848723,
+      "true": 6.583796244717408e-05,
+      "mpc_calibrated": 5.822480953115024e-05,
+      "cost_ratio": 1.0025563335657295,
+      "rms_gain_pct": -5.159901685200713,
+      "cal_vs_true_pct": -0.005611202737815089
+    },
+    {
+      "family": "low",
+      "mass": 330.0,
+      "fixed": 5.985236540425531e-05,
+      "calibrated": 6.604692492308506e-05,
+      "continuous": 0.006646204805906783,
+      "true": 6.605009754910793e-05,
+      "mpc_calibrated": 5.902695601303395e-05,
+      "cost_ratio": 1.002362504253274,
+      "rms_gain_pct": -10.349732173474527,
+      "cal_vs_true_pct": -0.004803363114660934
+    },
+    {
+      "family": "low",
+      "mass": 345.0,
+      "fixed": 5.7335963026809765e-05,
+      "calibrated": 6.645788878886526e-05,
+      "continuous": 0.0066675022124943525,
+      "true": 6.646156922705285e-05,
+      "mpc_calibrated": 5.9832785245072544e-05,
+      "cost_ratio": 1.0022178448660646,
+      "rms_gain_pct": -15.909605909628082,
+      "cal_vs_true_pct": -0.005537693783624282
+    },
+    {
+      "family": "low",
+      "mass": 360.0,
+      "fixed": 5.502542493010954e-05,
+      "calibrated": 6.685636432253656e-05,
+      "continuous": 0.006687441203592107,
+      "true": 6.68595603178388e-05,
+      "mpc_calibrated": 6.064403945616777e-05,
+      "cost_ratio": 1.002076592411438,
+      "rms_gain_pct": -21.50085966160928,
+      "cal_vs_true_pct": -0.00478016200981511
+    },
+    {
+      "family": "flat",
+      "mass": 240.0,
+      "fixed": 4.742869065073968e-16,
+      "calibrated": 4.440380394577004e-16,
+      "continuous": 0.006492957639925349,
+      "true": 4.866434908240944e-16,
+      "mpc_calibrated": 4.736951571734002e-16,
+      "cost_ratio": 2.0792876989507227e-06,
+      "rms_gain_pct": 6.377757141230424,
+      "cal_vs_true_pct": -8.754961726549523
+    },
+    {
+      "family": "flat",
+      "mass": 255.0,
+      "fixed": 2.5334669107894524e-17,
+      "calibrated": 6.885396380132291e-17,
+      "continuous": 0.006521366848759474,
+      "true": 9.358463981271637e-17,
+      "mpc_calibrated": 0.0,
+      "cost_ratio": 1.251307456528183e-07,
+      "rms_gain_pct": -171.77763209809342,
+      "cal_vs_true_pct": -26.425999032410694
+    },
+    {
+      "family": "flat",
+      "mass": 270.0,
+      "fixed": 2.1053118096595562e-16,
+      "calibrated": 2.1053118096595562e-16,
+      "continuous": 0.006548385174292319,
+      "true": 2.1053118096595562e-16,
+      "mpc_calibrated": 2.1053118096595562e-16,
+      "cost_ratio": 4.4323378158919954e-07,
+      "rms_gain_pct": 0.0,
+      "cal_vs_true_pct": 0.0
+    },
+    {
+      "family": "flat",
+      "mass": 285.0,
+      "fixed": 9.995357211718944e-17,
+      "calibrated": 1.0393884482823624e-16,
+      "continuous": 0.006574318562542337,
+      "true": 9.972529624703162e-17,
+      "mpc_calibrated": 9.972529624703162e-17,
+      "cost_ratio": 1.2662629378369899e-07,
+      "rms_gain_pct": -3.987123848234568,
+      "cal_vs_true_pct": 4.225155241220997
+    },
+    {
+      "family": "flat",
+      "mass": 300.0,
+      "fixed": 0.0,
+      "calibrated": 0.0,
+      "continuous": 0.006599092469392659,
+      "true": 0.0,
+      "mpc_calibrated": 0.0,
+      "cost_ratio": 0.0,
+      "rms_gain_pct": 0.0,
+      "cal_vs_true_pct": 0.0
+    },
+    {
+      "family": "flat",
+      "mass": 315.0,
+      "fixed": 9.022764898540954e-17,
+      "calibrated": 8.478210471352748e-17,
+      "continuous": 0.0066228855533186064,
+      "true": 8.848138717745084e-17,
+      "mpc_calibrated": 9.022764898540954e-17,
+      "cost_ratio": 4.197104348665074e-07,
+      "rms_gain_pct": 6.035338760475342,
+      "cal_vs_true_pct": -4.180859480089746
+    },
+    {
+      "family": "flat",
+      "mass": 330.0,
+      "fixed": 1.7225278442669098e-16,
+      "calibrated": 1.7225278442669098e-16,
+      "continuous": 0.006645317964678275,
+      "true": 1.7225278442669098e-16,
+      "mpc_calibrated": 1.7225278442669098e-16,
+      "cost_ratio": 2.967102174274807e-07,
+      "rms_gain_pct": 0.0,
+      "cal_vs_true_pct": 0.0
+    },
+    {
+      "family": "flat",
+      "mass": 345.0,
+      "fixed": 0.0,
+      "calibrated": 9.834516247149771e-18,
+      "continuous": 0.006666609359814413,
+      "true": 0.0,
+      "mpc_calibrated": 0.0,
+      "cost_ratio": 3.710329417448495e-09,
+      "rms_gain_pct": -98345.16247149772,
+      "cal_vs_true_pct": 98345.16247149772
+    },
+    {
+      "family": "flat",
+      "mass": 360.0,
+      "fixed": 3.078006186067393e-16,
+      "calibrated": 2.465193150706505e-16,
+      "continuous": 0.006686571567256343,
+      "true": 5.765633843662808e-17,
+      "mpc_calibrated": 3.1579677144893343e-16,
+      "cost_ratio": 2.2141736336305863e-06,
+      "rms_gain_pct": 19.909415326544448,
+      "cal_vs_true_pct": 327.5667199047123
+    }
+  ],
+  "fair": [
+    {
+      "model": "input0",
+      "cost_ratios": {
+        "sine": 1.0009064437793884,
+        "multisine": 1.0040539220804414,
+        "bump": 1.0091344381573406,
+        "measured": 1.0810428926172477,
+        "low": 0.9994747410492935,
+        "flat": 2.0308718940701235e-06
+      },
+      "metrics": {
+        "sine": {
+          "acc_rms": 0.21235794467183497,
+          "dynamic_travel_rms_mm": 11.988296419330883,
+          "tire_rms_N": 288.07088058957856,
+          "force_rms_N": 367.0318361872281
+        },
+        "multisine": {
+          "acc_rms": 0.2828780606904679,
+          "dynamic_travel_rms_mm": 10.784245777525806,
+          "tire_rms_N": 318.9905701035937,
+          "force_rms_N": 340.5249694158735
+        },
+        "bump": {
+          "acc_rms": 0.22300786545568654,
+          "dynamic_travel_rms_mm": 12.162577847402318,
+          "tire_rms_N": 157.18041030527297,
+          "force_rms_N": 252.71993446469477
+        },
+        "measured": {
+          "acc_rms": 0.015539891667616643,
+          "dynamic_travel_rms_mm": 7.793055673161767,
+          "tire_rms_N": 102.54128110903696,
+          "force_rms_N": 169.84166676916286
+        },
+        "low": {
+          "acc_rms": 5.651596219624542e-05,
+          "dynamic_travel_rms_mm": 0.10251115500036266,
+          "tire_rms_N": 2.6923075694358656,
+          "force_rms_N": 3.7250707733352226
+        },
+        "flat": {
+          "acc_rms": 8.359326303060001e-17,
+          "dynamic_travel_rms_mm": 8.335185343688315e-14,
+          "tire_rms_N": 2.4676022242775372e-14,
+          "force_rms_N": 1.911999439720489e-12
+        }
+      }
+    },
+    {
+      "model": "input25",
+      "cost_ratios": {
+        "sine": 1.0018942717080046,
+        "multisine": 1.0044749188612605,
+        "bump": 1.0114359841091751,
+        "measured": 1.0987351586232765,
+        "low": 1.0044154941129295,
+        "flat": 4.227412255717976e-06
+      },
+      "metrics": {
+        "sine": {
+          "acc_rms": 0.21244785914808784,
+          "dynamic_travel_rms_mm": 11.987969834274537,
+          "tire_rms_N": 288.300811173342,
+          "force_rms_N": 366.9176720805702
+        },
+        "multisine": {
+          "acc_rms": 0.28298114565000865,
+          "dynamic_travel_rms_mm": 10.782376623438255,
+          "tire_rms_N": 319.1508521114387,
+          "force_rms_N": 340.4188664043015
+        },
+        "bump": {
+          "acc_rms": 0.2231246733780211,
+          "dynamic_travel_rms_mm": 12.241989304132868,
+          "tire_rms_N": 156.5090963565296,
+          "force_rms_N": 253.85895102254037
+        },
+        "measured": {
+          "acc_rms": 0.01575031624366899,
+          "dynamic_travel_rms_mm": 7.854520957037669,
+          "tire_rms_N": 102.35589483630133,
+          "force_rms_N": 170.93294695839344
+        },
+        "low": {
+          "acc_rms": 6.652698501869331e-05,
+          "dynamic_travel_rms_mm": 0.10258977468998717,
+          "tire_rms_N": 2.6890344936536588,
+          "force_rms_N": 3.727798063504997
+        },
+        "flat": {
+          "acc_rms": 7.118183402348387e-17,
+          "dynamic_travel_rms_mm": 1.2839080102285175e-13,
+          "tire_rms_N": 4.71282233391606e-14,
+          "force_rms_N": 2.9736439205506452e-12
+        }
+      }
+    },
+    {
+      "model": "heads0",
+      "cost_ratios": {
+        "sine": 1.0007761836384577,
+        "multisine": 1.0047427848353825,
+        "bump": 1.005062267746341,
+        "measured": 1.0970573003459938,
+        "low": 1.0009234424492714,
+        "flat": 7.47709817478761e-10
+      },
+      "metrics": {
+        "sine": {
+          "acc_rms": 0.21231895379874918,
+          "dynamic_travel_rms_mm": 11.988862304684705,
+          "tire_rms_N": 288.05039204182873,
+          "force_rms_N": 366.9544153797713
+        },
+        "multisine": {
+          "acc_rms": 0.2829967604599664,
+          "dynamic_travel_rms_mm": 10.788410567128139,
+          "tire_rms_N": 318.89691907524,
+          "force_rms_N": 340.51194134215353
+        },
+        "bump": {
+          "acc_rms": 0.22247005263072386,
+          "dynamic_travel_rms_mm": 12.200791980706306,
+          "tire_rms_N": 156.7875515202865,
+          "force_rms_N": 253.4310111813243
+        },
+        "measured": {
+          "acc_rms": 0.015609003879870643,
+          "dynamic_travel_rms_mm": 7.8666808365182375,
+          "tire_rms_N": 102.58309142761554,
+          "force_rms_N": 171.15680738120537
+        },
+        "low": {
+          "acc_rms": 6.151155188458437e-05,
+          "dynamic_travel_rms_mm": 0.10258617125221842,
+          "tire_rms_N": 2.693603453632191,
+          "force_rms_N": 3.7241967538896854
+        },
+        "flat": {
+          "acc_rms": 5.572884202040001e-18,
+          "dynamic_travel_rms_mm": 0.0,
+          "tire_rms_N": 0.0,
+          "force_rms_N": 2.490719366717464e-14
+        }
+      }
+    },
+    {
+      "model": "heads25",
+      "cost_ratios": {
+        "sine": 0.9993508916861985,
+        "multisine": 1.0022896153950234,
+        "bump": 1.008217620278944,
+        "measured": 1.1035140797674723,
+        "low": 1.002623419788581,
+        "flat": 1.6315694693949256e-05
+      },
+      "metrics": {
+        "sine": {
+          "acc_rms": 0.21209944967376554,
+          "dynamic_travel_rms_mm": 11.988075222237029,
+          "tire_rms_N": 287.9329355162989,
+          "force_rms_N": 366.8802820220141
+        },
+        "multisine": {
+          "acc_rms": 0.28264501660239255,
+          "dynamic_travel_rms_mm": 10.776807924162123,
+          "tire_rms_N": 318.945054935043,
+          "force_rms_N": 340.40965789578223
+        },
+        "bump": {
+          "acc_rms": 0.22288692118447212,
+          "dynamic_travel_rms_mm": 12.160720683480427,
+          "tire_rms_N": 157.34966042896502,
+          "force_rms_N": 252.42730351570754
+        },
+        "measured": {
+          "acc_rms": 0.015916095067150183,
+          "dynamic_travel_rms_mm": 7.889175182818185,
+          "tire_rms_N": 102.38114455742185,
+          "force_rms_N": 171.43853333839922
+        },
+        "low": {
+          "acc_rms": 6.659570143998969e-05,
+          "dynamic_travel_rms_mm": 0.10258796371138335,
+          "tire_rms_N": 2.6905937472982604,
+          "force_rms_N": 3.7237840071865325
+        },
+        "flat": {
+          "acc_rms": 1.6227825457267843e-16,
+          "dynamic_travel_rms_mm": 3.642458885781491e-13,
+          "tire_rms_N": 6.926082950910684e-14,
+          "force_rms_N": 7.656405854359268e-12
+        }
+      }
+    },
+    {
+      "model": "final",
+      "cost_ratios": {
+        "sine": 0.9997692015284734,
+        "multisine": 1.0021754824767328,
+        "bump": 1.009865168433962,
+        "measured": 1.0837892690246773,
+        "low": 1.0029069309738494,
+        "flat": 4.464681985760355e-08
+      },
+      "metrics": {
+        "sine": {
+          "acc_rms": 0.21224102216288745,
+          "dynamic_travel_rms_mm": 11.990531965502464,
+          "tire_rms_N": 288.0736019413029,
+          "force_rms_N": 366.9956495313325
+        },
+        "multisine": {
+          "acc_rms": 0.2826297587412767,
+          "dynamic_travel_rms_mm": 10.783219295114918,
+          "tire_rms_N": 318.8208077350059,
+          "force_rms_N": 340.5029685054301
+        },
+        "bump": {
+          "acc_rms": 0.22311093218076536,
+          "dynamic_travel_rms_mm": 12.072317800758356,
+          "tire_rms_N": 156.8046532264887,
+          "force_rms_N": 250.77141052075365
+        },
+        "measured": {
+          "acc_rms": 0.01576896806992641,
+          "dynamic_travel_rms_mm": 7.791096255881693,
+          "tire_rms_N": 102.47943938386565,
+          "force_rms_N": 169.75049575361885
+        },
+        "low": {
+          "acc_rms": 6.598300775450215e-05,
+          "dynamic_travel_rms_mm": 0.10263108598453871,
+          "tire_rms_N": 2.6925917582149848,
+          "force_rms_N": 3.7246567709668774
+        },
+        "flat": {
+          "acc_rms": 4.6792319906358186e-17,
+          "dynamic_travel_rms_mm": 0.0,
+          "tire_rms_N": 0.0,
+          "force_rms_N": 5.824539957857095e-14
+        }
+      }
+    }
+  ],
+  "reference": [
+    {
+      "condition": "nominal",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.01576896806992641,
+      "stage_cost": 0.001347223574320621,
+      "dynamic_travel_rms_mm": 7.791096255881693,
+      "force_rms_N": 169.75049575361885,
+      "saturation_pct": 0.5902777777777778,
+      "min_contact": 0.6447413226700063,
+      "max_travel_mm": 47.482038176621174,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "nominal",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.012244586570012284,
+      "stage_cost": 0.00124306782953573,
+      "dynamic_travel_rms_mm": 7.803151972586124,
+      "force_rms_N": 170.47011895615466,
+      "saturation_pct": 0.638888888888889,
+      "min_contact": 0.6625370379375023,
+      "max_travel_mm": 47.645535191016066,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "nominal",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 6.598300775450215e-05,
+      "stage_cost": 3.31612830959605e-07,
+      "dynamic_travel_rms_mm": 0.10263108598453871,
+      "force_rms_N": 3.7246567709668774,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962675952849745,
+      "max_travel_mm": 22.44138605510568,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "nominal",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 5.74199758661569e-05,
+      "stage_cost": 3.306516494382984e-07,
+      "dynamic_travel_rms_mm": 0.1025569361794127,
+      "force_rms_N": 3.725590872486773,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962688654660572,
+      "max_travel_mm": 22.44125931759721,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "nominal",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 4.6792319906358186e-17,
+      "stage_cost": 4.464681985760355e-33,
+      "dynamic_travel_rms_mm": 0.0,
+      "force_rms_N": 5.824539957857095e-14,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.0725,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "nominal",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0,
+      "stage_cost": 0.0,
+      "dynamic_travel_rms_mm": 0.0,
+      "force_rms_N": 0.0,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.0725,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.016516042652363526,
+      "stage_cost": 0.0016114139637990411,
+      "dynamic_travel_rms_mm": 9.19558577060514,
+      "force_rms_N": 194.25530377040022,
+      "saturation_pct": 0.625,
+      "min_contact": 0.6502645124186538,
+      "max_travel_mm": 47.49766451650297,
+      "acc_change_pct": 4.737625056530428
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.01305737659463016,
+      "stage_cost": 0.0015309708568776433,
+      "dynamic_travel_rms_mm": 9.311996022878079,
+      "force_rms_N": 197.04460520542122,
+      "saturation_pct": 0.7465277777777777,
+      "min_contact": 0.6550488085197632,
+      "max_travel_mm": 47.528747376554314,
+      "acc_change_pct": 6.637954004984105
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 0.0007322361582205128,
+      "stage_cost": 0.00023462036826832404,
+      "dynamic_travel_rms_mm": 4.5094522071040934,
+      "force_rms_N": 90.4174142815015,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962662342305553,
+      "max_travel_mm": 29.320610219772334,
+      "acc_change_pct": 1009.7344348788811
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 0.0007429662018286543,
+      "stage_cost": 0.00023961732262949996,
+      "dynamic_travel_rms_mm": 4.556810711511147,
+      "force_rms_N": 91.36627967462314,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962692195270888,
+      "max_travel_mm": 29.379136153647828,
+      "acc_change_pct": 1193.9159075240148
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 0.0007291603684814516,
+      "stage_cost": 0.00023429326442486785,
+      "dynamic_travel_rms_mm": 4.5083142819698185,
+      "force_rms_N": 90.33798037777811,
+      "saturation_pct": 0.0,
+      "min_contact": 0.999871657457783,
+      "max_travel_mm": 29.166482841129575,
+      "acc_change_pct": 1558290698004750.5
+    },
+    {
+      "condition": "reference_minus005",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0007405916603784653,
+      "stage_cost": 0.00023929705656786985,
+      "dynamic_travel_rms_mm": 4.555739340138069,
+      "force_rms_N": 91.2886782540707,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9998633666635881,
+      "max_travel_mm": 29.215969928212466,
+      "acc_change_pct": 7.405916603784653e+18
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.016798322466370943,
+      "stage_cost": 0.0015836060529301928,
+      "dynamic_travel_rms_mm": 9.16219919177487,
+      "force_rms_N": 193.81642874097017,
+      "saturation_pct": 0.5798611111111112,
+      "min_contact": 0.6773689234234913,
+      "max_travel_mm": 47.672247110082374,
+      "acc_change_pct": 6.527721990937717
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.01301029200498672,
+      "stage_cost": 0.0014724470053219113,
+      "dynamic_travel_rms_mm": 9.245998840162413,
+      "force_rms_N": 195.9786786856741,
+      "saturation_pct": 0.7569444444444443,
+      "min_contact": 0.6729064110676326,
+      "max_travel_mm": 47.76788184607268,
+      "acc_change_pct": 6.253420077487097
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 0.0007342269922435256,
+      "stage_cost": 0.00023315614492666847,
+      "dynamic_travel_rms_mm": 4.497139928520139,
+      "force_rms_N": 90.17026593596901,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962673967801642,
+      "max_travel_mm": 27.4720291235163,
+      "acc_change_pct": 1012.7516268662787
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 0.0007427999887222286,
+      "stage_cost": 0.00023963852583159072,
+      "dynamic_travel_rms_mm": 4.557060018072255,
+      "force_rms_N": 91.3701791247035,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962685114050253,
+      "max_travel_mm": 27.534448183319153,
+      "acc_change_pct": 1193.6264383908108
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 0.0007313174209207067,
+      "stage_cost": 0.00023281412510697933,
+      "dynamic_travel_rms_mm": 4.495804551145568,
+      "force_rms_N": 90.0878759203629,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9993913799010508,
+      "max_travel_mm": 27.305813517661427,
+      "acc_change_pct": 1562900540909680.0
+    },
+    {
+      "condition": "reference_plus005",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0007405916603784695,
+      "stage_cost": 0.0002392970565678699,
+      "dynamic_travel_rms_mm": 4.55573934013807,
+      "force_rms_N": 91.2886782540707,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9993914678971677,
+      "max_travel_mm": 27.369240545727,
+      "acc_change_pct": 7.405916603784696e+18
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.026709698286705174,
+      "stage_cost": 0.0037289555234759886,
+      "dynamic_travel_rms_mm": 15.544968795145001,
+      "force_rms_N": 314.15011407778155,
+      "saturation_pct": 2.625,
+      "min_contact": 0.6764171355461057,
+      "max_travel_mm": 47.42478127876098,
+      "acc_change_pct": 69.38139622239608
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.023948190033095017,
+      "stage_cost": 0.0035796104829456028,
+      "dynamic_travel_rms_mm": 15.591730078456964,
+      "force_rms_N": 315.519816044674,
+      "saturation_pct": 3.180555555555556,
+      "min_contact": 0.676267688889394,
+      "max_travel_mm": 47.311283299635036,
+      "acc_change_pct": 95.5818589395705
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 0.003204697553204575,
+      "stage_cost": 0.003648373330507708,
+      "dynamic_travel_rms_mm": 17.825507360716944,
+      "force_rms_N": 357.24048830232766,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962144382218544,
+      "max_travel_mm": 45.83543224398917,
+      "acc_change_pct": 4756.852790233576
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 0.0032347581586527154,
+      "stage_cost": 0.003704537842689263,
+      "dynamic_travel_rms_mm": 17.954351206547898,
+      "force_rms_N": 359.815152075032,
+      "saturation_pct": 0.9270833333333334,
+      "min_contact": 0.9961866239485083,
+      "max_travel_mm": 47.25098684526092,
+      "acc_change_pct": 5533.506649659303
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 0.0031961143379021346,
+      "stage_cost": 0.003648498679725206,
+      "dynamic_travel_rms_mm": 17.826643360459293,
+      "force_rms_N": 357.24843200131374,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9984481649727986,
+      "max_travel_mm": 45.65156475201774,
+      "acc_change_pct": 6830425044747133.0
+    },
+    {
+      "condition": "reference_minus02",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0031667072731363264,
+      "stage_cost": 0.003715879634991886,
+      "dynamic_travel_rms_mm": 17.98027373382941,
+      "force_rms_N": 360.31804169835,
+      "saturation_pct": 1.2708333333333333,
+      "min_contact": 0.9983465893051796,
+      "max_travel_mm": 47.22492808615686,
+      "acc_change_pct": 3.1667072731363267e+19
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.028350998881681966,
+      "stage_cost": 0.0037615364767451154,
+      "dynamic_travel_rms_mm": 15.317378267106234,
+      "force_rms_N": 308.964081895598,
+      "saturation_pct": 2.048611111111111,
+      "min_contact": 0.735220972032254,
+      "max_travel_mm": 48.0144985444669,
+      "acc_change_pct": 79.78981729153995
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.025266863258577407,
+      "stage_cost": 0.003587277699853881,
+      "dynamic_travel_rms_mm": 15.431838988827161,
+      "force_rms_N": 311.78244595869165,
+      "saturation_pct": 3.111111111111111,
+      "min_contact": 0.704508010925169,
+      "max_travel_mm": 48.06324715288744,
+      "acc_change_pct": 106.3512974824111
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 0.0033008196707028565,
+      "stage_cost": 0.003600040863560185,
+      "dynamic_travel_rms_mm": 17.718431835069293,
+      "force_rms_N": 355.0917716126434,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9959161378217921,
+      "max_travel_mm": 43.455262340835034,
+      "acc_change_pct": 4902.529867968371
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 0.0032088894098955666,
+      "stage_cost": 0.0037126128946779738,
+      "dynamic_travel_rms_mm": 17.97218435092787,
+      "force_rms_N": 360.1701232788069,
+      "saturation_pct": 1.0182291666666667,
+      "min_contact": 0.9959040237418205,
+      "max_travel_mm": 43.40193480606505,
+      "acc_change_pct": 5488.454821672736
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 0.0032920822154484004,
+      "stage_cost": 0.0036069227540910295,
+      "dynamic_travel_rms_mm": 17.73424522853132,
+      "force_rms_N": 355.39572671748823,
+      "saturation_pct": 0.0,
+      "min_contact": 0.997565519604203,
+      "max_travel_mm": 43.31755343436533,
+      "acc_change_pct": 7035518268888015.0
+    },
+    {
+      "condition": "reference_plus02",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0031667072731366573,
+      "stage_cost": 0.0037158796349918023,
+      "dynamic_travel_rms_mm": 17.98027373382923,
+      "force_rms_N": 360.31804169834635,
+      "saturation_pct": 1.2708333333333333,
+      "min_contact": 0.9975658715886714,
+      "max_travel_mm": 43.259465343076116,
+      "acc_change_pct": 3.1667072731366576e+19
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.015743289954288444,
+      "stage_cost": 0.0013476001917679112,
+      "dynamic_travel_rms_mm": 7.794132075069108,
+      "force_rms_N": 169.83282207072037,
+      "saturation_pct": 0.5868055555555556,
+      "min_contact": 0.6447576238211215,
+      "max_travel_mm": 47.4924288984149,
+      "acc_change_pct": -0.16283954361564965
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.012205618556054688,
+      "stage_cost": 0.0012432814336537487,
+      "dynamic_travel_rms_mm": 7.8064058689248865,
+      "force_rms_N": 170.55611269584452,
+      "saturation_pct": 0.638888888888889,
+      "min_contact": 0.662548866101154,
+      "max_travel_mm": 47.66016722322693,
+      "acc_change_pct": -0.31824687370850724
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 6.552534893442624e-05,
+      "stage_cost": 3.3155485011983085e-07,
+      "dynamic_travel_rms_mm": 0.10262695187563267,
+      "force_rms_N": 3.724688156289154,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962676383351392,
+      "max_travel_mm": 22.441383332175274,
+      "acc_change_pct": -0.6936010279778217
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 5.692654299556921e-05,
+      "stage_cost": 3.305986091500795e-07,
+      "dynamic_travel_rms_mm": 0.10255256572929136,
+      "force_rms_N": 3.725630180915971,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962689182887607,
+      "max_travel_mm": 22.441256404129373,
+      "acc_change_pct": -0.8593400870419372
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 4.911513385992536e-17,
+      "stage_cost": 8.534642938031859e-33,
+      "dynamic_travel_rms_mm": 7.158581171757944e-15,
+      "force_rms_N": 3.285666802898508e-13,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.07250000000002,
+      "acc_change_pct": 4.964092308771273
+    },
+    {
+      "condition": "mass_minus2",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0,
+      "stage_cost": 0.0,
+      "dynamic_travel_rms_mm": 0.0,
+      "force_rms_N": 0.0,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.0725,
+      "acc_change_pct": 0.0
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "measured",
+      "method": "true",
+      "acc_rms": 0.015794701080676005,
+      "stage_cost": 0.0013468429080263312,
+      "dynamic_travel_rms_mm": 7.788022170148806,
+      "force_rms_N": 169.66761975211455,
+      "saturation_pct": 0.5902777777777778,
+      "min_contact": 0.6447225008879633,
+      "max_travel_mm": 47.47167194256456,
+      "acc_change_pct": 0.16318766475703667
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "measured",
+      "method": "mpc_true",
+      "acc_rms": 0.012283624646162955,
+      "stage_cost": 0.001242831306261609,
+      "dynamic_travel_rms_mm": 7.799794979769145,
+      "force_rms_N": 170.38203864748397,
+      "saturation_pct": 0.6319444444444443,
+      "min_contact": 0.6625254715356869,
+      "max_travel_mm": 47.63108250042772,
+      "acc_change_pct": 0.3188190628361215
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "low",
+      "method": "true",
+      "acc_rms": 6.644121466113939e-05,
+      "stage_cost": 3.316713087555571e-07,
+      "dynamic_travel_rms_mm": 0.10263522150111504,
+      "force_rms_N": 3.724625390995268,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962675522265312,
+      "max_travel_mm": 22.441388791419026,
+      "acc_change_pct": 0.6944316760188509
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "low",
+      "method": "mpc_true",
+      "acc_rms": 5.791460318406231e-05,
+      "stage_cost": 3.30705281805928e-07,
+      "dynamic_travel_rms_mm": 0.10256132962678677,
+      "force_rms_N": 3.725551226974071,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9962688126829558,
+      "max_travel_mm": 22.44126227210168,
+      "acc_change_pct": 0.861420281782011
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "flat",
+      "method": "true",
+      "acc_rms": 8.304842094753748e-17,
+      "stage_cost": 1.4838298305960923e-32,
+      "dynamic_travel_rms_mm": 7.917893156885569e-17,
+      "force_rms_N": 1.7493322021331023e-13,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.072500000000005,
+      "acc_change_pct": 77.4830166867892
+    },
+    {
+      "condition": "mass_plus2",
+      "family": "flat",
+      "method": "mpc_true",
+      "acc_rms": 0.0,
+      "stage_cost": 0.0,
+      "dynamic_travel_rms_mm": 0.0,
+      "force_rms_N": 0.0,
+      "saturation_pct": 0.0,
+      "min_contact": 0.9999999999999999,
+      "max_travel_mm": 22.0725,
+      "acc_change_pct": 0.0
+    }
+  ],
+  "main_contact_min": 0.3368500824688029,
+  "main_travel_peak_mm": 60.9345817028556,
+  "mean_mass_error_max": 0.09606958219846717,
+  "main_cost_ratio_range": [
+    0.9992558240105006,
+    1.0104856033831737
+  ],
+  "measured_cost_ratio_range": [
+    1.0534471291612149,
+    1.1210107587645375
+  ],
+  "calibration_rms_error_pct_max": 0.0033791581669742406,
+  "timing_ratios": {
+    "held": 5.160592451624468,
+    "adaptive": 5.85890178477867
+  },
+  "original_test_actions": {
+    "rmse_N": 2.6533710470502934,
+    "sat_mae_N": 0.7537062901732606,
+    "raw_over_pct": 18.975,
+    "mean_excess_N": 1.5597566501379994,
+    "max_excess_N": 45.540529078584655,
+    "applied_over_pct": 0.0
+  }
+}

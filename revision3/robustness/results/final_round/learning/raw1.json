@@ -1,0 +1,29 @@
+{
+  "weight": 1,
+  "deployed": false,
+  "epochs": 300,
+  "seconds": 21.403184124999825,
+  "sha256": "7003d0ea88b3b73808aebdb3cf67382856c3e55a05e8fa04efcb72784aa365af",
+  "validation": {
+    "paired": {
+      "action_rmse_N": 2.711603279182938,
+      "difference_rmse_N": 1.1064049874289912,
+      "raw_rmse_N": 2.879492486526151
+    },
+    "low": {
+      "action_rmse_N": 0.8961136224431411,
+      "difference_rmse_N": 0.2677249814805356,
+      "raw_rmse_N": 0.9027273960891411
+    },
+    "high": {
+      "action_rmse_N": 0.38307967978307605,
+      "difference_rmse_N": 0.06034116332514217,
+      "raw_rmse_N": 0.38307967978307605
+    }
+  },
+  "test": {
+    "action_rmse_N": 2.609748081431372,
+    "difference_rmse_N": 1.0594064351384276,
+    "raw_rmse_N": 2.8288714999959947
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "trajectories": 680,
+  "models": {
+    "retained": {
+      "sine": {
+        "stage_cost": 0.07838985161889517,
+        "acc_rms": 0.21224102216288745,
+        "dynamic_travel_rms_mm": 11.990531965502464,
+        "tire_rms_N": 288.0736019413029,
+        "force_rms_N": 366.9956495313325,
+        "cost_ratio": 0.9997692015284734
+      },
+      "multisine": {
+        "stage_cost": 0.1051750512543973,
+        "acc_rms": 0.2826297587412767,
+        "dynamic_travel_rms_mm": 10.783219295114918,
+        "tire_rms_N": 318.8208077350059,
+        "force_rms_N": 340.5029685054301,
+        "cost_ratio": 1.0021754824767328
+      },
+      "bump": {
+        "stage_cost": 0.05670803022786344,
+        "acc_rms": 0.22311093218076536,
+        "dynamic_travel_rms_mm": 12.072317800758356,
+        "tire_rms_N": 156.8046532264887,
+        "force_rms_N": 250.77141052075365,
+        "cost_ratio": 1.009865168433962
+      },
+      "measured": {
+        "stage_cost": 0.001347223574320621,
+        "acc_rms": 0.01576896806992641,
+        "dynamic_travel_rms_mm": 7.791096255881693,
+        "tire_rms_N": 102.47943938386565,
+        "force_rms_N": 169.75049575361885,
+        "cost_ratio": 1.0837892690246773
+      },
+      "low": {
+        "stage_cost": 3.31612830959605e-07,
+        "acc_rms": 6.598300775450215e-05,
+        "dynamic_travel_rms_mm": 0.10263108598453871,
+        "tire_rms_N": 2.6925917582149848,
+        "force_rms_N": 3.7246567709668774,
+        "cost_ratio": 1.0029069309738494
+      },
+      "flat": {
+        "stage_cost": 4.464681985760355e-33,
+        "acc_rms": 4.6792319906358186e-17,
+        "dynamic_travel_rms_mm": 0.0,
+        "tire_rms_N": 0.0,
+        "force_rms_N": 5.824539957857095e-14,
+        "cost_ratio": null
+      }
+    },
+    "input25": {
+      "sine": {
+        "stage_cost": 0.07855647401114181,
+        "acc_rms": 0.21244785914808784,
+        "dynamic_travel_rms_mm": 11.987969834274537,
+        "tire_rms_N": 288.300811173342,
+        "force_rms_N": 366.9176720805702,
+        "cost_ratio": 1.0018942717080046
+      },
+      "multisine": {
+        "stage_cost": 0.105416369610142,
+        "acc_rms": 0.28298114565000865,
+        "dynamic_travel_rms_mm": 10.782376623438255,
+        "tire_rms_N": 319.1508521114387,
+        "force_rms_N": 340.4188664043015,
+        "cost_ratio": 1.0044749188612605
+      },
+      "bump": {
+        "stage_cost": 0.05679623790704355,
+        "acc_rms": 0.2231246733780211,
+        "dynamic_travel_rms_mm": 12.241989304132868,
+        "tire_rms_N": 156.5090963565296,
+        "force_rms_N": 253.85895102254037,
+        "cost_ratio": 1.0114359841091751
+      },
+      "measured": {
+        "stage_cost": 0.0013658023288644326,
+        "acc_rms": 0.01575031624366899,
+        "dynamic_travel_rms_mm": 7.854520957037669,
+        "tire_rms_N": 102.35589483630133,
+        "force_rms_N": 170.93294695839344,
+        "cost_ratio": 1.0987351586232765
+      },
+      "low": {
+        "stage_cost": 3.3211163984982365e-07,
+        "acc_rms": 6.652698501869331e-05,
+        "dynamic_travel_rms_mm": 0.10258977468998717,
+        "tire_rms_N": 2.6890344936536588,
+        "force_rms_N": 3.727798063504997,
+        "cost_ratio": 1.0044154941129295
+      },
+      "flat": {
+        "stage_cost": 4.227412255717976e-31,
+        "acc_rms": 7.118183402348387e-17,
+        "dynamic_travel_rms_mm": 1.2839080102285175e-13,
+        "tire_rms_N": 4.71282233391606e-14,
+        "force_rms_N": 2.9736439205506452e-12,
+        "cost_ratio": null
+      }
+    },
+    "residual2": {
+      "sine": {
+        "stage_cost": 0.07833644096818199,
+        "acc_rms": 0.21207568373810987,
+        "dynamic_travel_rms_mm": 11.992406809302551,
+        "tire_rms_N": 287.9679487962884,
+        "force_rms_N": 366.94417196305784,
+        "cost_ratio": 0.9990880122863219
+      },
+      "multisine": {
+        "stage_cost": 0.1051140581632023,
+        "acc_rms": 0.2825754592340788,
+        "dynamic_travel_rms_mm": 10.786106360751774,
+        "tire_rms_N": 318.80000267024803,
+        "force_rms_N": 340.4160573769112,
+        "cost_ratio": 1.0015943011046575
+      },
+      "bump": {
+        "stage_cost": 0.05658003608010892,
+        "acc_rms": 0.22280328610583472,
+        "dynamic_travel_rms_mm": 12.141693953817807,
+        "tire_rms_N": 156.60882611446505,
+        "force_rms_N": 252.12970538319863,
+        "cost_ratio": 1.007585829316357
+      },
+      "measured": {
+        "stage_cost": 0.0013469725344372643,
+        "acc_rms": 0.015573778379456166,
+        "dynamic_travel_rms_mm": 7.808954234534493,
+        "tire_rms_N": 102.59409185909509,
+        "force_rms_N": 170.0813366765195,
+        "cost_ratio": 1.0835873171461137
+      },
+      "low": {
+        "stage_cost": 3.3158434205120683e-07,
+        "acc_rms": 6.705179910850633e-05,
+        "dynamic_travel_rms_mm": 0.10264612567759872,
+        "tire_rms_N": 2.6928960534743256,
+        "force_rms_N": 3.7234032500194605,
+        "cost_ratio": 1.0028207710879196
+      },
+      "flat": {
+        "stage_cost": 5.672572270079186e-31,
+        "acc_rms": 1.1162359986429733e-16,
+        "dynamic_travel_rms_mm": 1.9288168802154747e-13,
+        "tire_rms_N": 1.5538325472555316e-13,
+        "force_rms_N": 4.170528195970301e-12,
+        "cost_ratio": null
+      }
+    },
+    "residual7": {
+      "sine": {
+        "stage_cost": 0.07833313670488107,
+        "acc_rms": 0.21207341059752766,
+        "dynamic_travel_rms_mm": 11.992106504058702,
+        "tire_rms_N": 287.9699000461875,
+        "force_rms_N": 366.948378305861,
+        "cost_ratio": 0.9990458703430247
+      },
+      "multisine": {
+        "stage_cost": 0.10510667675035351,
+        "acc_rms": 0.2825607065994945,
+        "dynamic_travel_rms_mm": 10.785388455197895,
+        "tire_rms_N": 318.80141786182844,
+        "force_rms_N": 340.41839861937393,
+        "cost_ratio": 1.0015239662591324
+      },
+      "bump": {
+        "stage_cost": 0.056586126465566364,
+        "acc_rms": 0.22281303489592225,
+        "dynamic_travel_rms_mm": 12.145469169227011,
+        "tire_rms_N": 156.59638200017827,
+        "force_rms_N": 252.20411913834678,
+        "cost_ratio": 1.0076942878205777
+      },
+      "measured": {
+        "stage_cost": 0.0013476097372607141,
+        "acc_rms": 0.015582348322590195,
+        "dynamic_travel_rms_mm": 7.8096047933577815,
+        "tire_rms_N": 102.60228993918605,
+        "force_rms_N": 170.09248947842966,
+        "cost_ratio": 1.0840999221772387
+      },
+      "low": {
+        "stage_cost": 3.316295581457618e-07,
+        "acc_rms": 6.740611094398594e-05,
+        "dynamic_travel_rms_mm": 0.1026499098492928,
+        "tire_rms_N": 2.692870700533696,
+        "force_rms_N": 3.7233859587581364,
+        "cost_ratio": 1.0029575195197866
+      },
+      "flat": {
+        "stage_cost": 8.07793566946316e-36,
+        "acc_rms": 0.0,
+        "dynamic_travel_rms_mm": 0.0,
+        "tire_rms_N": 0.0,
+        "force_rms_N": 1.4210854715202004e-14,
+        "cost_ratio": null
+      }
+    },
+    "MPC": {
+      "sine": {
+        "stage_cost": 0.07840794805346145,
+        "acc_rms": 0.21212060145564482,
+        "dynamic_travel_rms_mm": 11.986780201614692,
+        "tire_rms_N": 288.05541491142355,
+        "force_rms_N": 367.33804271395223,
+        "cost_ratio": 1.0
+      },
+      "multisine": {
+        "stage_cost": 0.1049467414573666,
+        "acc_rms": 0.2822955605187162,
+        "dynamic_travel_rms_mm": 10.790483383367965,
+        "tire_rms_N": 318.9317880181907,
+        "force_rms_N": 340.80492696259506,
+        "cost_ratio": 1.0
+      },
+      "bump": {
+        "stage_cost": 0.05615406095825925,
+        "acc_rms": 0.2215929044381944,
+        "dynamic_travel_rms_mm": 12.614429232280585,
+        "tire_rms_N": 157.89802235133183,
+        "force_rms_N": 261.89187374688504,
+        "cost_ratio": 1.0
+      },
+      "measured": {
+        "stage_cost": 0.00124306782953573,
+        "acc_rms": 0.012244586570012284,
+        "dynamic_travel_rms_mm": 7.803151972586124,
+        "tire_rms_N": 104.06599954289474,
+        "force_rms_N": 170.47011895615466,
+        "cost_ratio": 1.0
+      },
+      "low": {
+        "stage_cost": 3.306516494382984e-07,
+        "acc_rms": 5.74199758661569e-05,
+        "dynamic_travel_rms_mm": 0.1025569361794127,
+        "tire_rms_N": 2.6922721070791167,
+        "force_rms_N": 3.725590872486773,
+        "cost_ratio": 1.0
+      },
+      "flat": {
+        "stage_cost": 0.0,
+        "acc_rms": 0.0,
+        "dynamic_travel_rms_mm": 0.0,
+        "tire_rms_N": 0.0,
+        "force_rms_N": 0.0,
+        "cost_ratio": null
+      }
+    }
+  },
+  "screening_sha256": "8e4d2dac39370991cf1e6c66a1286d5bcd327b28c9d738784cf51229add1c90e",
+  "screening_frozen": true
+}

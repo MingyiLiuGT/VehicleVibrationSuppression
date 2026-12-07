@@ -1,0 +1,65 @@
+{
+  "conditions": [
+    [
+      "nominal",
+      {}
+    ],
+    [
+      "ks_minus10",
+      {
+        "ks": 18000.0
+      }
+    ],
+    [
+      "ks_plus10",
+      {
+        "ks": 22000.0
+      }
+    ],
+    [
+      "preload_minus20",
+      {
+        "preload_error": -20.0
+      }
+    ],
+    [
+      "preload_plus20",
+      {
+        "preload_error": 20.0
+      }
+    ],
+    [
+      "position_minus1",
+      {
+        "state_bias_mm": -1.0
+      }
+    ],
+    [
+      "position_plus1",
+      {
+        "state_bias_mm": 1.0
+      }
+    ],
+    [
+      "force_minus10",
+      {
+        "force_sensor_bias": -10.0
+      }
+    ],
+    [
+      "force_plus10",
+      {
+        "force_sensor_bias": 10.0
+      }
+    ]
+  ],
+  "masses": [
+    200,
+    420
+  ],
+  "families": [
+    "multisine",
+    "measured"
+  ],
+  "scope": "Same complete calibration perturbation cases as the preceding manuscript, with the selected NN and shared held-load prediction in NN/MPC. Shared position offset cancels in initialization; mass weighing and model mismatch remain physical."
+}

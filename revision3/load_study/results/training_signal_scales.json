@@ -1,0 +1,7 @@
+{
+  "split": "training",
+  "n_states": 20000,
+  "teacher_force_rms_N": 329.1383789023262,
+  "nonnominal_difference_rms_N": 5.464376383270695,
+  "variance_identity": "Mean squared action error equals squared mean-head error plus variance of head errors. Differences cancel the common error."
+}

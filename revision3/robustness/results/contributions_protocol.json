@@ -1,0 +1,32 @@
+{
+  "modes": [
+    "neither",
+    "reference_only",
+    "mass_only",
+    "both_true",
+    "reference_rls",
+    "mass_rls",
+    "both_rls",
+    "true_reference_rls_mass"
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "schedules": [
+    "constant",
+    "switch"
+  ],
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "initialization": "All RLS arms start at the known settled initial mass with P=100; identical causal noise streams. This isolates continuous updates after initialization, independently of static weighing error.",
+  "reference": "2x2 true-reference and true-mass factorial; three RLS substitutions plus true reference with estimated policy mass. True-reference arms are diagnostic oracles, not proposed causal measurements.",
+  "windows": "Full loaded interval and final 2 s, no transient omission in the primary metric.",
+  "selection": "Every profile in each named family is included."
+}

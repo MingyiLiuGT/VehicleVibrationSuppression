@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "selected": 0.1,
+  "candidates": [
+    {
+      "wheel_scale": 0.2,
+      "local_radius_max": 1.0042557038557252,
+      "noisy_reference_cost_ratio_max": 1.0,
+      "nominal_cost_ratio_error": 0.0,
+      "eligible": false
+    },
+    {
+      "wheel_scale": 0.1,
+      "local_radius_max": 0.9989969911912397,
+      "noisy_reference_cost_ratio_max": 1.0080764124909056,
+      "nominal_cost_ratio_error": 2.4202861936828413e-14,
+      "eligible": true
+    },
+    {
+      "wheel_scale": 0.05,
+      "local_radius_max": 0.9984040962749209,
+      "noisy_reference_cost_ratio_max": 1.0119640811455282,
+      "nominal_cost_ratio_error": 1.8540724511240114e-14,
+      "eligible": false
+    }
+  ]
+}

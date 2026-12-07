@@ -1,0 +1,46 @@
+[
+  {
+    "model": "final",
+    "original_validation": {
+      "action_rmse_N": 2.7789871051992825,
+      "difference_rmse_N": 1.007764200403043
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.9459172929989926,
+      "difference_rmse_N": 0.28050195392769595
+    }
+  },
+  {
+    "model": "lambda1",
+    "original_validation": {
+      "action_rmse_N": 2.664238682813513,
+      "difference_rmse_N": 1.1084949568046278
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.8753125791286214,
+      "difference_rmse_N": 0.2926990103533377
+    }
+  },
+  {
+    "model": "lambda0",
+    "original_validation": {
+      "action_rmse_N": 2.6867836864044303,
+      "difference_rmse_N": 1.2329740585322386
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.785332636855292,
+      "difference_rmse_N": 0.27384829647349457
+    }
+  },
+  {
+    "model": "lambda25",
+    "original_validation": {
+      "action_rmse_N": 2.7624344030811536,
+      "difference_rmse_N": 1.0342656064253144
+    },
+    "expanded_validation": {
+      "action_rmse_N": 0.8602208343715745,
+      "difference_rmse_N": 0.2782115708939254
+    }
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "osqp": "1.1.3",
+  "calls_per_path": 5000,
+  "preparation_calls": 300,
+  "methods": {
+    "NN_held": {
+      "preprocess_ms": {
+        "mean": 0.005297283799999999,
+        "sd": 0.0005233186388206591,
+        "p95": 0.005791,
+        "max": 0.016833
+      },
+      "model_update_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "solve_ms": {
+        "mean": 0.0091431542,
+        "sd": 0.0008853350520866384,
+        "p95": 0.009875,
+        "max": 0.029625
+      },
+      "total_ms": {
+        "mean": 0.014440438,
+        "sd": 0.0012077792751622716,
+        "p95": 0.015625,
+        "max": 0.036708
+      }
+    },
+    "MPC_held": {
+      "preprocess_ms": {
+        "mean": 0.0044214808000000005,
+        "sd": 0.0005367880627549604,
+        "p95": 0.00487405,
+        "max": 0.015917
+      },
+      "model_update_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "solve_ms": {
+        "mean": 0.0450350636,
+        "sd": 0.012155726530843541,
+        "p95": 0.06783605000000001,
+        "max": 0.141333
+      },
+      "total_ms": {
+        "mean": 0.049456544399999997,
+        "sd": 0.012275803909314967,
+        "p95": 0.07254615,
+        "max": 0.146375
+      }
+    },
+    "NN_adaptive": {
+      "preprocess_ms": {
+        "mean": 0.012272844799999998,
+        "sd": 0.0020301081914436856,
+        "p95": 0.014625,
+        "max": 0.043
+      },
+      "model_update_ms": {
+        "mean": 0.00012884000000000002,
+        "sd": 2.6483260233863254e-05,
+        "p95": 0.000167,
+        "max": 0.000416
+      },
+      "solve_ms": {
+        "mean": 0.016908524,
+        "sd": 0.0019813433695686435,
+        "p95": 0.018375,
+        "max": 0.078708
+      },
+      "total_ms": {
+        "mean": 0.029310208800000005,
+        "sd": 0.0034804790591668297,
+        "p95": 0.033625,
+        "max": 0.090917
+      }
+    },
+    "MPC_reuse": {
+      "preprocess_ms": {
+        "mean": 0.013343988200000002,
+        "sd": 0.002122594011941206,
+        "p95": 0.015042,
+        "max": 0.095167
+      },
+      "model_update_ms": {
+        "mean": 0.11048890079999998,
+        "sd": 0.05686720928726663,
+        "p95": 0.13883305,
+        "max": 2.673792
+      },
+      "solve_ms": {
+        "mean": 0.050049502399999994,
+        "sd": 0.016839752216554055,
+        "p95": 0.08496105000000001,
+        "max": 0.196209
+      },
+      "total_ms": {
+        "mean": 0.1738823914,
+        "sd": 0.06246184345625574,
+        "p95": 0.22704825,
+        "max": 2.87175
+      }
+    },
+    "MPC_rebuild": {
+      "preprocess_ms": {
+        "mean": 0.012198247399999999,
+        "sd": 0.0025915707265593566,
+        "p95": 0.015667,
+        "max": 0.067708
+      },
+      "model_update_ms": {
+        "mean": 0.2722494072,
+        "sd": 0.1097534252991895,
+        "p95": 0.34804405000000005,
+        "max": 1.035416
+      },
+      "solve_ms": {
+        "mean": 0.0652630536,
+        "sd": 0.02324374142786484,
+        "p95": 0.101125,
+        "max": 0.171417
+      },
+      "total_ms": {
+        "mean": 0.3497107082,
+        "sd": 0.12324301071443299,
+        "p95": 0.4444202,
+        "max": 1.231458
+      }
+    }
+  },
+  "preparation": {
+    "NN_prepare": {
+      "preprocess_ms": {
+        "mean": 0.03449347,
+        "sd": 0.004270824944683063,
+        "p95": 0.0387583,
+        "max": 0.081666
+      },
+      "model_update_ms": {
+        "mean": 0.18305570666666665,
+        "sd": 0.16377086821060538,
+        "p95": 0.19640065,
+        "max": 3.003459
+      },
+      "solve_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "total_ms": {
+        "mean": 0.21754917666666665,
+        "sd": 0.1665861210314748,
+        "p95": 0.23110480000000008,
+        "max": 3.085125
+      }
+    },
+    "MPC_prepare": {
+      "preprocess_ms": {
+        "mean": 0.03437970666666666,
+        "sd": 0.0034513262189368047,
+        "p95": 0.0382101,
+        "max": 0.056958
+      },
+      "model_update_ms": {
+        "mean": 0.28245721333333335,
+        "sd": 0.01995097849792262,
+        "p95": 0.32248605,
+        "max": 0.447125
+      },
+      "solve_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "total_ms": {
+        "mean": 0.31683691999999997,
+        "sd": 0.02148635825597131,
+        "p95": 0.3580375,
+        "max": 0.483667
+      }
+    }
+  },
+  "equivalence": {
+    "nn_error": 5.684341886080801e-13,
+    "state_error": 0.0,
+    "mpc_error": 0.0002958883482619967,
+    "objective_error": 2.554831731060858e-06,
+    "residual": 1.3560491751718473e-06
+  },
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "scope": "Held preparation includes 100-sample calibration, exact discretization, Riccati observer gain and NN specialization or MPC model/factorization. Both driving paths include preview, the same velocity innovation update and inference/QP/projection. Recorded actuator force drives each observer during identical-input timing replay. Adaptive timing includes identical causal RLS, coordinate shift, model and numerical Hessian/factorization update, warm-start solve and projection. Single BLAS thread, rotated path order, all observations retained, 100 warm-ups."
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "held_samples": 18400,
+  "changing_samples": 110400,
+  "max_held_force_error_N": 0.0,
+  "max_changing_force_error_N": 6.252776074688882e-13,
+  "max_nominal_residual_identity_error_N": 5.115907697472721e-13,
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c"
+}

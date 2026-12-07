@@ -1,0 +1,25 @@
+{
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "masses": [
+    200,
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345,
+    360,
+    420
+  ],
+  "methods": [
+    "fixed",
+    "calibrated",
+    "continuous",
+    "true",
+    "mpc_calibrated"
+  ],
+  "reference": "Observed settled reference initializes a common calibrated velocity-innovation predictor in F/H/T and MPC; only policy interpolation changes in F/H/T. Continuous RLS retains the direct nominal-state dynamic mode.",
+  "comparison": "Same physical initial state, road, static calibration samples and acceleration noise as the preceding manuscript. Every previous road is retained."
+}

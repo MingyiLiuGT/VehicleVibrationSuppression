@@ -1,0 +1,38 @@
+[
+  {
+    "case": "exact",
+    "method": "NN",
+    "acc_rms": 0.195657350440882,
+    "stage_cost": 0.048998166061452256
+  },
+  {
+    "case": "exact",
+    "method": "MPC",
+    "acc_rms": 0.19559369181477032,
+    "stage_cost": 0.048964262741005946
+  },
+  {
+    "case": "uncompensated",
+    "method": "NN",
+    "acc_rms": 0.5322180422278178,
+    "stage_cost": 0.29611456817040877
+  },
+  {
+    "case": "uncompensated",
+    "method": "MPC",
+    "acc_rms": 0.5310907990796095,
+    "stage_cost": 0.2948330812366442
+  },
+  {
+    "case": "aligned",
+    "method": "NN",
+    "acc_rms": 0.1960875839434305,
+    "stage_cost": 0.04919229142970393
+  },
+  {
+    "case": "aligned",
+    "method": "MPC",
+    "acc_rms": 0.19588775429965244,
+    "stage_cost": 0.04908104771698076
+  }
+]

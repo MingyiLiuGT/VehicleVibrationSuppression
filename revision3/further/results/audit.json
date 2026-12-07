@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "new_trajectories": {
+    "parked": 2040,
+    "fair": 816,
+    "reference": 1120,
+    "unified_NN": 40
+  },
+  "total_new": 4016,
+  "reused_main_trajectories": 1020,
+  "earlier_audit": 7440,
+  "maximum_errors": {
+    "acceleration": 0.0,
+    "discrete_step": 4.440892098500626e-16,
+    "force_projection": 0.0,
+    "calibration": 1.1368683772161603e-13,
+    "csv_rms": 0.0,
+    "csv_cost": 6.938893903907228e-18,
+    "rls": 0.0,
+    "specialization": 7.958078640513122e-13
+  },
+  "min_contact": {
+    "parked": 0.3365579392416346,
+    "fair": 0.3657900139550207,
+    "reference": 0.6447225008879633
+  },
+  "max_travel_mm": {
+    "parked": 60.93598187194873,
+    "fair": 54.21770465212239,
+    "reference": 48.06324715288744
+  },
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c"
+}

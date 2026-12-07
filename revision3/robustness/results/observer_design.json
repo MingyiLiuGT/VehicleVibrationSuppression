@@ -1,0 +1,19 @@
+{
+  "selected": "robust",
+  "body_process_design_scale": 0.002,
+  "wheel_process_design_scale": 0.2,
+  "velocity_design_scale": 0.001,
+  "principle": "Reduce the body-velocity innovation gain to prevent the near-cancellation of suspension stiffness from amplifying low-frequency measurement noise and model mismatch.",
+  "interpretation": "Steady-state Kalman/Riccati gain parameterization; covariance values are design weights. The original 0.05 body scale is retained as a comparison.",
+  "stability": "Local unsaturated linearization at zero vibration; not a global stability certificate for saturation.",
+  "summary": {
+    "kalman": {
+      "max_radius": 1.0127258385257294,
+      "unstable_cases": 96
+    },
+    "robust": {
+      "max_radius": 0.9988474452245966,
+      "unstable_cases": 0
+    }
+  }
+}

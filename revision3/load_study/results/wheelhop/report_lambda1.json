@@ -1,0 +1,19 @@
+{
+  "name": "lambda1",
+  "weight": 1,
+  "seconds": 20.538957791985013,
+  "initial_sha256": "86ab3ab6c14bc767d0305d0bf68e4d626c2774be69476e6dba2c283721b1784d",
+  "sha256": "4a482d292dfaaf0c88d675ab2325ab7556872ed0014020e9c4676820ab4f4007",
+  "original_validation": {
+    "action_rmse_N": 2.6582469066428867,
+    "difference_rmse_N": 1.0965282954382376
+  },
+  "expanded_validation": {
+    "action_rmse_N": 0.8691042427341907,
+    "difference_rmse_N": 0.28784809265425376
+  },
+  "wheelhop_validation": {
+    "action_rmse_N": 0.3470290108360241,
+    "difference_rmse_N": 0.04914594857218278
+  }
+}

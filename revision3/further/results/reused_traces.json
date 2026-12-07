@@ -1,0 +1,24 @@
+{
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "paths": [
+    "revision3/load_study/results/final/parked_traces/sine_270.npz",
+    "revision3/load_study/results/final/parked_traces/sine_300.npz",
+    "revision3/load_study/results/final/parked_traces/sine_330.npz",
+    "revision3/load_study/results/final/parked_traces/multisine_270.npz",
+    "revision3/load_study/results/final/parked_traces/multisine_300.npz",
+    "revision3/load_study/results/final/parked_traces/multisine_330.npz",
+    "revision3/load_study/results/final/parked_traces/bump_270.npz",
+    "revision3/load_study/results/final/parked_traces/bump_300.npz",
+    "revision3/load_study/results/final/parked_traces/bump_330.npz",
+    "revision3/load_study/results/final/parked_traces/measured_270.npz",
+    "revision3/load_study/results/final/parked_traces/measured_300.npz",
+    "revision3/load_study/results/final/parked_traces/measured_330.npz",
+    "revision3/load_study/results/final/parked_traces/low_270.npz",
+    "revision3/load_study/results/final/parked_traces/low_300.npz",
+    "revision3/load_study/results/final/parked_traces/low_330.npz",
+    "revision3/load_study/results/final/parked_traces/flat_270.npz",
+    "revision3/load_study/results/final/parked_traces/flat_300.npz",
+    "revision3/load_study/results/final/parked_traces/flat_330.npz"
+  ],
+  "reason": "Same frozen policy, road, measurement stream, mass, physical plant, reference and metrics; reuse avoids duplicate simulation."
+}

@@ -1,0 +1,63 @@
+{
+  "methods": {
+    "NN_aligned": {
+      "preprocess_ms": {
+        "mean": 0.015430475400000001,
+        "sd": 0.002042410279092932,
+        "p95": 0.017417,
+        "max": 0.078416
+      },
+      "model_update_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "solve_ms": {
+        "mean": 0.0091814334,
+        "sd": 0.000942740883402798,
+        "p95": 0.010167,
+        "max": 0.031375
+      },
+      "total_ms": {
+        "mean": 0.024611908800000002,
+        "sd": 0.0026647737936937297,
+        "p95": 0.027542,
+        "max": 0.096833
+      }
+    },
+    "MPC_aligned": {
+      "preprocess_ms": {
+        "mean": 0.0139431568,
+        "sd": 0.002004208769358121,
+        "p95": 0.015791,
+        "max": 0.068917
+      },
+      "model_update_ms": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "solve_ms": {
+        "mean": 0.0462211504,
+        "sd": 0.018828184101115246,
+        "p95": 0.08595805000000001,
+        "max": 0.192666
+      },
+      "total_ms": {
+        "mean": 0.06016430719999998,
+        "sd": 0.019308442589889986,
+        "p95": 0.10033305000000001,
+        "max": 0.233375
+      }
+    }
+  },
+  "ratio": 2.4445201584689755,
+  "nn_replay_error": 0.0,
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "calls_per_path": 5000,
+  "offset_s": -0.02,
+  "velocity_delay_samples": 1,
+  "scope": "Both complete held-load paths include finite-vector timestamp alignment, cache maintenance, state prediction and force computation on identical chronological input records. Preparation is outside the driving interval. One BLAS thread, rotated order, 100 warm-ups per sequence, all observations retained."
+}

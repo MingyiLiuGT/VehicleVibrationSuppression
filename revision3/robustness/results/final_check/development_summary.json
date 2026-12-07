@@ -1,0 +1,1352 @@
+[
+  {
+    "family": "multisine",
+    "condition": "nominal",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.1771218991920842,
+    "stage_cost": 0.04745394198538167,
+    "force_rms": 312.2285411652721,
+    "state_error_mm": 9.4760183772814e-15,
+    "contact_min": 0.640301329935188
+  },
+  {
+    "family": "multisine",
+    "condition": "nominal",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17712189919208415,
+    "stage_cost": 0.04745394198538168,
+    "force_rms": 312.22854116527196,
+    "state_error_mm": 9.056945464327297e-15,
+    "contact_min": 0.640301329935189
+  },
+  {
+    "family": "multisine",
+    "condition": "nominal",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.17712189919208413,
+    "stage_cost": 0.047453941985381685,
+    "force_rms": 312.22854116527196,
+    "state_error_mm": 9.800885020650799e-15,
+    "contact_min": 0.640301329935189
+  },
+  {
+    "family": "multisine",
+    "condition": "noise",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.17733597011510327,
+    "stage_cost": 0.04746886582969873,
+    "force_rms": 312.5018891603614,
+    "state_error_mm": 0.006439202433523373,
+    "contact_min": 0.6401670646572104
+  },
+  {
+    "family": "multisine",
+    "condition": "noise",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17720489877796827,
+    "stage_cost": 0.04745959246395481,
+    "force_rms": 312.3252810942086,
+    "state_error_mm": 0.002960153386295158,
+    "contact_min": 0.6402255036548221
+  },
+  {
+    "family": "multisine",
+    "condition": "noise",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.17715074146018853,
+    "stage_cost": 0.0474554383053472,
+    "force_rms": 312.2576675264622,
+    "state_error_mm": 0.0017888769554159402,
+    "contact_min": 0.6402766902268937
+  },
+  {
+    "family": "multisine",
+    "condition": "reference",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.1772523787334033,
+    "stage_cost": 0.047436554306994935,
+    "force_rms": 312.5552960669348,
+    "state_error_mm": 0.026525316210545696,
+    "contact_min": 0.6401655505274002
+  },
+  {
+    "family": "multisine",
+    "condition": "reference",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.1771727933910788,
+    "stage_cost": 0.0474298697459302,
+    "force_rms": 312.3621033586974,
+    "state_error_mm": 0.026444717943279142,
+    "contact_min": 0.6402243173010517
+  },
+  {
+    "family": "multisine",
+    "condition": "reference",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.17714316304805375,
+    "stage_cost": 0.04742745586159822,
+    "force_rms": 312.2860774575255,
+    "state_error_mm": 0.026572936399286342,
+    "contact_min": 0.6402756125483395
+  },
+  {
+    "family": "multisine",
+    "condition": "road01",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.1796381622183634,
+    "stage_cost": 0.04800629070686254,
+    "force_rms": 312.3819242338021,
+    "state_error_mm": 0.025130523827333266,
+    "contact_min": 0.6410864567822401
+  },
+  {
+    "family": "multisine",
+    "condition": "road01",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17957521647049748,
+    "stage_cost": 0.04799615611207793,
+    "force_rms": 312.2940701934333,
+    "state_error_mm": 0.026297712169565796,
+    "contact_min": 0.6411851625417253
+  },
+  {
+    "family": "multisine",
+    "condition": "road01",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.17977876396421466,
+    "stage_cost": 0.04802742860751267,
+    "force_rms": 312.29522595190963,
+    "state_error_mm": 0.026941473046718976,
+    "contact_min": 0.6411468481970555
+  },
+  {
+    "family": "multisine",
+    "condition": "road05",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.22176004052230158,
+    "stage_cost": 0.06034742036876634,
+    "force_rms": 313.4187624145367,
+    "state_error_mm": 0.1263600846487623,
+    "contact_min": 0.644742837061322
+  },
+  {
+    "family": "multisine",
+    "condition": "road05",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.22419507872518613,
+    "stage_cost": 0.061164784565555054,
+    "force_rms": 314.09775712843026,
+    "state_error_mm": 0.13329325983569018,
+    "contact_min": 0.6450183505470977
+  },
+  {
+    "family": "multisine",
+    "condition": "road05",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.23011505378139746,
+    "stage_cost": 0.0632621419229383,
+    "force_rms": 315.0311105124895,
+    "state_error_mm": 0.13647225878186606,
+    "contact_min": 0.6445848036053687
+  },
+  {
+    "family": "multisine",
+    "condition": "velocity5",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.17948511400109868,
+    "stage_cost": 0.04779091331687693,
+    "force_rms": 313.70654965838577,
+    "state_error_mm": 0.03219601216761307,
+    "contact_min": 0.6396162453833685
+  },
+  {
+    "family": "multisine",
+    "condition": "velocity5",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17809630248347946,
+    "stage_cost": 0.047592463849245946,
+    "force_rms": 312.84248902182344,
+    "state_error_mm": 0.014800766931473412,
+    "contact_min": 0.6399197775680148
+  },
+  {
+    "family": "multisine",
+    "condition": "velocity5",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.1773969471030608,
+    "stage_cost": 0.04748681505206978,
+    "force_rms": 312.3863800781996,
+    "state_error_mm": 0.00894438477707796,
+    "contact_min": 0.6401771433401956
+  },
+  {
+    "family": "multisine",
+    "condition": "delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.23336750293762837,
+    "stage_cost": 0.06468972018375806,
+    "force_rms": 333.3876419649887,
+    "state_error_mm": 0.22894768216263203,
+    "contact_min": 0.6305104589288456
+  },
+  {
+    "family": "multisine",
+    "condition": "delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.20352682088385696,
+    "stage_cost": 0.05406421492181195,
+    "force_rms": 323.8494752023447,
+    "state_error_mm": 0.09272664142224188,
+    "contact_min": 0.6373832534381532
+  },
+  {
+    "family": "multisine",
+    "condition": "delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.18529857857985613,
+    "stage_cost": 0.04925371078003134,
+    "force_rms": 316.9502343064204,
+    "state_error_mm": 0.030184568161025615,
+    "contact_min": 0.6390917434795469
+  },
+  {
+    "family": "multisine",
+    "condition": "correct_delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.17725324018750005,
+    "stage_cost": 0.047424759000320636,
+    "force_rms": 312.71661978665435,
+    "state_error_mm": 0.006427920049322562,
+    "contact_min": 0.6403165797004309
+  },
+  {
+    "family": "multisine",
+    "condition": "correct_delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17710058808564005,
+    "stage_cost": 0.047424284656333776,
+    "force_rms": 312.4193028517169,
+    "state_error_mm": 0.0029603244083079433,
+    "contact_min": 0.6403233167308885
+  },
+  {
+    "family": "multisine",
+    "condition": "correct_delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.17709254505541994,
+    "stage_cost": 0.0474381492168908,
+    "force_rms": 312.29223702634596,
+    "state_error_mm": 0.001776363552076232,
+    "contact_min": 0.6403151279378685
+  },
+  {
+    "family": "multisine",
+    "condition": "corner",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.16250806202805884,
+    "stage_cost": 0.03173522491248006,
+    "force_rms": 305.322969331408,
+    "state_error_mm": 1.4301877592559036,
+    "contact_min": 0.6753476455798835
+  },
+  {
+    "family": "multisine",
+    "condition": "corner",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.17442301270684032,
+    "stage_cost": 0.035750350598232304,
+    "force_rms": 308.1528976048521,
+    "state_error_mm": 1.620079877293415,
+    "contact_min": 0.6733499363968434
+  },
+  {
+    "family": "multisine",
+    "condition": "corner",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.18333279682833545,
+    "stage_cost": 0.03888957821506045,
+    "force_rms": 310.2607194488513,
+    "state_error_mm": 1.6987022458403207,
+    "contact_min": 0.6737233155538209
+  },
+  {
+    "family": "bump",
+    "condition": "nominal",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0875566206332692,
+    "stage_cost": 0.009231102197241246,
+    "force_rms": 179.38450331240668,
+    "state_error_mm": 6.231368573649695e-15,
+    "contact_min": 0.6834269772496724
+  },
+  {
+    "family": "bump",
+    "condition": "nominal",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0875566206332692,
+    "stage_cost": 0.009231102197241244,
+    "force_rms": 179.38450331240662,
+    "state_error_mm": 6.8779132391092695e-15,
+    "contact_min": 0.6834269772496724
+  },
+  {
+    "family": "bump",
+    "condition": "nominal",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08755662063326915,
+    "stage_cost": 0.009231102197241235,
+    "force_rms": 179.38450331240642,
+    "state_error_mm": 6.1981952849303235e-15,
+    "contact_min": 0.6834269772496724
+  },
+  {
+    "family": "bump",
+    "condition": "noise",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.08630798686641886,
+    "stage_cost": 0.009098362284245987,
+    "force_rms": 184.4401318996081,
+    "state_error_mm": 0.006387062860471131,
+    "contact_min": 0.6837125107772667
+  },
+  {
+    "family": "bump",
+    "condition": "noise",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.08702420310438562,
+    "stage_cost": 0.009171844411045255,
+    "force_rms": 181.2519560990229,
+    "state_error_mm": 0.0028471073929567992,
+    "contact_min": 0.6835219398149266
+  },
+  {
+    "family": "bump",
+    "condition": "noise",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08734540887726024,
+    "stage_cost": 0.009207215828906119,
+    "force_rms": 180.03942500782628,
+    "state_error_mm": 0.0016642882290026583,
+    "contact_min": 0.6834559463453368
+  },
+  {
+    "family": "bump",
+    "condition": "reference",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.08727726792159637,
+    "stage_cost": 0.009255778310896237,
+    "force_rms": 183.64422067341314,
+    "state_error_mm": 0.02692136505612265,
+    "contact_min": 0.6829867062585708
+  },
+  {
+    "family": "bump",
+    "condition": "reference",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.08770170666071972,
+    "stage_cost": 0.009284016303675828,
+    "force_rms": 180.82973489191494,
+    "state_error_mm": 0.02671264878923097,
+    "contact_min": 0.6830226170537761
+  },
+  {
+    "family": "bump",
+    "condition": "reference",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08786249442012609,
+    "stage_cost": 0.009293379477574264,
+    "force_rms": 179.772588373587,
+    "state_error_mm": 0.02676322937693654,
+    "contact_min": 0.6830878680000146
+  },
+  {
+    "family": "bump",
+    "condition": "road01",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.09037758179947247,
+    "stage_cost": 0.009776241670284427,
+    "force_rms": 185.04226530272416,
+    "state_error_mm": 0.026642294404802973,
+    "contact_min": 0.683719812921603
+  },
+  {
+    "family": "bump",
+    "condition": "road01",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.09133635060796992,
+    "stage_cost": 0.00990400747955451,
+    "force_rms": 182.0007973717574,
+    "state_error_mm": 0.027992186169658685,
+    "contact_min": 0.6834098852305355
+  },
+  {
+    "family": "bump",
+    "condition": "road01",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.09224841106859773,
+    "stage_cost": 0.010050004341250985,
+    "force_rms": 180.95308263597892,
+    "state_error_mm": 0.028775682246774327,
+    "contact_min": 0.6832431918839879
+  },
+  {
+    "family": "bump",
+    "condition": "road05",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.15459654517919255,
+    "stage_cost": 0.025491563634975508,
+    "force_rms": 191.4512432027592,
+    "state_error_mm": 0.1334050782203624,
+    "contact_min": 0.6838038283711674
+  },
+  {
+    "family": "bump",
+    "condition": "road05",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.158690908085035,
+    "stage_cost": 0.02677845217707612,
+    "force_rms": 190.37151834364107,
+    "state_error_mm": 0.14054883454125783,
+    "contact_min": 0.6830008520029243
+  },
+  {
+    "family": "bump",
+    "condition": "road05",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.16657339062329288,
+    "stage_cost": 0.029401333636773837,
+    "force_rms": 193.01445702406264,
+    "state_error_mm": 0.14397862695704033,
+    "contact_min": 0.6824402516322498
+  },
+  {
+    "family": "bump",
+    "condition": "velocity5",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.08351433264693535,
+    "stage_cost": 0.009142417880813975,
+    "force_rms": 220.20451148421333,
+    "state_error_mm": 0.031935314302353225,
+    "contact_min": 0.6847736108637458
+  },
+  {
+    "family": "bump",
+    "condition": "velocity5",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.08574369931606399,
+    "stage_cost": 0.009108946381891801,
+    "force_rms": 191.49627277295662,
+    "state_error_mm": 0.01423553696478532,
+    "contact_min": 0.6839002608672358
+  },
+  {
+    "family": "bump",
+    "condition": "velocity5",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08671385451034777,
+    "stage_cost": 0.009151810080252752,
+    "force_rms": 183.05002785147616,
+    "state_error_mm": 0.008321441145009689,
+    "contact_min": 0.6835717506455423
+  },
+  {
+    "family": "bump",
+    "condition": "delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.09535647725703211,
+    "stage_cost": 0.011361887137450311,
+    "force_rms": 233.95246305511122,
+    "state_error_mm": 0.07848825816275805,
+    "contact_min": 0.6774595303867752
+  },
+  {
+    "family": "bump",
+    "condition": "delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.09172279282967047,
+    "stage_cost": 0.010240405366927259,
+    "force_rms": 199.34553037941467,
+    "state_error_mm": 0.030912999952697567,
+    "contact_min": 0.6809011739365298
+  },
+  {
+    "family": "bump",
+    "condition": "delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08890895671560022,
+    "stage_cost": 0.009542889161678818,
+    "force_rms": 184.6408041795335,
+    "state_error_mm": 0.011032549354399275,
+    "contact_min": 0.6815346685580511
+  },
+  {
+    "family": "bump",
+    "condition": "correct_delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.08571177541843356,
+    "stage_cost": 0.009059226315664578,
+    "force_rms": 188.75815129240328,
+    "state_error_mm": 0.006400151203227998,
+    "contact_min": 0.68392930577877
+  },
+  {
+    "family": "bump",
+    "condition": "correct_delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.08670418612366255,
+    "stage_cost": 0.009141279108954034,
+    "force_rms": 182.89965628750076,
+    "state_error_mm": 0.0028601078254785624,
+    "contact_min": 0.6836639302051383
+  },
+  {
+    "family": "bump",
+    "condition": "correct_delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.08721735704460978,
+    "stage_cost": 0.009193360901360864,
+    "force_rms": 180.59180039830662,
+    "state_error_mm": 0.0016585752833591862,
+    "contact_min": 0.683512636551419
+  },
+  {
+    "family": "bump",
+    "condition": "corner",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.11926850607586742,
+    "stage_cost": 0.01684676456938173,
+    "force_rms": 268.0425955731506,
+    "state_error_mm": 0.9231843192343286,
+    "contact_min": 0.7179216350012934
+  },
+  {
+    "family": "bump",
+    "condition": "corner",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.07318228338691422,
+    "stage_cost": 0.006658177749619614,
+    "force_rms": 192.95154161532543,
+    "state_error_mm": 1.0657842710274887,
+    "contact_min": 0.7173540920419534
+  },
+  {
+    "family": "bump",
+    "condition": "corner",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.06811383178360529,
+    "stage_cost": 0.005867769313046445,
+    "force_rms": 185.97618271939413,
+    "state_error_mm": 1.1054233111789689,
+    "contact_min": 0.7189965742381756
+  },
+  {
+    "family": "wideband",
+    "condition": "nominal",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.001688215155648394,
+    "stage_cost": 7.106786923079599e-05,
+    "force_rms": 44.65962456562008,
+    "state_error_mm": 1.1044045292633301e-14,
+    "contact_min": 0.9654785243171689
+  },
+  {
+    "family": "wideband",
+    "condition": "nominal",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0016882151556483005,
+    "stage_cost": 7.106786923079427e-05,
+    "force_rms": 44.65962456561944,
+    "state_error_mm": 1.1807234487346739e-14,
+    "contact_min": 0.9654785243171689
+  },
+  {
+    "family": "wideband",
+    "condition": "nominal",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0016882151556483465,
+    "stage_cost": 7.106786923079467e-05,
+    "force_rms": 44.659624565619644,
+    "state_error_mm": 1.0986861152604017e-14,
+    "contact_min": 0.9654785243171691
+  },
+  {
+    "family": "wideband",
+    "condition": "noise",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.004515827429390214,
+    "stage_cost": 0.00010149324463337442,
+    "force_rms": 51.041039682416454,
+    "state_error_mm": 0.006879976679175147,
+    "contact_min": 0.9655701508596671
+  },
+  {
+    "family": "wideband",
+    "condition": "noise",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.003282113297744188,
+    "stage_cost": 8.290094342250344e-05,
+    "force_rms": 46.60348244022914,
+    "state_error_mm": 0.00307865011960959,
+    "contact_min": 0.965718522792018
+  },
+  {
+    "family": "wideband",
+    "condition": "noise",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0022767968632324115,
+    "stage_cost": 7.474796482348042e-05,
+    "force_rms": 45.20161850583156,
+    "state_error_mm": 0.0018282637220126078,
+    "contact_min": 0.9656857994074166
+  },
+  {
+    "family": "wideband",
+    "condition": "reference",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0046391739029012094,
+    "stage_cost": 0.00010226614904613969,
+    "force_rms": 50.53893803415241,
+    "state_error_mm": 0.026924476579793327,
+    "contact_min": 0.9658521270436757
+  },
+  {
+    "family": "wideband",
+    "condition": "reference",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0034966905051620864,
+    "stage_cost": 8.49670559227758e-05,
+    "force_rms": 46.5897943523074,
+    "state_error_mm": 0.026629869237330517,
+    "contact_min": 0.9659932258439022
+  },
+  {
+    "family": "wideband",
+    "condition": "reference",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.00262996921782093,
+    "stage_cost": 7.723036969528009e-05,
+    "force_rms": 45.380786486550996,
+    "state_error_mm": 0.02670405101924097,
+    "contact_min": 0.9659309859731661
+  },
+  {
+    "family": "wideband",
+    "condition": "road01",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.025974955855069655,
+    "stage_cost": 0.000772108657302208,
+    "force_rms": 52.158555001497525,
+    "state_error_mm": 0.02285998701854911,
+    "contact_min": 0.9594970371805901
+  },
+  {
+    "family": "wideband",
+    "condition": "road01",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.026901327443620247,
+    "stage_cost": 0.000814938989023706,
+    "force_rms": 48.74166483873135,
+    "state_error_mm": 0.023348929968155012,
+    "contact_min": 0.9591547860663119
+  },
+  {
+    "family": "wideband",
+    "condition": "road01",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.028860702168681397,
+    "stage_cost": 0.0009264357628878167,
+    "force_rms": 48.74917129597404,
+    "state_error_mm": 0.023941004520349456,
+    "contact_min": 0.9570167936838951
+  },
+  {
+    "family": "wideband",
+    "condition": "road05",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.12825761561295987,
+    "stage_cost": 0.01697333613769563,
+    "force_rms": 77.05225272578272,
+    "state_error_mm": 0.10937836319153203,
+    "contact_min": 0.9146893186006235
+  },
+  {
+    "family": "wideband",
+    "condition": "road05",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.13364601382435737,
+    "stage_cost": 0.018439160942956286,
+    "force_rms": 82.73164718884269,
+    "state_error_mm": 0.11577082938657103,
+    "contact_min": 0.9057815592176565
+  },
+  {
+    "family": "wideband",
+    "condition": "road05",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.14390323525082735,
+    "stage_cost": 0.021412141393280744,
+    "force_rms": 96.12367404896335,
+    "state_error_mm": 0.11915040576605063,
+    "contact_min": 0.8884318751483109
+  },
+  {
+    "family": "wideband",
+    "condition": "velocity5",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0200649813415106,
+    "stage_cost": 0.0006693616078425552,
+    "force_rms": 95.81417812801145,
+    "state_error_mm": 0.03439988339587412,
+    "contact_min": 0.9618619831599436
+  },
+  {
+    "family": "wideband",
+    "condition": "velocity5",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.01333184255891522,
+    "stage_cost": 0.0002906236668195116,
+    "force_rms": 61.1776514113608,
+    "state_error_mm": 0.015393250598044585,
+    "contact_min": 0.9643154796105542
+  },
+  {
+    "family": "wideband",
+    "condition": "velocity5",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.007062181722515656,
+    "stage_cost": 0.00012921758229371918,
+    "force_rms": 48.8053882757127,
+    "state_error_mm": 0.009141318610056366,
+    "contact_min": 0.9665148941954147
+  },
+  {
+    "family": "wideband",
+    "condition": "delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.02935683439281277,
+    "stage_cost": 0.001229876553144894,
+    "force_rms": 58.48973486197615,
+    "state_error_mm": 0.01564705388567498,
+    "contact_min": 0.9504661611287277
+  },
+  {
+    "family": "wideband",
+    "condition": "delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.020926933992934497,
+    "stage_cost": 0.0006716891905143589,
+    "force_rms": 51.875438333180504,
+    "state_error_mm": 0.008031501746700257,
+    "contact_min": 0.9525621684898845
+  },
+  {
+    "family": "wideband",
+    "condition": "delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.009731568516894972,
+    "stage_cost": 0.00019909329358938426,
+    "force_rms": 47.42537110437466,
+    "state_error_mm": 0.003588794898339593,
+    "contact_min": 0.9615013255972034
+  },
+  {
+    "family": "wideband",
+    "condition": "correct_delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.004815802066345332,
+    "stage_cost": 0.0001201466013611781,
+    "force_rms": 57.94289546542231,
+    "state_error_mm": 0.006856675250989614,
+    "contact_min": 0.965397849500595
+  },
+  {
+    "family": "wideband",
+    "condition": "correct_delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0031693997352120846,
+    "stage_cost": 8.624466197268704e-05,
+    "force_rms": 49.142620757182996,
+    "state_error_mm": 0.0030766415507711806,
+    "contact_min": 0.9656177161369176
+  },
+  {
+    "family": "wideband",
+    "condition": "correct_delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0021680666236473696,
+    "stage_cost": 7.519045303247571e-05,
+    "force_rms": 45.904209948262015,
+    "state_error_mm": 0.0018173110910425687,
+    "contact_min": 0.9656243276268348
+  },
+  {
+    "family": "wideband",
+    "condition": "corner",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.05610155358769592,
+    "stage_cost": 0.004723190503742358,
+    "force_rms": 127.72378012852265,
+    "state_error_mm": 0.3481166700379392,
+    "contact_min": 0.7203239802314405
+  },
+  {
+    "family": "wideband",
+    "condition": "corner",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.01175706430175255,
+    "stage_cost": 0.00026905425705895265,
+    "force_rms": 53.21290459514311,
+    "state_error_mm": 0.3088359823915485,
+    "contact_min": 0.9531548869540356
+  },
+  {
+    "family": "wideband",
+    "condition": "corner",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.009280680299046228,
+    "stage_cost": 0.00018810623518039437,
+    "force_rms": 47.744813157930544,
+    "state_error_mm": 0.2905218579322292,
+    "contact_min": 0.9594756460989111
+  },
+  {
+    "family": "low",
+    "condition": "nominal",
+    "wheel_scale": 0.2,
+    "acc_rms": 7.186470335223689e-05,
+    "stage_cost": 2.9412372462159126e-07,
+    "force_rms": 3.50492240216652,
+    "state_error_mm": 6.576448820145412e-15,
+    "contact_min": 0.9977508605441748
+  },
+  {
+    "family": "low",
+    "condition": "nominal",
+    "wheel_scale": 0.1,
+    "acc_rms": 7.186470335223168e-05,
+    "stage_cost": 2.941237246215904e-07,
+    "force_rms": 3.504922402166517,
+    "state_error_mm": 6.571467583683318e-15,
+    "contact_min": 0.9977508605441748
+  },
+  {
+    "family": "low",
+    "condition": "nominal",
+    "wheel_scale": 0.05,
+    "acc_rms": 7.186470335222836e-05,
+    "stage_cost": 2.941237246215893e-07,
+    "force_rms": 3.504922402166513,
+    "state_error_mm": 6.505364057995477e-15,
+    "contact_min": 0.9977508605441748
+  },
+  {
+    "family": "low",
+    "condition": "noise",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.003796900863895115,
+    "stage_cost": 1.738686635270555e-05,
+    "force_rms": 9.73191637077311,
+    "state_error_mm": 0.006962598387357893,
+    "contact_min": 0.996386387627879
+  },
+  {
+    "family": "low",
+    "condition": "noise",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0025091529135293747,
+    "stage_cost": 7.187579613379837e-06,
+    "force_rms": 5.3452831169769635,
+    "state_error_mm": 0.0031808668956028177,
+    "contact_min": 0.9967963773599694
+  },
+  {
+    "family": "low",
+    "condition": "noise",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0012811809251461817,
+    "stage_cost": 2.046873750790961e-06,
+    "force_rms": 3.895724509278309,
+    "state_error_mm": 0.0018715444277843816,
+    "contact_min": 0.9975274438957067
+  },
+  {
+    "family": "low",
+    "condition": "reference",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.00401067466241324,
+    "stage_cost": 2.0761037032677428e-05,
+    "force_rms": 12.435415465041826,
+    "state_error_mm": 0.02760730833264152,
+    "contact_min": 0.9964038868242003
+  },
+  {
+    "family": "low",
+    "condition": "reference",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.002820722154382161,
+    "stage_cost": 9.4254747468657e-06,
+    "force_rms": 6.975634844559951,
+    "state_error_mm": 0.026822805697720997,
+    "contact_min": 0.9968098220451659
+  },
+  {
+    "family": "low",
+    "condition": "reference",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0018218480119288438,
+    "stage_cost": 3.965647091174724e-06,
+    "force_rms": 4.834661007929741,
+    "state_error_mm": 0.026691163156918093,
+    "contact_min": 0.9975407644215549
+  },
+  {
+    "family": "low",
+    "condition": "road01",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.02603599804575517,
+    "stage_cost": 0.000698933006639434,
+    "force_rms": 15.413164978660534,
+    "state_error_mm": 0.029047763574958706,
+    "contact_min": 0.9815534217346026
+  },
+  {
+    "family": "low",
+    "condition": "road01",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.026835258981923876,
+    "stage_cost": 0.0007417346852245865,
+    "force_rms": 14.945540482764756,
+    "state_error_mm": 0.02954727550827782,
+    "contact_min": 0.9787841802378376
+  },
+  {
+    "family": "low",
+    "condition": "road01",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.028711801229009237,
+    "stage_cost": 0.0008509097566635045,
+    "force_rms": 17.873374080481057,
+    "state_error_mm": 0.02998619428278735,
+    "contact_min": 0.9731197105883514
+  },
+  {
+    "family": "low",
+    "condition": "road05",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.12898149324041655,
+    "stage_cost": 0.0170957187936209,
+    "force_rms": 61.23882708503261,
+    "state_error_mm": 0.1398776139879161,
+    "contact_min": 0.9149715534410551
+  },
+  {
+    "family": "low",
+    "condition": "road05",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.13368802353910883,
+    "stage_cost": 0.018393705048390697,
+    "force_rms": 70.41942742868693,
+    "state_error_mm": 0.1462230177418607,
+    "contact_min": 0.8987519345953685
+  },
+  {
+    "family": "low",
+    "condition": "road05",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.14350311593767678,
+    "stage_cost": 0.021249948082402166,
+    "force_rms": 87.65421426682316,
+    "state_error_mm": 0.1493077479266393,
+    "contact_min": 0.8701134518203056
+  },
+  {
+    "family": "low",
+    "condition": "velocity5",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.018989207853055523,
+    "stage_cost": 0.0004275510059800149,
+    "force_rms": 45.325302453409,
+    "state_error_mm": 0.034812991936790605,
+    "contact_min": 0.9872565902210076
+  },
+  {
+    "family": "low",
+    "condition": "velocity5",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.012547998393666349,
+    "stage_cost": 0.00017262541529652076,
+    "force_rms": 20.229632104796107,
+    "state_error_mm": 0.01590433447801755,
+    "contact_min": 0.9893065428810984
+  },
+  {
+    "family": "low",
+    "condition": "velocity5",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.006403566083200175,
+    "stage_cost": 4.4133784163962286e-05,
+    "force_rms": 9.008611543645923,
+    "state_error_mm": 0.009357722138923552,
+    "contact_min": 0.9929618686897247
+  },
+  {
+    "family": "low",
+    "condition": "delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.00466202574443799,
+    "stage_cost": 2.4990620155854136e-05,
+    "force_rms": 9.926975500667536,
+    "state_error_mm": 0.007308353849797459,
+    "contact_min": 0.996136478086768
+  },
+  {
+    "family": "low",
+    "condition": "delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.00295273631320277,
+    "stage_cost": 9.728429638292825e-06,
+    "force_rms": 5.531724664249376,
+    "state_error_mm": 0.0033041851598718695,
+    "contact_min": 0.9973824246226486
+  },
+  {
+    "family": "low",
+    "condition": "delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0014112789225294506,
+    "stage_cost": 2.4230784151899318e-06,
+    "force_rms": 3.983274281581213,
+    "state_error_mm": 0.0018863469892896661,
+    "contact_min": 0.9975588941187618
+  },
+  {
+    "family": "low",
+    "condition": "correct_delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.003972449240629373,
+    "stage_cost": 2.264081689908815e-05,
+    "force_rms": 15.166110142126595,
+    "state_error_mm": 0.006951736225983321,
+    "contact_min": 0.9963532451373914
+  },
+  {
+    "family": "low",
+    "condition": "correct_delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0023262897057740677,
+    "stage_cost": 7.095608595100125e-06,
+    "force_rms": 7.540480681930966,
+    "state_error_mm": 0.0031921901786212,
+    "contact_min": 0.9968079554069887
+  },
+  {
+    "family": "low",
+    "condition": "correct_delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0011048094538978516,
+    "stage_cost": 1.7317149631680999e-06,
+    "force_rms": 4.379577538407449,
+    "state_error_mm": 0.001867236656151071,
+    "contact_min": 0.997453570697853
+  },
+  {
+    "family": "low",
+    "condition": "corner",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.006178123343967338,
+    "stage_cost": 4.7224318748597504e-05,
+    "force_rms": 14.010581338981403,
+    "state_error_mm": 0.06358932608079235,
+    "contact_min": 0.9768947522210057
+  },
+  {
+    "family": "low",
+    "condition": "corner",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0032926457372886436,
+    "stage_cost": 1.2076064394613117e-05,
+    "force_rms": 5.9413646781464955,
+    "state_error_mm": 0.03143735636674797,
+    "contact_min": 0.9947575566905236
+  },
+  {
+    "family": "low",
+    "condition": "corner",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0023232474463665597,
+    "stage_cost": 5.895301426826598e-06,
+    "force_rms": 3.952556320826751,
+    "state_error_mm": 0.022201261237274696,
+    "contact_min": 0.9972910906385428
+  },
+  {
+    "family": "flat",
+    "condition": "nominal",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0,
+    "stage_cost": 4.03896783473158e-36,
+    "force_rms": 1.4210854715202004e-14,
+    "state_error_mm": 8.810573824227623e-16,
+    "contact_min": 1.0
+  },
+  {
+    "family": "flat",
+    "condition": "nominal",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0,
+    "stage_cost": 4.03896783473158e-36,
+    "force_rms": 1.4210854715202004e-14,
+    "state_error_mm": 7.901985150910992e-16,
+    "contact_min": 1.0
+  },
+  {
+    "family": "flat",
+    "condition": "nominal",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0,
+    "stage_cost": 4.03896783473158e-36,
+    "force_rms": 1.4210854715202004e-14,
+    "state_error_mm": 7.615707418398577e-16,
+    "contact_min": 1.0
+  },
+  {
+    "family": "flat",
+    "condition": "noise",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0038871810471077435,
+    "stage_cost": 2.2788659939017593e-05,
+    "force_rms": 15.39158341392238,
+    "state_error_mm": 0.007034386124284601,
+    "contact_min": 0.9970013282242287
+  },
+  {
+    "family": "flat",
+    "condition": "noise",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0025436033446040625,
+    "stage_cost": 7.970219442679041e-06,
+    "force_rms": 6.606218185068254,
+    "state_error_mm": 0.0030818957066684497,
+    "contact_min": 0.9976543133688378
+  },
+  {
+    "family": "flat",
+    "condition": "noise",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0012922310350674952,
+    "stage_cost": 1.9204640853734947e-06,
+    "force_rms": 2.637426454172014,
+    "state_error_mm": 0.0017314955310257858,
+    "contact_min": 0.9985843018621405
+  },
+  {
+    "family": "flat",
+    "condition": "reference",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.0039278371108637964,
+    "stage_cost": 2.33203943702291e-05,
+    "force_rms": 15.601597333655793,
+    "state_error_mm": 0.016401414676330904,
+    "contact_min": 0.9970013811590754
+  },
+  {
+    "family": "flat",
+    "condition": "reference",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0026284081259502724,
+    "stage_cost": 8.50966856275712e-06,
+    "force_rms": 6.848265744469167,
+    "state_error_mm": 0.01543087724132948,
+    "contact_min": 0.9976543171785882
+  },
+  {
+    "family": "flat",
+    "condition": "reference",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0014771935687768996,
+    "stage_cost": 2.492420760571664e-06,
+    "force_rms": 2.996466977481201,
+    "state_error_mm": 0.015365433015472756,
+    "contact_min": 0.9985136144473884
+  },
+  {
+    "family": "flat",
+    "condition": "road01",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.026122170074887218,
+    "stage_cost": 0.0007090843551383035,
+    "force_rms": 20.58955154334007,
+    "state_error_mm": 0.0279324366061922,
+    "contact_min": 0.9802614954196973
+  },
+  {
+    "family": "flat",
+    "condition": "road01",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.02703052285775076,
+    "stage_cost": 0.0007536946406251747,
+    "force_rms": 16.381107129837545,
+    "state_error_mm": 0.028645837706184233,
+    "contact_min": 0.9760836204089426
+  },
+  {
+    "family": "flat",
+    "condition": "road01",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.02911322994346042,
+    "stage_cost": 0.000875328321619927,
+    "force_rms": 18.62154468727994,
+    "state_error_mm": 0.029233058106936695,
+    "contact_min": 0.9697637925943454
+  },
+  {
+    "family": "flat",
+    "condition": "road05",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.1293418953441419,
+    "stage_cost": 0.017204484689099117,
+    "force_rms": 66.1549417663421,
+    "state_error_mm": 0.13587793657864994,
+    "contact_min": 0.9014673818325423
+  },
+  {
+    "family": "flat",
+    "condition": "road05",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.13466351414328986,
+    "stage_cost": 0.01867395439818099,
+    "force_rms": 74.24859660663334,
+    "state_error_mm": 0.14255556923255547,
+    "contact_min": 0.880998139987816
+  },
+  {
+    "family": "flat",
+    "condition": "road05",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.14552905801729576,
+    "stage_cost": 0.021868928916544222,
+    "force_rms": 92.34936598755472,
+    "state_error_mm": 0.14585970283843658,
+    "contact_min": 0.8494389930700961
+  },
+  {
+    "family": "flat",
+    "condition": "velocity5",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.019430867986699754,
+    "stage_cost": 0.0005736502705350383,
+    "force_rms": 77.65721223485056,
+    "state_error_mm": 0.03517193062142454,
+    "contact_min": 0.9850173382462706
+  },
+  {
+    "family": "flat",
+    "condition": "velocity5",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.012717958829224933,
+    "stage_cost": 0.0001992671104335241,
+    "force_rms": 33.03620299278387,
+    "state_error_mm": 0.015409478533340645,
+    "contact_min": 0.9882717275961638
+  },
+  {
+    "family": "flat",
+    "condition": "velocity5",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.006461153580157499,
+    "stage_cost": 4.8011454988763494e-05,
+    "force_rms": 13.18703855995499,
+    "state_error_mm": 0.008657477655128172,
+    "contact_min": 0.9929215419607305
+  },
+  {
+    "family": "flat",
+    "condition": "delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.004174972159276016,
+    "stage_cost": 2.5154755881394576e-05,
+    "force_rms": 15.383783973751381,
+    "state_error_mm": 0.007047965012141427,
+    "contact_min": 0.9972037282128948
+  },
+  {
+    "family": "flat",
+    "condition": "delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.0027118120892628017,
+    "stage_cost": 8.881314407050122e-06,
+    "force_rms": 6.604230845504657,
+    "state_error_mm": 0.003079423282275564,
+    "contact_min": 0.9979944091551033
+  },
+  {
+    "family": "flat",
+    "condition": "delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0013289873356742239,
+    "stage_cost": 2.0201455281917042e-06,
+    "force_rms": 2.632697501333139,
+    "state_error_mm": 0.0017256137136768815,
+    "contact_min": 0.9987198297557465
+  },
+  {
+    "family": "flat",
+    "condition": "correct_delay",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.004142111303272512,
+    "stage_cost": 3.7767026428667976e-05,
+    "force_rms": 25.69717342133332,
+    "state_error_mm": 0.007028786031263307,
+    "contact_min": 0.9968347993128799
+  },
+  {
+    "family": "flat",
+    "condition": "correct_delay",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.002385572465103143,
+    "stage_cost": 9.879601260915827e-06,
+    "force_rms": 11.498926613111504,
+    "state_error_mm": 0.003097938897129438,
+    "contact_min": 0.9977154075609858
+  },
+  {
+    "family": "flat",
+    "condition": "correct_delay",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.0011231977662125579,
+    "stage_cost": 1.8936245045249926e-06,
+    "force_rms": 4.429334217475084,
+    "state_error_mm": 0.001729945073866877,
+    "contact_min": 0.9986489028238053
+  },
+  {
+    "family": "flat",
+    "condition": "corner",
+    "wheel_scale": 0.2,
+    "acc_rms": 0.10133343602372533,
+    "stage_cost": 0.012103599100216716,
+    "force_rms": 221.91346225658722,
+    "state_error_mm": 0.09753432977306833,
+    "contact_min": 0.7263217128521584
+  },
+  {
+    "family": "flat",
+    "condition": "corner",
+    "wheel_scale": 0.1,
+    "acc_rms": 0.00335217734358,
+    "stage_cost": 1.416100230743152e-05,
+    "force_rms": 8.892922086076984,
+    "state_error_mm": 0.04296418092821708,
+    "contact_min": 0.9893597194883419
+  },
+  {
+    "family": "flat",
+    "condition": "corner",
+    "wheel_scale": 0.05,
+    "acc_rms": 0.001393754168948409,
+    "stage_cost": 2.2653692942981816e-06,
+    "force_rms": 2.9384854989014584,
+    "state_error_mm": 0.015719164826275177,
+    "contact_min": 0.997707883957907
+  }
+]

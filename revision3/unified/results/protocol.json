@@ -1,0 +1,18 @@
+{
+  "frozen_initial_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "rank": 2,
+  "control_rank": 7,
+  "epochs": 300,
+  "loss": "MSE of normalized nominal action plus 25 times mean squared projected action differences from nominal.",
+  "correction_basis": "Training-only weighted SVD of paired MPC differences, weights 1:4:4 for original/low/wheel-hop coverage; no validation/test labels in the basis.",
+  "candidates": [
+    "retained",
+    "input25",
+    "residual2_initial",
+    "residual2",
+    "residual7"
+  ],
+  "development": "New 61000-series synthetic roads: four off-grid masses, three roads each, sine/multisine/bump/0.15-20-Hz wideband/low. Correct mass and equilibrium; no measured or final test profile.",
+  "selection": "Require <=0.5% overall development stage-cost increase, <=2% increase within each road family, <=5% action-RMSE increase on every validation split, and no force/contact regression. Prefer rank-two compression if it passes; a full residual refit must improve overall cost by >=1%. Otherwise keep the validated policy. Architecture/loss final test data do not select the method.",
+  "scope": "Two trained candidates, one loss weight, final epochs, existing paired data only; matched 0/25 architectures are retained separately."
+}

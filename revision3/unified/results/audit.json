@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "audited_trajectories": 680,
+  "replayed_trajectories": 30,
+  "maximum_errors": {
+    "state_step": 4.440892098500626e-16,
+    "acceleration": 0.0,
+    "projection": 0.0,
+    "metric": 0.0,
+    "replay": 0.0
+  },
+  "min_contact_ratio": 0.37784466873846656,
+  "full_residual_reparameterization_error_N": 2.8421709430404007e-13
+}

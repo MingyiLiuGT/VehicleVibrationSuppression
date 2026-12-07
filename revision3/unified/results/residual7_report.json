@@ -1,0 +1,34 @@
+{
+  "rank": 7,
+  "outputs": 8,
+  "seconds": 26.008019042084925,
+  "initial_validation": {
+    "paired": {
+      "action_rmse_N": 2.7671200577233055,
+      "difference_rmse_N": 1.018087935253729
+    },
+    "low": {
+      "action_rmse_N": 0.9328066436505794,
+      "difference_rmse_N": 0.27776452738373203
+    },
+    "high": {
+      "action_rmse_N": 0.5374794979448416,
+      "difference_rmse_N": 0.06141175870699748
+    }
+  },
+  "validation": {
+    "paired": {
+      "action_rmse_N": 2.7580534538887136,
+      "difference_rmse_N": 1.020874981190963
+    },
+    "low": {
+      "action_rmse_N": 0.9318061894174016,
+      "difference_rmse_N": 0.2760014561245947
+    },
+    "high": {
+      "action_rmse_N": 0.4157679868904664,
+      "difference_rmse_N": 0.0574579298285457
+    }
+  },
+  "sha256": "0ff2ee2988d2da8352d1d9ccb47e5072de6fa86375a0e1098ee676b158ffbc07"
+}

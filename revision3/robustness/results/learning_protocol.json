@@ -1,0 +1,15 @@
+{
+  "initial_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "weights": [
+    0,
+    1,
+    5,
+    25
+  ],
+  "centered_weight": 5,
+  "epochs": 300,
+  "objective": "Projected absolute action MSE plus weighted projected difference MSE and 0.01 raw range excess MSE; zero-input correction differentiated during training.",
+  "symmetry": "Centered error subtracts the per-state mean over mass nodes, equivalent to mean all-pair difference error up to a constant.",
+  "selection": "Use only existing independent validation labels and new 74000-series synthetic development roads. Prefer a simple candidate with improved absolute and difference validation, no family cost increase over 1%, no contact loss. Final tests and measured roads are not used for selection.",
+  "relation": "Common-checkpoint refinement, not a replacement for the original identical-initialization 0/25 ablation. All outcomes retained."
+}

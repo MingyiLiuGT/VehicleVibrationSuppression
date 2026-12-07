@@ -1,0 +1,38 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "calls_per_path": 5000,
+  "all_samples_retained": true,
+  "scope": "Inference only, same features/masses and rotated order; the final manuscript whole-cycle measurements are unchanged.",
+  "compact_expansion_equivalence_N": 3.979039320256561e-13,
+  "methods": {
+    "held": {
+      "retained": {
+        "mean_us": 10.9145718,
+        "p95_us": 24.627050000000008,
+        "max_us": 90.958
+      },
+      "compact": {
+        "mean_us": 10.9045576,
+        "p95_us": 25.791050000000002,
+        "max_us": 190.958
+      },
+      "input25": {
+        "mean_us": 11.683338000000001,
+        "p95_us": 26.62710000000001,
+        "max_us": 100.959
+      }
+    },
+    "changing": {
+      "retained": {
+        "mean_us": 17.6505616,
+        "p95_us": 42.46845000000004,
+        "max_us": 174.917
+      },
+      "compact": {
+        "mean_us": 19.8993022,
+        "p95_us": 46.625,
+        "max_us": 363.0
+      }
+    }
+  }
+}

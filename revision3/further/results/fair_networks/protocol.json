@@ -1,0 +1,27 @@
+{
+  "architecture": [
+    35,
+    128,
+    128,
+    1
+  ],
+  "counterpart": [
+    34,
+    128,
+    128,
+    8
+  ],
+  "weights": [
+    0,
+    25
+  ],
+  "epochs": [
+    1100,
+    800,
+    300
+  ],
+  "initialization": "Identical nominal-300-kg baseline function; input mass row starts at zero; eight-output initialization repeats nominal output.",
+  "matches": "Paired states and all eight labels, normalization, batch order, augmentations, Adam, weight decay, learning rates and final-epoch retention match the archived eight-output ablation.",
+  "deployment": "Common height invariance; subtract each mass-dependent zero-input response; specialize held mass in first-layer bias.",
+  "selection": "Architecture research only. Validation and separately generated development roads decide changes, never final road tests."
+}

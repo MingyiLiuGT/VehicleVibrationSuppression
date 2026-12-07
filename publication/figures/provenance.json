@@ -1,0 +1,80 @@
+[
+  {
+    "number": 1,
+    "sha256": "49515cdebbb82d53596d82bb90ad10249c1be83e32637b4bbc8bbcb652e40d42",
+    "formats": [
+      "emf",
+      "pdf",
+      "png"
+    ],
+    "source": "Author-edited EMF embedded in the current manuscript; PDF extracted from its native Office payload; PNG rendered from that PDF."
+  },
+  {
+    "number": 2,
+    "sha256": "637f76cc0ada2ac2c35ad4179fc7f27781408e442c9d3153ec776ae78f69c09a",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "results/figures/fig2_sweeps.png"
+  },
+  {
+    "number": 3,
+    "sha256": "cc2efe401f359d3c7c280c82754096af1e14e6c60d8ee27c4789cc72f6993b75",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "revision3/robustness/results/final/figures/figure3.png"
+  },
+  {
+    "number": 4,
+    "sha256": "775d26b709a78f51a08094996ca4cb4c52ec55b6fffa45e5902b2b76000436e4",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "revision3/robustness/results/final/figures/figure5.png"
+  },
+  {
+    "number": 5,
+    "sha256": "a81a08e6d782b0f4fe2363b22a0416b5db2a546b4cf0e1c8c7460c128f710090",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "revision3/robustness/results/final/figures/figure6.png"
+  },
+  {
+    "number": 6,
+    "sha256": "8f2850fd6a758284b2d7a580fef643beae37324d0c697165113ac19130856b0a",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "revision3/robustness/results/final/figures/figure7.png"
+  },
+  {
+    "number": 7,
+    "sha256": "61ccc6cfcadfbc35b61f81a2d65fcccb1f4ac0ce185c41577c2da3a88840e729",
+    "formats": [
+      "png"
+    ],
+    "source": "exact embedded manuscript image"
+  },
+  {
+    "number": 8,
+    "sha256": "b564b25dd19a7b314c852172f86d4fcfc40ec679906183a961f2fd29fcc453fc",
+    "formats": [
+      "png",
+      "pdf",
+      "svg"
+    ],
+    "source": "results/road_halfcar/half_measured_road.png"
+  }
+]

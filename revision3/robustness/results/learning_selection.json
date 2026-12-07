@@ -1,0 +1,266 @@
+{
+  "selected": "nominal1",
+  "path": "revision3/robustness/results/nominal1.npz",
+  "candidates": {
+    "original": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.767120057723306,
+          "difference_rmse_N": 1.0180879352537293,
+          "raw_rmse_N": 3.091056232750246
+        },
+        "low": {
+          "action_rmse_N": 0.9328066436505792,
+          "difference_rmse_N": 0.27776452738373164,
+          "raw_rmse_N": 0.9433182421134287
+        },
+        "high": {
+          "action_rmse_N": 0.5374794979448416,
+          "difference_rmse_N": 0.06141175870699823,
+          "raw_rmse_N": 0.5374794979448416
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 1.0,
+          "difference_rmse_N": 1.0
+        },
+        "low": {
+          "action_rmse_N": 1.0,
+          "difference_rmse_N": 1.0
+        },
+        "high": {
+          "action_rmse_N": 1.0,
+          "difference_rmse_N": 1.0
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.0,
+        "multisine": 1.0,
+        "bump": 1.0,
+        "wideband": 1.0,
+        "low": 1.0
+      },
+      "eligible": false,
+      "balanced_log_ratio": 0.0,
+      "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c"
+    },
+    "nominal0": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.5372932635196106,
+          "difference_rmse_N": 1.0147762712560389,
+          "raw_rmse_N": 4.049140340459639
+        },
+        "low": {
+          "action_rmse_N": 0.8541715833103937,
+          "difference_rmse_N": 0.25252140845967824,
+          "raw_rmse_N": 0.961618322631329
+        },
+        "high": {
+          "action_rmse_N": 0.37320012728476976,
+          "difference_rmse_N": 0.061318237658906725,
+          "raw_rmse_N": 0.37320012728476976
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 0.9169436853445423,
+          "difference_rmse_N": 0.9967471729277834
+        },
+        "low": {
+          "action_rmse_N": 0.9157005785974639,
+          "difference_rmse_N": 0.909120436789324
+        },
+        "high": {
+          "action_rmse_N": 0.6943523031330008,
+          "difference_rmse_N": 0.998477147535577
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.001430465313992,
+        "multisine": 1.00013317289979,
+        "bump": 1.0004567478641844,
+        "wideband": 0.9980531276505671,
+        "low": 0.9999962453237614
+      },
+      "eligible": true,
+      "balanced_log_ratio": -0.10660178589922814,
+      "sha256": "5d2b38a27e69c5e74d2dd000b78b0911ff071ccda247f6af42151a628888f738"
+    },
+    "nominal1": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.5421901141855816,
+          "difference_rmse_N": 0.9881550890011195,
+          "raw_rmse_N": 4.1575286855092
+        },
+        "low": {
+          "action_rmse_N": 0.8558456882257082,
+          "difference_rmse_N": 0.2525370951252461,
+          "raw_rmse_N": 0.9588855419201323
+        },
+        "high": {
+          "action_rmse_N": 0.37657720330809097,
+          "difference_rmse_N": 0.06140326674496122,
+          "raw_rmse_N": 0.37657720330809097
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 0.9187133413637321,
+          "difference_rmse_N": 0.9705989578934064
+        },
+        "low": {
+          "action_rmse_N": 0.9174952752012132,
+          "difference_rmse_N": 0.909176911479291
+        },
+        "high": {
+          "action_rmse_N": 0.7006354749306863,
+          "difference_rmse_N": 0.9998617209111773
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.0015070399967405,
+        "multisine": 0.9996184922755353,
+        "bump": 1.002917361968797,
+        "wideband": 0.9969637875450739,
+        "low": 1.0000205719221966
+      },
+      "eligible": true,
+      "balanced_log_ratio": -0.10864204982242708,
+      "sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f"
+    },
+    "nominal5": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.564671242269896,
+          "difference_rmse_N": 0.9644081742811241,
+          "raw_rmse_N": 4.224301146505287
+        },
+        "low": {
+          "action_rmse_N": 0.8826022367239535,
+          "difference_rmse_N": 0.2596663241712469,
+          "raw_rmse_N": 0.97965202955554
+        },
+        "high": {
+          "action_rmse_N": 0.38367668487344436,
+          "difference_rmse_N": 0.05924310505645578,
+          "raw_rmse_N": 0.38367668487344436
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 0.926837718917054,
+          "difference_rmse_N": 0.9472739445053663
+        },
+        "low": {
+          "action_rmse_N": 0.946179192367082,
+          "difference_rmse_N": 0.9348433603709156
+        },
+        "high": {
+          "action_rmse_N": 0.7138443165562733,
+          "difference_rmse_N": 0.9646866708232651
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.0012952981154424,
+        "multisine": 0.999444921165522,
+        "bump": 1.002563693164382,
+        "wideband": 0.9948462194709036,
+        "low": 1.0001678518866024
+      },
+      "eligible": true,
+      "balanced_log_ratio": -0.10431427475062839,
+      "sha256": "70cdc339822fb87c4d3b7b37f6a032b65ce1d8ecf4d126ae54ab926fd434ff80"
+    },
+    "nominal25": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.64027078969895,
+          "difference_rmse_N": 0.9560949780308858,
+          "raw_rmse_N": 4.390610349931743
+        },
+        "low": {
+          "action_rmse_N": 0.9132905203178572,
+          "difference_rmse_N": 0.2715945170576497,
+          "raw_rmse_N": 1.0257519957112515
+        },
+        "high": {
+          "action_rmse_N": 0.4144705660129009,
+          "difference_rmse_N": 0.05752743640918462,
+          "raw_rmse_N": 0.4144705660129009
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 0.954158379333666,
+          "difference_rmse_N": 0.9391084452764942
+        },
+        "low": {
+          "action_rmse_N": 0.9790780613907886,
+          "difference_rmse_N": 0.9777869032298784
+        },
+        "high": {
+          "action_rmse_N": 0.7711374435633553,
+          "difference_rmse_N": 0.9367495349490623
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.0002910450920177,
+        "multisine": 0.9990876592693981,
+        "bump": 0.9990765841374205,
+        "wideband": 0.9956149586079284,
+        "low": 1.0004312753147202
+      },
+      "eligible": true,
+      "balanced_log_ratio": -0.07976422346432856,
+      "sha256": "ea266452304ce9f84df8636ee74db0bb8870c515e9f60d0809c9e5f26286cbe9"
+    },
+    "centered5": {
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.572526287845443,
+          "difference_rmse_N": 0.9776428525327028,
+          "raw_rmse_N": 4.204911412630008
+        },
+        "low": {
+          "action_rmse_N": 0.8783304583213427,
+          "difference_rmse_N": 0.2595697169159534,
+          "raw_rmse_N": 0.9763099217890648
+        },
+        "high": {
+          "action_rmse_N": 0.3824369691329121,
+          "difference_rmse_N": 0.059579575098189355,
+          "raw_rmse_N": 0.3824369691329121
+        }
+      },
+      "validation_ratios": {
+        "paired": {
+          "action_rmse_N": 0.9296764268197426,
+          "difference_rmse_N": 0.9602734878584464
+        },
+        "low": {
+          "action_rmse_N": 0.9415997026821747,
+          "difference_rmse_N": 0.9344955576611763
+        },
+        "high": {
+          "action_rmse_N": 0.7115377806878865,
+          "difference_rmse_N": 0.970165589662553
+        }
+      },
+      "development_cost_ratios": {
+        "sine": 1.0015049003018852,
+        "multisine": 0.9995526347534031,
+        "bump": 1.0028898564054503,
+        "wideband": 0.9955067996714299,
+        "low": 1.0002171700862352
+      },
+      "eligible": true,
+      "balanced_log_ratio": -0.10199909198363438,
+      "sha256": "8cd00883413e2b842a8cbee8260e5e01a95c455c9009c69cdcff91dd52c81829"
+    }
+  },
+  "selection": "All six independent validation action/difference measures improve; every development-family cost increase <=1%; positive tire contact. Among eligible candidates minimize mean log validation-error ratio. Test results not read.",
+  "final_tests_used": false
+}

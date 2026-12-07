@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "trajectories": {
+    "confirmation": 4320,
+    "fresh": 480,
+    "long": 16,
+    "alignment": 48
+  },
+  "maximum_errors": {
+    "dynamics": 4.440892098500626e-16,
+    "acceleration": 0.0,
+    "neural": 6.821210263296962e-13,
+    "predictor": 6.758916343274635e-16,
+    "velocity": 0.0,
+    "road": 0.0,
+    "metrics": 3.661604353055736e-11,
+    "public": 0.0
+  },
+  "minimum_contact": 0.36515361940613966,
+  "max_force": 500.0,
+  "public_replay_samples": 14400,
+  "fixed_profile_averaging_difference": 2.498001805406602e-16,
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "local_scope": "Joint plant/predictor equilibrium linearization, checked against exact NN Jacobians and 60-s nonlinear zero-input trajectories. Parameter vertices and sampled masses are finite checks, not a continuous global certificate."
+}

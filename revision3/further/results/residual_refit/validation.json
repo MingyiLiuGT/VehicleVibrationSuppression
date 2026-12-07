@@ -1,0 +1,17 @@
+{
+  "seconds": 6.609436875092797,
+  "sha256": "e4cec4404d2d1704c80e1ba0d298ede0e3c9c414a87b944f85bf0cece40aaf77",
+  "paired": {
+    "action_rmse_N": 2.768827328337546,
+    "difference_rmse_N": 1.02019136365558
+  },
+  "low": {
+    "action_rmse_N": 0.9328764992560576,
+    "difference_rmse_N": 0.27842445955574513
+  },
+  "high": {
+    "action_rmse_N": 0.5375913125534661,
+    "difference_rmse_N": 0.061363448131189643
+  },
+  "nominal_output_error_N": 1.1368683772161603e-13
+}

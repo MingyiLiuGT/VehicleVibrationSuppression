@@ -1,0 +1,28 @@
+{
+  "initial_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "weights": [
+    0,
+    1,
+    25
+  ],
+  "deployed": [
+    false,
+    true
+  ],
+  "epochs": 300,
+  "rng": 73001,
+  "batch_size": 128,
+  "learning_rates": [
+    3e-05,
+    9e-06
+  ],
+  "domain_weights": [
+    1,
+    4,
+    4
+  ],
+  "raw_objective": "Raw action MSE plus projected mass-difference MSE, as in the preceding training stage.",
+  "deployed_objective": "Zero-corrected projected action and difference MSE plus 0.01 raw range excess MSE.",
+  "interpretation": "Frozen versus raw25 isolates additional training with the preceding objective; paired raw/deployed arms isolate loss handling at fixed difference weight; 0/1/25 within each row isolates continued mass-difference supervision. The common checkpoint already learned mass differences; this does not replace the from-initialization 0/25 ablation.",
+  "selection": "The final deployed1 model is frozen before this ablation. No additional selection from test or measured roads."
+}

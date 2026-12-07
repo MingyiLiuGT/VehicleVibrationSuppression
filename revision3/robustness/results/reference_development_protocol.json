@@ -1,0 +1,25 @@
+{
+  "methods": [
+    "original",
+    "residual2",
+    "observer2",
+    "observer4",
+    "kalman"
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "errors_mm": [
+    0,
+    0.2
+  ],
+  "velocity_noise_sd_m_s": [
+    0,
+    0.001
+  ],
+  "acceleration_noise_sd_m_s2": 0.05,
+  "measurement_fairness": "The same velocity noise stream enters direct state feedback, residual feedback, and observer updates. Acceleration noise enters the residual method only; observers use velocities.",
+  "development": "Same 72000-series synthetic pilot, no final or measured roads.",
+  "selection": "Require recovery of initial reference error without persistent force, retain nominal comfort within 1% on each energetic family and assess sensor/model mismatch."
+}

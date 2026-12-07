@@ -1,0 +1,28 @@
+{
+  "source": "Toyota (GB) PLC, The new Toyota Yaris, UK media information, March 2026",
+  "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/260307-Yaris-Press-Pack.pdf",
+  "verified": "2026-12-04",
+  "pdf_page_1_based": 19,
+  "kerb_mass_kg": [
+    1145,
+    1190
+  ],
+  "gross_mass_kg": 1615,
+  "assumptions": {
+    "equal_corner_load": true,
+    "unsprung_mass_per_corner_kg": 40
+  },
+  "derived_sprung_corner_kg": {
+    "unladen": [
+      246.25,
+      257.5
+    ],
+    "gross": 363.75
+  },
+  "primary_engineering_envelope_kg": [
+    240,
+    360
+  ],
+  "reference_mass_kg": 300,
+  "interpretation": "Illustrative loading scale for a compact passenger car, not a vehicle-specific parameter identification. Existing training nodes were retained; the final roads did not select the range."
+}

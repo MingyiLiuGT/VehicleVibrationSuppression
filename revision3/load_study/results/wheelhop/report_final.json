@@ -1,0 +1,19 @@
+{
+  "name": "final",
+  "weight": 25,
+  "seconds": 21.02814370894339,
+  "initial_sha256": "e765442b6a4f3ca87c67f5a88bfdfccc925904088a31bcf7d42f30679daac338",
+  "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "original_validation": {
+    "action_rmse_N": 2.76657182162767,
+    "difference_rmse_N": 1.0181442666565688
+  },
+  "expanded_validation": {
+    "action_rmse_N": 0.9345426978970347,
+    "difference_rmse_N": 0.2783464008188642
+  },
+  "wheelhop_validation": {
+    "action_rmse_N": 0.5388366146576666,
+    "difference_rmse_N": 0.0645055064805831
+  }
+}

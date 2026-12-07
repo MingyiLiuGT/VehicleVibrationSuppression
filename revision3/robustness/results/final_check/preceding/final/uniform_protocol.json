@@ -1,0 +1,5 @@
+{
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "state_handling": "All NN/MPC paths use the selected held-load predictor. Current road height is supplied separately from the shifted preview, as in the no-preview baseline. An additional common-input-shift experiment perturbs both channels.",
+  "baseline": "Unchanged passive and FFPD trajectories; all forty original road cases retained. Exact nominal prediction matches direct state feedback to numerical precision."
+}

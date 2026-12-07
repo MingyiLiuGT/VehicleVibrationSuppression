@@ -1,0 +1,39 @@
+{
+  "weight": 0,
+  "centering": "nominal",
+  "epochs": 300,
+  "sha256": "5d2b38a27e69c5e74d2dd000b78b0911ff071ccda247f6af42151a628888f738",
+  "initial_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "seconds": 22.614285208001093,
+  "validation": {
+    "paired": {
+      "action_rmse_N": 2.5372932635196106,
+      "difference_rmse_N": 1.0147762712560389,
+      "raw_rmse_N": 4.049140340459639
+    },
+    "low": {
+      "action_rmse_N": 0.8541715833103937,
+      "difference_rmse_N": 0.25252140845967824,
+      "raw_rmse_N": 0.961618322631329
+    },
+    "high": {
+      "action_rmse_N": 0.37320012728476976,
+      "difference_rmse_N": 0.061318237658906725,
+      "raw_rmse_N": 0.37320012728476976
+    }
+  },
+  "history": [
+    {
+      "epoch": 100,
+      "seconds": 7.714218041999629
+    },
+    {
+      "epoch": 200,
+      "seconds": 15.187777500001175
+    },
+    {
+      "epoch": 300,
+      "seconds": 22.612077042000237
+    }
+  ]
+}

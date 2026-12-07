@@ -1,0 +1,5 @@
+{
+  "method": "Stateless backward endpoint extrapolation",
+  "retained_reason": "At a leading timestamp offset, current road values are absent from the new frame. Backward extrapolation amplifies rough measured profiles. The final implementation instead retrieves those already observed elevations from two preceding frames; the parked road height covers startup.",
+  "traces": 240
+}

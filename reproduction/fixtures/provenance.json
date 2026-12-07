@@ -1,0 +1,159 @@
+{
+  "purpose": "Portable regression fixtures; scientific summaries retain all roads.",
+  "files": [
+    {
+      "path": "final/parked_traces/multisine_240.npz",
+      "source": "revision3/robustness/results/final/parked_traces/multisine_240.npz",
+      "source_sha256": "8edf6ba4edbd24eca57103985b62d9ec0b0060a1cce7012030ae1167aae60578",
+      "sha256": "420f004fb6c0e5928b19dec020f4b383f95bc04db01389d72a3be3de1133b321",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final/parked_traces/multisine_300.npz",
+      "source": "revision3/robustness/results/final/parked_traces/multisine_300.npz",
+      "source_sha256": "03e874be5c907f2e6b5056dbb3d20e15b5f65f01842dac168ee16b8ae44766a3",
+      "sha256": "add7a0bfe9744b33e40e695b256bc9144c265ea98f2d60e51f0cb2952be769c8",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final/parked_traces/multisine_360.npz",
+      "source": "revision3/robustness/results/final/parked_traces/multisine_360.npz",
+      "source_sha256": "253fefb48d727e34d090384b79683aac0cf6c8fa1fbb47170d777c35cb21d9bc",
+      "sha256": "a72ce6b110359411b164c4f379e4161ba194932a2d1fc9ee5a87c139d9732fe9",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "reference_final_traces/measured_255_reference_plus.npz",
+      "source": "revision3/robustness/results/reference_final_traces/measured_255_reference_plus.npz",
+      "source_sha256": "70194e931600e86bb2eb188ce69621bd91733d928c753ebf6b306154b43df59e",
+      "sha256": "e7b53891468ed25ef3b4df08bff8af588d47ad92fd247115385572386c3009e7",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "reference_final_traces/measured_255_reference_minus.npz",
+      "source": "revision3/robustness/results/reference_final_traces/measured_255_reference_minus.npz",
+      "source_sha256": "7c250e1b0309ec669960c9996ded4fb81e2cebfa2c0e61a1a140c966794560bf",
+      "sha256": "81b4bdc933d230c946fa9685011c66fc7b098ca1c219b113d75ade91402e0229",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "reference_final_traces/measured_345_reference_plus.npz",
+      "source": "revision3/robustness/results/reference_final_traces/measured_345_reference_plus.npz",
+      "source_sha256": "bf92c8a47677e554359f58807bdbd62cb82e839e4c9c0e5f7bdbb09f81315f4c",
+      "sha256": "118d239a15773b092ddf457caef85e61fdff84480a9b40973ccbaa0b2c51a54c",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "reference_final_traces/measured_345_reference_minus.npz",
+      "source": "revision3/robustness/results/reference_final_traces/measured_345_reference_minus.npz",
+      "source_sha256": "b9e3b452bf40e45dfa8138fc0780f4a10ab319086dc3c5106f43bf8f000cfb2c",
+      "sha256": "955c49dd4f1c66c8e635d95a689774ffc729bce8f60a4bfdc8edd12e9e32f06e",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final/measured_matched.npz",
+      "source": "revision3/robustness/results/final/measured_matched.npz",
+      "source_sha256": "27adc3d48cbabf357a0ea722bd4a00f7e7ff5498450baf41b560e19244020d00",
+      "sha256": "7aa4b5f56c5514de9125375ebdc20cfa1d5e40b5b049eeeb5a9b5b7048aaf427",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final/uniform_common_shift/4500_NN.npz",
+      "source": "revision3/robustness/results/final/uniform_common_shift/4500_NN.npz",
+      "source_sha256": "0617a01a0fab052f55cf493e3fa0913312117947b30e186d122e1859cc1cb9c3",
+      "sha256": "0617a01a0fab052f55cf493e3fa0913312117947b30e186d122e1859cc1cb9c3",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final/uniform_common_shift/4500_MPC.npz",
+      "source": "revision3/robustness/results/final/uniform_common_shift/4500_MPC.npz",
+      "source_sha256": "c40bcb1bc99c1229ff95f643431a97f755d2ccbb7cca6086875420b9f3695e92",
+      "sha256": "c40bcb1bc99c1229ff95f643431a97f755d2ccbb7cca6086875420b9f3695e92",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final/uniform_traces/preview_delay_4500_NN.npz",
+      "source": "revision3/robustness/results/final/uniform_traces/preview_delay_4500_NN.npz",
+      "source_sha256": "3acd80dafa7c4a27eab5ff299fcf24090913f44c5e2ad4f289f7ba7b9e4a1993",
+      "sha256": "3acd80dafa7c4a27eab5ff299fcf24090913f44c5e2ad4f289f7ba7b9e4a1993",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final/uniform_traces/preview_delay_4500_MPC.npz",
+      "source": "revision3/robustness/results/final/uniform_traces/preview_delay_4500_MPC.npz",
+      "source_sha256": "25d1c8fb3abea135879361f4654ffd8c5f89dd6a506195b9dacfbb3085c7ce71",
+      "sha256": "25d1c8fb3abea135879361f4654ffd8c5f89dd6a506195b9dacfbb3085c7ce71",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final_round/predictor/traces/measured_255_aligned_lead20.npz",
+      "source": "revision3/robustness/results/final_round/predictor/traces/measured_255_aligned_lead20.npz",
+      "source_sha256": "f388d0663376fce2a3bc505e93471e073da02668f6107b66a3ed3405792b281d",
+      "sha256": "60e7f3045602e9ef0773d539667286648a74c0eabdb97d99a5d68fd25433f7fa",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final_round/predictor/traces/measured_345_road_noise_05.npz",
+      "source": "revision3/robustness/results/final_round/predictor/traces/measured_345_road_noise_05.npz",
+      "source_sha256": "46ceee81b4d77d1b84f8150780dd59fa78caad376ddab237560907b2b098be47",
+      "sha256": "2a2d1a87b2c40c9ffc96ef79db7f835a734c9f8d1a5bf360aa5d5f6704a4a1d4",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final_round/predictor/alignment_original/4500_aligned_NN.npz",
+      "source": "revision3/robustness/results/final_round/predictor/alignment_original/4500_aligned_NN.npz",
+      "source_sha256": "7e82c90eea51ff3ff89f58f977c294e149f449f95814c8f915ece68fc11fd123",
+      "sha256": "7e82c90eea51ff3ff89f58f977c294e149f449f95814c8f915ece68fc11fd123",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final_check/alignment/4500_aligned_NN.npz",
+      "source": "revision3/robustness/results/final_check/alignment/4500_aligned_NN.npz",
+      "source_sha256": "7e82c90eea51ff3ff89f58f977c294e149f449f95814c8f915ece68fc11fd123",
+      "sha256": "7e82c90eea51ff3ff89f58f977c294e149f449f95814c8f915ece68fc11fd123",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final_round/predictor/alignment_original/4500_aligned_MPC.npz",
+      "source": "revision3/robustness/results/final_round/predictor/alignment_original/4500_aligned_MPC.npz",
+      "source_sha256": "d3c6c9fc5ee22767101bca5d9c7f46fea9b042dc62d3ccdb706729c9a6784067",
+      "sha256": "d3c6c9fc5ee22767101bca5d9c7f46fea9b042dc62d3ccdb706729c9a6784067",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final_check/alignment/4500_aligned_MPC.npz",
+      "source": "revision3/robustness/results/final_check/alignment/4500_aligned_MPC.npz",
+      "source_sha256": "d3c6c9fc5ee22767101bca5d9c7f46fea9b042dc62d3ccdb706729c9a6784067",
+      "sha256": "d3c6c9fc5ee22767101bca5d9c7f46fea9b042dc62d3ccdb706729c9a6784067",
+      "subset": "Complete archived file"
+    },
+    {
+      "path": "final_check/confirmation_traces/measured_255_velocity_aligned.npz",
+      "source": "revision3/robustness/results/final_check/confirmation_traces/measured_255_velocity_aligned.npz",
+      "source_sha256": "ec44ef05c7f81bb7226f464be2bee8052e3611359c6242ad32be7114c8f7188d",
+      "sha256": "9bfcfb2e4363b99e4049522f7a56cddffed9b59e5d325a9f55c174d9c65bab39",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final_check/confirmation_traces/bump_345_combined.npz",
+      "source": "revision3/robustness/results/final_check/confirmation_traces/bump_345_combined.npz",
+      "source_sha256": "2b12617bb00461e3db934ce521e75cad8e98621ea1cf3224264023ff6095bbc5",
+      "sha256": "57169afc4a6e49a369915a9e32828b715466328f4393883c44b22fd5c1bd372c",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final_check/confirmation_traces/measured_345_road_frame_average.npz",
+      "source": "revision3/robustness/results/final_check/confirmation_traces/measured_345_road_frame_average.npz",
+      "source_sha256": "9ade107af343d53c13c19f54f06fd914185a87251bf67d9f1f54301c4ea8571c",
+      "sha256": "1f7ed7a83683dd76203b8ed5b46ed4123d793d49c68223ac104fffada2e47ef3",
+      "subset": "First archived road, all methods and all time samples"
+    },
+    {
+      "path": "final_check/fresh_traces/wideband_255_combined_sensing.npz",
+      "source": "revision3/robustness/results/final_check/fresh_traces/wideband_255_combined_sensing.npz",
+      "source_sha256": "e9a0cf05dd6109abf774756519fcc1d17235731bfbe2710acad73a9608b43d3d",
+      "sha256": "f5be1b253fdfa401d3bc7cc69aeea688de5ba93949d33f1b8d0acb69469c0f8e",
+      "subset": "First archived road, all methods and all time samples"
+    }
+  ]
+}

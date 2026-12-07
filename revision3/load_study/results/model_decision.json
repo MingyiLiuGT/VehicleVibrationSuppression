@@ -1,0 +1,22 @@
+{
+  "selected": "final",
+  "policy_path": "results/mass_optimization/mass_heads_final/policy.npz",
+  "sha256": "e765442b6a4f3ca87c67f5a88bfdfccc925904088a31bcf7d42f30679daac338",
+  "development_mean_cost": {
+    "final": 0.05587133836693995,
+    "lambda1": 0.05616246929676576,
+    "lambda0": 0.05605928863697045,
+    "lambda25": 0.05588176823197295,
+    "MPC": 0.055668851257884205
+  },
+  "relative_to_mpc": {
+    "final": 1.0036373502323181,
+    "lambda1": 1.008867041940472,
+    "lambda0": 1.0070135698916716,
+    "lambda25": 1.0038247057246146,
+    "MPC": 1.0
+  },
+  "candidate_cost_reduction_pct": -0.5210738427523953,
+  "criterion": "At least 1% reduction in mean development cost (one common MPC normalization); no worse action RMSE on either synthetic validation split.",
+  "explanation": "The final network is retained for continuity unless the specified development improvement is achieved. Test scores do not enter this decision."
+}

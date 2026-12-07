@@ -1,36 +1,52 @@
-"""Single entry point: check archived evidence, regenerate figures, or replay mass tests."""
+"""Reproduce the current manuscript from a standalone repository checkout."""
 from pathlib import Path
-import argparse, subprocess, sys
-ROOT = Path(__file__).resolve().parent
+import argparse
+import hashlib
+import json
+import os
+import subprocess
+import sys
 
-def run(script, *args):
-    print(f'Running {script}', flush=True)
-    subprocess.run([sys.executable, str(ROOT / script), *args], cwd=ROOT, check=True)
+ROOT = Path(__file__).resolve().parent
+STUDY = ROOT/'revision3/robustness'
+
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=['check', 'figures', 'mass', 'road'])
-    stage = parser.parse_args().stage
-    if stage == 'check':
-        for name in ['test_core.py', 'validate_results.py', 'analyze_mass_sensitivity.py',
-                     'analyze_optimized_mass.py', 'analyze_revision_details.py', 'validate_road_halfcar.py', 'check_road_coverage.py', 'mass_regime_study.py']:
-            run(name, *(['--check-only'] if name == 'analyze_optimized_mass.py' else ['--check'] if name=='validate_road_halfcar.py' else ['audit'] if name=='mass_regime_study.py' else []))
-    elif stage == 'figures':
-        run('analyze_results.py', '--figures-only')
-        run('plot_supporting_figures.py')
-        run('analyze_optimized_mass.py', '--figures-only')
-        run('validate_road_halfcar.py', '--figures')
-        run('mass_regime_study.py', 'figures')
-    elif stage == 'road':
-        run('validate_road_halfcar.py')
-    else:
-        run('evaluate_paired_mass.py', '--name', 'mass_heads_final', '--split', 'heldout', '--mpc')
-        for name in ['mass_heads_old_estimator', 'original_reference']:
-            run('evaluate_paired_mass.py', '--name', name, '--split', 'heldout')
-        run('mass_regime_study.py', 'validation')
-        run('mass_regime_study.py', 'mpc')
-        run('mass_regime_study.py', 'audit')
-        run('mass_regime_study.py', 'figures')
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('stage', choices=['verify', 'smoke', 'check', 'all', 'figures'])
+    p.add_argument('--output', type=Path, default=ROOT/'replay_results/current')
+    p.add_argument('--train', action='store_true', help='With all, retrain the final-stage candidates and ablations.')
+    a = p.parse_args()
+    if a.train and a.stage != 'all':
+        p.error('--train requires all')
+    if a.stage == 'verify':
+        manifest = json.loads((ROOT/'reproduction/manifest.json').read_text())
+        for row in manifest['files']:
+            f = ROOT/row['path']
+            if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest() != row['sha256']:
+                raise RuntimeError('Missing or changed published file: '+row['path'])
+        print('Verified', len(manifest['files']), 'published files.')
+        return
+    env = os.environ.copy()
+    if a.stage == 'check':
+        source = Path(env.get('ROBUSTNESS_RESULTS', STUDY/'results')).resolve()
+        # Do not report a partial archive as a complete numerical audit.
+        required = ['final/parked_traces/sine_240.npz',
+                    'final_check/confirmation_traces/measured_255_velocity_aligned.npz',
+                    'final_check/fresh_traces/wideband_255_combined_sensing.npz']
+        if any(not (source/x).is_file() for x in required):
+            p.error('Complete trajectories are not included in Git. Run "python reproduce.py all", '
+                    'then use ROBUSTNESS_RESULTS=<output directory> python reproduce.py check. '
+                    'For a quick checkout test, use "python reproduce.py smoke".')
+    if a.stage == 'figures':
+        subprocess.run([sys.executable, str(ROOT/'reproduction/make_publication_figures.py')],
+                       cwd=ROOT, env=env, check=True)
+        return
+    flags = {'smoke':['--smoke'], 'check':['--audit-only'], 'all':['--full']}[a.stage]
+    if a.train: flags.append('--train')
+    subprocess.run([sys.executable, str(STUDY/'run_reproduction.py'), *flags,
+                    '--output', str(a.output.resolve())], cwd=ROOT, env=env, check=True)
+
 
 if __name__ == '__main__':
     main()

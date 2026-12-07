@@ -1,0 +1,23 @@
+[
+  {
+    "weight": 0,
+    "policy_sha256": "64d217e86ce3a554a78694386ec9e2da91f5d59537ebe077fd047e479046e296",
+    "action_rmse_N": 2.4500284031917237,
+    "difference_rmse_N": 1.151869009949823,
+    "zero_equilibrium_residual_N": 0.0
+  },
+  {
+    "weight": 1,
+    "policy_sha256": "86ab3ab6c14bc767d0305d0bf68e4d626c2774be69476e6dba2c283721b1784d",
+    "action_rmse_N": 2.5306308263429016,
+    "difference_rmse_N": 1.0619955027999863,
+    "zero_equilibrium_residual_N": 0.0
+  },
+  {
+    "weight": 25,
+    "policy_sha256": "6c7d7b2a7b68a177061f8d2fe022d5747725eeebc4d4447832cbe51b3a026f2e",
+    "action_rmse_N": 2.7514119166390607,
+    "difference_rmse_N": 0.9218000909272532,
+    "zero_equilibrium_residual_N": 0.0
+  }
+]

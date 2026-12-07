@@ -1,0 +1,136 @@
+{
+  "action": {
+    "mae_N": 1.3169856130603599,
+    "rmse_N": 2.724063890112793,
+    "saturation_mae_N": 0.7760016340966871,
+    "raw_over_pct": 18.665625,
+    "applied_over_pct": 0.0,
+    "difference_rmse_N": 1.0200700909945197
+  },
+  "ordinary_cost_ratio_range": [
+    0.9993786010881663,
+    1.0127683990195784
+  ],
+  "parked_max_mean_mass_error_kg": 0.09606958219846717,
+  "parked_min_contact": 0.19047493760267134,
+  "parked_max_travel_mm": 89.5302625761496,
+  "measured": [
+    {
+      "group": 0,
+      "acc_rms": 0.017206034744288484,
+      "ffpd_rms": 0.023478986055487854,
+      "gain_pct": 26.717300723185033
+    },
+    {
+      "group": 1,
+      "acc_rms": 0.017716393678869118,
+      "ffpd_rms": 0.01745063781260022,
+      "gain_pct": -1.522900590355536
+    },
+    {
+      "group": 2,
+      "acc_rms": 0.011991756980850504,
+      "ffpd_rms": 0.026249742032093626,
+      "gain_pct": 54.31666731738139
+    }
+  ],
+  "measured_gain_all_pct": 30.1657811511418,
+  "loss_cost_ratios": [
+    {
+      "weight": 0,
+      "sine": 1.0053243660519087,
+      "multisine": 1.0079502337924695,
+      "bump": 1.010176146553693,
+      "measured": 1.110458714908564
+    },
+    {
+      "weight": 1,
+      "sine": 1.0024267411328116,
+      "multisine": 1.0042423771453983,
+      "bump": 1.0162507689445779,
+      "measured": 1.1009721252250388
+    },
+    {
+      "weight": 25,
+      "sine": 1.0013648202580254,
+      "multisine": 1.002665934544228,
+      "bump": 1.0129564898061607,
+      "measured": 1.112881852609675
+    }
+  ],
+  "robustness": [
+    {
+      "condition": "nominal",
+      "max_mass_bias_kg": 0.042736291852264685,
+      "max_cost_ratio_to_mpc": 1.1604555035020203,
+      "max_acc_rms_change_vs_nominal_pct": 0.0,
+      "min_contact_ratio": 0.19047493760267134
+    },
+    {
+      "condition": "ks_minus10",
+      "max_mass_bias_kg": 13.376069625185607,
+      "max_cost_ratio_to_mpc": 1.0030482013697415,
+      "max_acc_rms_change_vs_nominal_pct": 566.4121955990421,
+      "min_contact_ratio": 0.17915492198874505
+    },
+    {
+      "condition": "ks_plus10",
+      "max_mass_bias_kg": 10.905417564794845,
+      "max_cost_ratio_to_mpc": 1.039028273895492,
+      "max_acc_rms_change_vs_nominal_pct": 205.13710464283733,
+      "min_contact_ratio": 0.20707134828351578
+    },
+    {
+      "condition": "preload_minus20",
+      "max_mass_bias_kg": 2.081472275542353,
+      "max_cost_ratio_to_mpc": 1.1601981639646965,
+      "max_acc_rms_change_vs_nominal_pct": 0.21829446192278557,
+      "min_contact_ratio": 0.19093763529276828
+    },
+    {
+      "condition": "preload_plus20",
+      "max_mass_bias_kg": 2.0350626393941127,
+      "max_cost_ratio_to_mpc": 1.160448793887096,
+      "max_acc_rms_change_vs_nominal_pct": 0.20372902969960638,
+      "min_contact_ratio": 0.19043193648623866
+    },
+    {
+      "condition": "position_bias_minus1",
+      "max_mass_bias_kg": 2.081472275542353,
+      "max_cost_ratio_to_mpc": 1.1601981639673162,
+      "max_acc_rms_change_vs_nominal_pct": 0.21829446192280777,
+      "min_contact_ratio": 0.19093763529276828
+    },
+    {
+      "condition": "position_bias_plus1",
+      "max_mass_bias_kg": 2.0350626393941127,
+      "max_cost_ratio_to_mpc": 1.1604487936987862,
+      "max_acc_rms_change_vs_nominal_pct": 0.20372902969963969,
+      "min_contact_ratio": 0.19043193648623924
+    },
+    {
+      "condition": "force_bias_minus10",
+      "max_mass_bias_kg": 1.0156946475490543,
+      "max_cost_ratio_to_mpc": 1.1604487936986747,
+      "max_acc_rms_change_vs_nominal_pct": 0.10212091266322831,
+      "min_contact_ratio": 0.19043193648623924
+    },
+    {
+      "condition": "force_bias_plus10",
+      "max_mass_bias_kg": 1.0621042836972947,
+      "max_cost_ratio_to_mpc": 1.1603337757602181,
+      "max_acc_rms_change_vs_nominal_pct": 0.10900814598731046,
+      "min_contact_ratio": 0.19070184344119223
+    }
+  ],
+  "small_mass_head_gains": [
+    0.21458891296015636,
+    -0.2183510912352915,
+    -0.24769188625217708,
+    0.21956088286142483,
+    -0.026679728712353246,
+    -0.025356331041925806,
+    2.278611066006331,
+    -2.5112097715808357
+  ]
+}

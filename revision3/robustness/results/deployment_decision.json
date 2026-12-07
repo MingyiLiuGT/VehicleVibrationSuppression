@@ -1,0 +1,8 @@
+{
+  "policy": "revision3/robustness/results/nominal1.npz",
+  "sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "learning": "Common-checkpoint deployment-aware refinement at selected difference weight 1; unchanged nodal architecture.",
+  "observer": "Held-load four-state predictor with body/wheel design scales 0.002/0.1 m/s^2 and velocity scale 0.001 m/s; final_check/selection.json records the choice. Known velocity delays use a timestamped innovation. Dynamic RLS retains nominal-coordinate force balance and direct equilibrium transport.",
+  "basis": "Independent validation/development selection for learning and analytical local robustness across the parameter envelope for observer gain. Complete confirmation retained, including the initial observer failure.",
+  "weights_and_teacher": "Original MPC weights, force bound, prediction horizon, physical gravity model and training labels retained."
+}

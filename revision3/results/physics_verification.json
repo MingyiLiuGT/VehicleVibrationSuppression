@@ -1,0 +1,14 @@
+{
+  "cases": 100,
+  "errors": {
+    "equilibrium_force": 7.105427357601002e-15,
+    "coordinate_step": 2.5965757322055083e-12,
+    "contact_balance": 1.8189894035458565e-12,
+    "matrices": 5.684341886080801e-13,
+    "warm_force_N": 0.0002845877407651187,
+    "warm_objective": 1.198274730995763e-06,
+    "warm_residual": 2.977092218081623e-06
+  },
+  "static_travel_420_mm": -58.85999999999999,
+  "interpretation": "Mass changes by transfer at body velocity; no impact or rocket term. Nominal coordinates continuous, moving equilibrium coordinates jump by e(old)-e(new)."
+}

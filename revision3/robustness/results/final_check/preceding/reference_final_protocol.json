@@ -1,0 +1,132 @@
+{
+  "learning_selection_sha256": "87fbbbe7f5a148144df47d75d6950aff35accf6c9c8c24fabf19e11192ce53fe",
+  "path": "revision3/robustness/results/nominal1.npz",
+  "methods": {
+    "old_direct": [
+      "revision3/load_study/results/wheelhop/policy_final.npz",
+      "original",
+      "NN"
+    ],
+    "new_direct": [
+      "revision3/robustness/results/nominal1.npz",
+      "original",
+      "NN"
+    ],
+    "new_observer": [
+      "revision3/robustness/results/nominal1.npz",
+      "robust",
+      "NN"
+    ],
+    "mpc_direct": [
+      "revision3/robustness/results/nominal1.npz",
+      "original",
+      "MPC"
+    ],
+    "mpc_observer": [
+      "revision3/robustness/results/nominal1.npz",
+      "robust",
+      "MPC"
+    ]
+  },
+  "conditions": [
+    [
+      "exact",
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_plus",
+      0.2,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_minus",
+      -0.2,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "mass_plus",
+      0.2,
+      0.001,
+      2.0,
+      1.0
+    ],
+    [
+      "mass_minus",
+      0.2,
+      0.001,
+      -2.0,
+      1.0
+    ],
+    [
+      "spring_plus",
+      0.2,
+      0.001,
+      0.0,
+      1.05
+    ],
+    [
+      "spring_minus",
+      0.2,
+      0.001,
+      0.0,
+      0.95
+    ],
+    [
+      "noise_only",
+      0.0,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_small_plus",
+      0.05,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_small_minus",
+      -0.05,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "spring_plus10",
+      0.2,
+      0.001,
+      0.0,
+      1.1
+    ],
+    [
+      "spring_minus10",
+      0.2,
+      0.001,
+      0.0,
+      0.9
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "sine",
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "scope": "Exact and positive reference-error conditions use every road family. Sign and model-uncertainty tests use every measured, low and flat road. Full records retained; measured metrics exclude the existing 2 s run-in.",
+  "observer": "Held-load velocity-innovation predictor, gain design robust; parameters and analytical selection in observer_design.json.",
+  "initialization": "Stored reference enters the initial vibration state. Observer uses only road, applied force and noisy velocities after initialization. Same velocity measurements enter direct feedback."
+}

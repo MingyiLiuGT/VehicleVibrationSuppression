@@ -1,0 +1,76 @@
+{
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "selection_sha256": "21387973b7e0b0e2b523fde54a6880bb20c69e70f24229609813675e81c3f1a4",
+  "cases": [
+    [
+      "velocity_noise",
+      {}
+    ],
+    [
+      "road_frame_average",
+      {
+        "road_sd": 0.0005,
+        "noise_mode": "frame",
+        "average": true
+      }
+    ],
+    [
+      "velocity_aligned",
+      {
+        "delay": 1,
+        "compensate": true
+      }
+    ],
+    [
+      "combined",
+      {
+        "ks": 0.9,
+        "cs": 0.8,
+        "kt": 0.9,
+        "mass_error": 2
+      }
+    ],
+    [
+      "combined_sensing",
+      {
+        "ks": 0.9,
+        "cs": 0.8,
+        "kt": 0.9,
+        "mass_error": 2,
+        "road_sd": 0.0001,
+        "noise_mode": "frame",
+        "average": true,
+        "delay": 1,
+        "compensate": true
+      }
+    ]
+  ],
+  "methods": [
+    [
+      "new_NN",
+      0.1,
+      "NN"
+    ],
+    [
+      "new_MPC",
+      0.1,
+      "MPC"
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "sine",
+    "multisine",
+    "bump",
+    "wideband",
+    "low",
+    "flat"
+  ],
+  "scope": "Four new independently generated synthetic roads per family, IDs 920000+10*family_index+0..3. Frozen after development selection, without retraining.",
+  "sensor_noise": "Same independent measurement realizations for every controller/gain arm. Frame errors affect all 30 received elevations; profile errors are fixed to road location and therefore persist across repeated frames.",
+  "averaging": "Optional arithmetic mean of up to three already received observations at each same road coordinate. No future truth or fitted delay is supplied.",
+  "velocity_delay": "One sample, known from acquisition timestamps. Compensation uses a delayed innovation and exact propagation of applied inputs."
+}

@@ -1,0 +1,25 @@
+{
+  "weights": [
+    0,
+    25
+  ],
+  "architecture": [
+    34,
+    128,
+    128,
+    8
+  ],
+  "stages": [
+    1100,
+    800
+  ],
+  "batch_size": 128,
+  "initialization": "Both arms identically initialized from baseline at 300 kg before any paired training.",
+  "selection": "Final epoch in each stage, no early stopping or test selection.",
+  "data_sha256": {
+    "code/results/mass_optimization/paired_dense/paired_dataset.npz": "875e8033e93d4338fe54fc085fc79bd10c67b7f5f7f18213224716494d25c6d5",
+    "code/results/road_coverage/dataset.npz": "bfb3ce8b115b216915436e4d238d59c1e27a02cc0d4bb02a786e390e0e57496b"
+  },
+  "evaluation": "Same paired held-out actions; same broad roads; true mass first, fixed mass reference. Physical payload and inertial switch separately.",
+  "preprocessing": "Identical normalization, preview centering and sign augmentation in stage 2."
+}

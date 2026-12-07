@@ -1,0 +1,13 @@
+{
+  "weight": 0,
+  "seconds": 87.59570200002054,
+  "test": {
+    "action_rmse_N": 2.4523547130274403,
+    "difference_rmse_N": 1.1522247388908018
+  },
+  "expanded_validation": {
+    "action_rmse_N": 0.785332636855292,
+    "difference_rmse_N": 0.27384829647349457
+  },
+  "sha256": "64d217e86ce3a554a78694386ec9e2da91f5d59537ebe077fd047e479046e296"
+}

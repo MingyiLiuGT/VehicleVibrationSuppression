@@ -1,0 +1,25 @@
+{
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "gain_candidates": [
+    0.2,
+    0.1,
+    0.05
+  ],
+  "fixed_body_scale": 0.002,
+  "velocity_design_sd": 0.001,
+  "development_ids": [
+    910000,
+    910001,
+    910010,
+    910011,
+    910020,
+    910021,
+    910030,
+    910031,
+    910040,
+    910041
+  ],
+  "selection": "Use the local vertex grid and fresh synthetic development only. Preserve noiseless responses; evaluate sensor-noise and reference-error tradeoffs before any confirmation.",
+  "road_noise": "Current-channel noise for direct comparison; both independent-frame and fixed-profile noise are additionally tested before adopting repeated-sample averaging.",
+  "held_policy": "Unchanged nominal1 model; no retraining or test-selected policy."
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "models": [
+    "residual2",
+    "residual7"
+  ],
+  "exact_weight_hashes": true,
+  "comment": "Repeated the same deterministic training while recording validation in the deployed centered coordinates. Final weights and selection evidence are unchanged."
+}

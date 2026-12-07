@@ -1,0 +1,10 @@
+# Preserve archived bytes and checksums on every platform.
+* -text
+*.csv whitespace=cr-at-eol
+*.svg -whitespace
+results/road_halfcar/source/* -whitespace
+*.npz binary
+*.png binary
+*.pdf binary
+*.emf binary
+*.gz binary

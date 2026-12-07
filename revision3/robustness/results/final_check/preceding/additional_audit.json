@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "trajectories": 160,
+  "maximum_errors": {
+    "dynamics": 4.440892098500626e-16,
+    "outputs": 0.0,
+    "neural_raw": 5.115907697472721e-13,
+    "observer": 4.440892098500626e-16,
+    "metrics": 0.0,
+    "public_replay": 0.0
+  },
+  "min_contact_ratio": 0.47733438675661694,
+  "max_force": 500.0,
+  "public_replay_samples": 1200,
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f"
+}

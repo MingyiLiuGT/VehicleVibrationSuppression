@@ -1,0 +1,991 @@
+{
+  "status": "passed",
+  "datasets": [
+    {
+      "dataset": "original",
+      "split": "train",
+      "scenarios": 80,
+      "samples": 40000,
+      "scenario_ids": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1079
+      ],
+      "file_sha256": "d98c772417c1eacdd5ec30786850b90e38e94bdba0c9413eae45fb7c3778b5ee",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "original",
+      "split": "validation",
+      "scenarios": 16,
+      "samples": 8000,
+      "scenario_ids": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "file_sha256": "d98c772417c1eacdd5ec30786850b90e38e94bdba0c9413eae45fb7c3778b5ee",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "original",
+      "split": "test",
+      "scenarios": 16,
+      "samples": 8000,
+      "scenario_ids": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3009,
+        3010,
+        3011,
+        3012,
+        3013,
+        3014,
+        3015
+      ],
+      "file_sha256": "d98c772417c1eacdd5ec30786850b90e38e94bdba0c9413eae45fb7c3778b5ee",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "paired",
+      "split": "train",
+      "scenarios": 80,
+      "samples": 20000,
+      "scenario_ids": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1079
+      ],
+      "file_sha256": "875e8033e93d4338fe54fc085fc79bd10c67b7f5f7f18213224716494d25c6d5",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "paired",
+      "split": "validation",
+      "scenarios": 16,
+      "samples": 4000,
+      "scenario_ids": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "file_sha256": "875e8033e93d4338fe54fc085fc79bd10c67b7f5f7f18213224716494d25c6d5",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "paired",
+      "split": "test",
+      "scenarios": 16,
+      "samples": 4000,
+      "scenario_ids": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3009,
+        3010,
+        3011,
+        3012,
+        3013,
+        3014,
+        3015
+      ],
+      "file_sha256": "875e8033e93d4338fe54fc085fc79bd10c67b7f5f7f18213224716494d25c6d5",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "low",
+      "split": "train",
+      "scenarios": 48,
+      "samples": 11520,
+      "scenario_ids": [
+        21000,
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010,
+        21011,
+        21012,
+        21013,
+        21014,
+        21015,
+        21016,
+        21017,
+        21018,
+        21019,
+        21020,
+        21021,
+        21022,
+        21023,
+        21024,
+        21025,
+        21026,
+        21027,
+        21028,
+        21029,
+        21030,
+        21031,
+        21032,
+        21033,
+        21034,
+        21035,
+        21036,
+        21037,
+        21038,
+        21039,
+        21040,
+        21041,
+        21042,
+        21043,
+        21044,
+        21045,
+        21046,
+        21047
+      ],
+      "file_sha256": "bfb3ce8b115b216915436e4d238d59c1e27a02cc0d4bb02a786e390e0e57496b",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "low",
+      "split": "validation",
+      "scenarios": 12,
+      "samples": 2880,
+      "scenario_ids": [
+        22000,
+        22001,
+        22002,
+        22003,
+        22004,
+        22005,
+        22006,
+        22007,
+        22008,
+        22009,
+        22010,
+        22011
+      ],
+      "file_sha256": "bfb3ce8b115b216915436e4d238d59c1e27a02cc0d4bb02a786e390e0e57496b",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "wide",
+      "split": "train",
+      "scenarios": 32,
+      "samples": 6400,
+      "scenario_ids": [
+        47000,
+        47001,
+        47002,
+        47003,
+        47004,
+        47005,
+        47006,
+        47007,
+        47008,
+        47009,
+        47010,
+        47011,
+        47012,
+        47013,
+        47014,
+        47015,
+        47016,
+        47017,
+        47018,
+        47019,
+        47020,
+        47021,
+        47022,
+        47023,
+        47024,
+        47025,
+        47026,
+        47027,
+        47028,
+        47029,
+        47030,
+        47031
+      ],
+      "file_sha256": "1b77de0df60506390da4b7d481e9e9f801f20b6217fe5a4aa886d3164db42e2d",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    },
+    {
+      "dataset": "wide",
+      "split": "validation",
+      "scenarios": 8,
+      "samples": 1600,
+      "scenario_ids": [
+        48000,
+        48001,
+        48002,
+        48003,
+        48004,
+        48005,
+        48006,
+        48007
+      ],
+      "file_sha256": "1b77de0df60506390da4b7d481e9e9f801f20b6217fe5a4aa886d3164db42e2d",
+      "synthetic_preview_provenance": "Every window regenerated and matched to its declared synthetic road."
+    }
+  ],
+  "cross_split_checks": [
+    {
+      "left": "original_train",
+      "right": "original_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_train",
+      "right": "original_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_train",
+      "right": "paired_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_train",
+      "right": "paired_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_train",
+      "right": "low_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_train",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_validation",
+      "right": "original_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_validation",
+      "right": "paired_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_validation",
+      "right": "paired_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_validation",
+      "right": "low_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_validation",
+      "right": "wide_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "paired_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "paired_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "low_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "low_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "wide_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "original_test",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_train",
+      "right": "paired_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_train",
+      "right": "paired_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_train",
+      "right": "low_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_train",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_validation",
+      "right": "paired_test",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_validation",
+      "right": "low_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_validation",
+      "right": "wide_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_test",
+      "right": "low_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_test",
+      "right": "low_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_test",
+      "right": "wide_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "paired_test",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "low_train",
+      "right": "low_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "low_train",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "low_validation",
+      "right": "wide_train",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    },
+    {
+      "left": "wide_train",
+      "right": "wide_validation",
+      "scenario_overlap": 0,
+      "feature_overlap_after_height_and_sign_symmetry": 0,
+      "preview_overlap_after_height_and_sign_symmetry": 0
+    }
+  ],
+  "paired_lineage": [
+    {
+      "split": "train",
+      "paired_source": "Every second source row, with the road split unchanged; all mass labels remain together."
+    },
+    {
+      "split": "validation",
+      "paired_source": "Every second source row, with the road split unchanged; all mass labels remain together."
+    },
+    {
+      "split": "test",
+      "paired_source": "Every second source row, with the road split unchanged; all mass labels remain together."
+    }
+  ],
+  "normalization": {
+    "mean_max_error": 0.0,
+    "scale_max_error": 0.0
+  },
+  "offgrid": "Validation/test subsetting only; all four masses absent from the training grid.",
+  "closed_loop_tests": [
+    {
+      "family": "sine",
+      "count": 8,
+      "ids": [
+        4000,
+        4001,
+        4002,
+        4003,
+        4004,
+        4005,
+        4006,
+        4007
+      ],
+      "sha256": "37fac3ac70fed165f295b6e61440fd43f794e74872f066f783146fdb45a83ef1"
+    },
+    {
+      "family": "multisine",
+      "count": 12,
+      "ids": [
+        16100,
+        16101,
+        16102,
+        16103,
+        16104,
+        16105,
+        16106,
+        16107,
+        16108,
+        16109,
+        16110,
+        16111
+      ],
+      "sha256": "51bd86dfc18ffa6796925628a3813cfe7a5689bb8096383e7b513c95da75ac45"
+    },
+    {
+      "family": "bump",
+      "count": 8,
+      "ids": [
+        4300,
+        4301,
+        4302,
+        4303,
+        4304,
+        4305,
+        4306,
+        4307
+      ],
+      "sha256": "a98c8766299c26e45b5ac84bb76531f0f8ea0711fa32447e6137ac57e8609d39"
+    },
+    {
+      "family": "low",
+      "count": 8,
+      "ids": [
+        32000,
+        32001,
+        32002,
+        32003,
+        32004,
+        32005,
+        32006,
+        32007
+      ],
+      "sha256": "c62fbd98a9cb748b838570a37cf412eeb85230f7ec87add0b089c3d0efe512aa"
+    },
+    {
+      "family": "flat",
+      "count": 8,
+      "ids": [
+        32000,
+        32001,
+        32002,
+        32003,
+        32004,
+        32005,
+        32006,
+        32007
+      ],
+      "sha256": "acb84bd5e9ca47c66914cc615a6d422df29b1f7475ad2a46238f29b74f232192"
+    },
+    {
+      "family": "measured",
+      "count": 24,
+      "ids": [
+        31000,
+        31001,
+        31002,
+        31003,
+        31004,
+        31005,
+        31006,
+        31007,
+        31008,
+        31009,
+        31010,
+        31011,
+        31012,
+        31013,
+        31014,
+        31015,
+        31016,
+        31017,
+        31018,
+        31019,
+        31020,
+        31021,
+        31022,
+        31023
+      ],
+      "sha256": "bca981b89f0536ef3dfd31165718df297453917951df16471b10bba2971c8b24"
+    }
+  ],
+  "measured_evaluation_intervals": [
+    {
+      "group": "original",
+      "segment": 0,
+      "start_m": 20,
+      "end_m": 80
+    },
+    {
+      "group": "original",
+      "segment": 1,
+      "start_m": 80,
+      "end_m": 140
+    },
+    {
+      "group": "original",
+      "segment": 2,
+      "start_m": 140,
+      "end_m": 200
+    },
+    {
+      "group": "original",
+      "segment": 3,
+      "start_m": 200,
+      "end_m": 260
+    },
+    {
+      "group": "original",
+      "segment": 4,
+      "start_m": 260,
+      "end_m": 320
+    },
+    {
+      "group": "original",
+      "segment": 5,
+      "start_m": 320,
+      "end_m": 380
+    },
+    {
+      "group": "original",
+      "segment": 6,
+      "start_m": 380,
+      "end_m": 440
+    },
+    {
+      "group": "original",
+      "segment": 7,
+      "start_m": 440,
+      "end_m": 500
+    },
+    {
+      "group": "additional",
+      "segment": 0,
+      "start_m": 1020,
+      "end_m": 1080
+    },
+    {
+      "group": "additional",
+      "segment": 1,
+      "start_m": 1080,
+      "end_m": 1140
+    },
+    {
+      "group": "additional",
+      "segment": 2,
+      "start_m": 1140,
+      "end_m": 1200
+    },
+    {
+      "group": "additional",
+      "segment": 3,
+      "start_m": 1200,
+      "end_m": 1260
+    },
+    {
+      "group": "additional",
+      "segment": 4,
+      "start_m": 1260,
+      "end_m": 1320
+    },
+    {
+      "group": "additional",
+      "segment": 5,
+      "start_m": 1320,
+      "end_m": 1380
+    },
+    {
+      "group": "additional",
+      "segment": 6,
+      "start_m": 1380,
+      "end_m": 1440
+    },
+    {
+      "group": "additional",
+      "segment": 7,
+      "start_m": 1440,
+      "end_m": 1500
+    },
+    {
+      "group": "centered",
+      "segment": 0,
+      "start_m": 2020,
+      "end_m": 2080
+    },
+    {
+      "group": "centered",
+      "segment": 1,
+      "start_m": 2080,
+      "end_m": 2140
+    },
+    {
+      "group": "centered",
+      "segment": 2,
+      "start_m": 2140,
+      "end_m": 2200
+    },
+    {
+      "group": "centered",
+      "segment": 3,
+      "start_m": 2200,
+      "end_m": 2260
+    },
+    {
+      "group": "centered",
+      "segment": 4,
+      "start_m": 2260,
+      "end_m": 2320
+    },
+    {
+      "group": "centered",
+      "segment": 5,
+      "start_m": 2320,
+      "end_m": 2380
+    },
+    {
+      "group": "centered",
+      "segment": 6,
+      "start_m": 2380,
+      "end_m": 2440
+    },
+    {
+      "group": "centered",
+      "segment": 7,
+      "start_m": 2440,
+      "end_m": 2500
+    }
+  ],
+  "predictor_sets": [
+    {
+      "group": "development",
+      "road_ids": [
+        910000,
+        910001,
+        910010,
+        910011,
+        910020,
+        910021,
+        910030,
+        910031,
+        910040,
+        910041
+      ],
+      "overlap_with_training_validation_test_previews": 0,
+      "flat_road_note": "Zero windows on flat roads and before/after bumps are deliberately identical; all nonzero development/confirmation preview windows differ."
+    },
+    {
+      "group": "fresh_confirmation",
+      "road_ids": [
+        920000,
+        920001,
+        920002,
+        920003,
+        920010,
+        920011,
+        920012,
+        920013,
+        920020,
+        920021,
+        920022,
+        920023,
+        920030,
+        920031,
+        920032,
+        920033,
+        920040,
+        920041,
+        920042,
+        920043,
+        920050,
+        920051,
+        920052,
+        920053
+      ],
+      "overlap_with_training_validation_test_previews": 0,
+      "flat_road_note": "Zero windows on flat roads and before/after bumps are deliberately identical; all nonzero development/confirmation preview windows differ."
+    }
+  ],
+  "distinction": "Measured segments are from one road source, with non-overlapping evaluation intervals and overlapping padding within each group. They are not independent source roads. Existing tests have been revisited during revision and are treated as regression evidence; the final predictor also receives a fresh frozen synthetic confirmation set.",
+  "training_code": [
+    "run_experiments.py",
+    "train_mass_heads.py",
+    "refine_road_coverage.py",
+    "revision3/load_study/wheelhop_coverage.py",
+    "revision3/robustness/learning.py"
+  ],
+  "final_policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f"
+}

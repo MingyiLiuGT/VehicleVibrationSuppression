@@ -1,0 +1,62 @@
+{
+  "primary_masses": [
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345,
+    360
+  ],
+  "non_training_masses": [
+    255,
+    285,
+    315,
+    345
+  ],
+  "extended_masses": [
+    200,
+    420
+  ],
+  "training_grid": [
+    200,
+    240,
+    270,
+    300,
+    330,
+    360,
+    420,
+    450
+  ],
+  "estimator_bounds": [
+    180,
+    480
+  ],
+  "selection": {
+    "candidate": "matched ordinary mass-input NN, weight 25",
+    "requirement": "At least 1% mean development-cost improvement over the frozen final NN, no road-family cost deterioration greater than 3%, and no more than 2% action-RMSE degradation on any existing validation split. Otherwise preserve current final NN."
+  },
+  "development_masses": [
+    250,
+    280,
+    320,
+    350
+  ],
+  "development_roads": [
+    54000,
+    54001,
+    54002,
+    54003,
+    54004,
+    54005,
+    54006,
+    54007,
+    54008,
+    54009,
+    54010,
+    54011
+  ],
+  "final_road_selection": "All existing cases within each family; no final road is used for selection. Existing results can be reused only when policy and protocols match."
+}

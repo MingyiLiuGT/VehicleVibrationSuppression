@@ -13,7 +13,7 @@
       "internal_api": "openmp",
       "num_threads": 1,
       "prefix": "libomp",
-      "filepath": "/Users/wengweng/Documents/Code/Projects/Vibration Suppression IJDC/new_code/.deps/sklearn/.dylibs/libomp.dylib",
+      "filepath": "sklearn/.dylibs/libomp.dylib",
       "version": null
     }
   ],
@@ -27,5 +27,6 @@
     "identification_diagnostic.py": "41f8a9980c73d98f86a4f4871715e9de8e5db723ea41e47249df34c792088a6f",
     "run_experiments.py": "40cb484467bb215474013bb351bf96196e9b6aa617da81ffcccb03e00ddcd501"
   },
-  "data": "All road inputs are generated synthetic profiles; no measured road or HIL data are used."
+  "data": "All road inputs are generated synthetic profiles; no measured road or HIL data are used.",
+  "path_note": "Host-specific library prefix omitted; archived platform, versions and source hashes are unchanged."
 }

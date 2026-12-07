@@ -1,0 +1,8 @@
+{
+  "initial_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "epochs": 250,
+  "learning_rate": 1e-05,
+  "weight": 25,
+  "method": "Fix hidden features and nominal head. Optimize only residual mass output columns using zero-equilibrium features and paired actions.",
+  "acceptance": "At least 10% paired-validation difference-RMSE improvement, no more than 2% action-RMSE degradation on any validation split, and no more than 1% mean development-cost increase. No final tests select the candidate."
+}

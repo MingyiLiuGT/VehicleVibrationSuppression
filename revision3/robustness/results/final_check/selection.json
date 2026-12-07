@@ -1,0 +1,12 @@
+{
+  "wheel_scale": 0.1,
+  "body_scale": 0.002,
+  "velocity_scale": 0.001,
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f",
+  "basis": "Choose the smallest departure from the original wheel scale among 0.2, 0.1 and 0.05 that is Schur on the full specified mass/parameter vertex grid, preserves exact nominal responses and keeps noisy/reference development family-cost increase below 1%.",
+  "local_max_radius": 0.9989969911912397,
+  "development_max_noisy_family_cost_ratio": 1.0080764124909056,
+  "tradeoff": "Lower wheel innovation increases current-road white-noise sensitivity slightly. Repeated same-location frame averaging helps independent frame noise but cannot remove fixed-profile error; it remains an optional sensing comparison, not a compulsory extra controller.",
+  "velocity_delay": "Known one-sample latency is handled by a past-time innovation and forward propagation through recorded inputs; no unknown-delay estimator.",
+  "confirmation_used_for_selection": false
+}

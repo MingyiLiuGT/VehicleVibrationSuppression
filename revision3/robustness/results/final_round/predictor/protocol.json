@@ -1,0 +1,131 @@
+{
+  "methods": {
+    "prior": null,
+    "current0": 0.0,
+    "current05": 0.0005,
+    "current2": 0.002
+  },
+  "conditions": [
+    [
+      "exact",
+      {}
+    ],
+    [
+      "reference",
+      {
+        "error_mm": 0.2
+      }
+    ],
+    [
+      "road_plus",
+      {
+        "road_bias": 0.0005
+      }
+    ],
+    [
+      "road_minus",
+      {
+        "road_bias": -0.0005
+      }
+    ],
+    [
+      "road_noise",
+      {
+        "road_noise": 0.0005
+      }
+    ],
+    [
+      "road_lag",
+      {
+        "road_shift": -2
+      }
+    ],
+    [
+      "road_lead",
+      {
+        "road_shift": 2
+      }
+    ],
+    [
+      "common_lag",
+      {
+        "road_shift": -2,
+        "preview_shift": -2
+      }
+    ],
+    [
+      "common_lead",
+      {
+        "road_shift": 2,
+        "preview_shift": 2
+      }
+    ],
+    [
+      "velocity_high",
+      {
+        "velocity_sd": 0.005
+      }
+    ],
+    [
+      "spring_minus",
+      {
+        "ks": 0.9
+      }
+    ],
+    [
+      "spring_plus",
+      {
+        "ks": 1.1
+      }
+    ],
+    [
+      "damping_minus",
+      {
+        "cs": 0.8
+      }
+    ],
+    [
+      "damping_plus",
+      {
+        "cs": 1.2
+      }
+    ],
+    [
+      "tire_minus",
+      {
+        "kt": 0.9
+      }
+    ],
+    [
+      "tire_plus",
+      {
+        "kt": 1.1
+      }
+    ],
+    [
+      "mass_minus",
+      {
+        "mass_error": -2
+      }
+    ],
+    [
+      "mass_plus",
+      {
+        "mass_error": 2
+      }
+    ],
+    [
+      "velocity_lag",
+      {
+        "velocity_shift": -1
+      }
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "design": "Current measurement correction; road covariance E E^T sigma_r^2. All four candidates retain the same four states, measurements and controller weights.",
+  "development": "Fresh 83000-series synthetic roads, two per family, 8 s; flat/low 16 s. All candidates and conditions are retained.",
+  "decision": "Require nominal/noisy vibration and reference recovery, positive contact and robust local poles. Prefer the smallest road covariance that removes most road-mismatch amplification without worsening velocity-noise response. Measured roads excluded from selection."
+}

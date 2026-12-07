@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "trajectories": {
+    "parked_traces": 2720,
+    "loss_traces": 544,
+    "robustness_traces": 2592,
+    "dynamic": 1584
+  },
+  "total_trajectories": 7440,
+  "errors": {
+    "acceleration": 0.0,
+    "discrete_step": 4.440892098500626e-16,
+    "calibration": 1.7053025658242404e-13,
+    "initial_state": 0.0,
+    "force_projection": 0.0,
+    "force_bound": 0.0,
+    "rls": 1.1368683772161603e-13,
+    "csv_metrics": 4.336808689942018e-19
+  },
+  "min_contact": {
+    "parked_traces": 0.19041970038886852,
+    "loss_traces": 0.16861576204782658,
+    "robustness_traces": 0.17915492198874505,
+    "dynamic": 0.19043193648623924
+  },
+  "max_physical_travel_mm": {
+    "parked_traces": 116.93531893451896,
+    "loss_traces": 89.56126569164309,
+    "robustness_traces": 97.45432368364423,
+    "dynamic": 129.98355130097787
+  }
+}

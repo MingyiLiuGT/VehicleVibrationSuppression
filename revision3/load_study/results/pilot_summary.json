@@ -1,0 +1,1202 @@
+[
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 2.0278673162266503,
+    "stage_cost": 4.219941591017618,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 438.29060716723217
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.3923136256355366,
+    "stage_cost": 0.31943656343898613,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 392.1504091680452
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.37659516015345246,
+    "stage_cost": 0.31381214605314695,
+    "mass_abs_error_kg": 0.1072600323843839,
+    "force_rms_N": 390.4060398166069
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.3765917512508579,
+    "stage_cost": 0.31381149007125253,
+    "mass_abs_error_kg": 0.1072600323843839,
+    "force_rms_N": 390.4092337273573
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.37667709369003144,
+    "stage_cost": 0.31381901773971826,
+    "mass_abs_error_kg": 0.045970563588316776,
+    "force_rms_N": 390.3556307828376
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.3765884335986552,
+    "stage_cost": 0.31380664892510085,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 390.3861951625254
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.3750118816861166,
+    "stage_cost": 0.3126761881488085,
+    "mass_abs_error_kg": 0.1072600323843839,
+    "force_rms_N": 391.38644478136206
+  },
+  {
+    "family": "sine",
+    "mass": 200,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.38583498477855943,
+    "stage_cost": 0.3260115344565148,
+    "mass_abs_error_kg": 0.1072600323843839,
+    "force_rms_N": 389.80400100346833
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.27558578198720596,
+    "stage_cost": 0.15804394066961225,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 397.4280508517754
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.2756242222203793,
+    "stage_cost": 0.1580481863425267,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 397.4221956086623
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.27562670144732127,
+    "stage_cost": 0.15804913174560745,
+    "mass_abs_error_kg": 0.10726003238437443,
+    "force_rms_N": 397.4242153218649
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.2756262448801505,
+    "stage_cost": 0.1580484829921708,
+    "mass_abs_error_kg": 0.10726003238437443,
+    "force_rms_N": 397.4250623186569
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.27586765578550804,
+    "stage_cost": 0.1580835116139121,
+    "mass_abs_error_kg": 0.14848695442230928,
+    "force_rms_N": 397.38785352710585
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.27558578198720596,
+    "stage_cost": 0.15804394066961225,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 397.4280508517754
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.2751766847639847,
+    "stage_cost": 0.15797525147482602,
+    "mass_abs_error_kg": 0.10726003238437443,
+    "force_rms_N": 397.5304145721262
+  },
+  {
+    "family": "sine",
+    "mass": 300,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.2767151608938033,
+    "stage_cost": 0.15891641649220264,
+    "mass_abs_error_kg": 0.10726003238437443,
+    "force_rms_N": 395.8061798067158
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 1.1143049288776392,
+    "stage_cost": 1.258074165941434,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 446.7833646996475
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.1972067459353485,
+    "stage_cost": 0.07969028923217532,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 398.28837746463745
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.19925903211090112,
+    "stage_cost": 0.08049841373120321,
+    "mass_abs_error_kg": 0.10726003238429864,
+    "force_rms_N": 399.7781210174804
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.19925939161507808,
+    "stage_cost": 0.08049843383359721,
+    "mass_abs_error_kg": 0.10726003238429864,
+    "force_rms_N": 399.780297897448
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.19951968923627963,
+    "stage_cost": 0.08053143070538442,
+    "mass_abs_error_kg": 0.19766814910032227,
+    "force_rms_N": 399.7507278503979
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.19923151155577698,
+    "stage_cost": 0.08049561032471922,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 399.7802494054884
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.19907072019681551,
+    "stage_cost": 0.08051245310213088,
+    "mass_abs_error_kg": 0.10726003238429864,
+    "force_rms_N": 399.7841400187846
+  },
+  {
+    "family": "sine",
+    "mass": 420,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.19989922218836767,
+    "stage_cost": 0.08074225967085716,
+    "mass_abs_error_kg": 0.10726003238429864,
+    "force_rms_N": 398.26100679573466
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 1.5193826868036027,
+    "stage_cost": 2.3242505425494326,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 486.1028858422328
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.24744261775580276,
+    "stage_cost": 0.06964599222702181,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 310.86226644392815
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.24825293897719666,
+    "stage_cost": 0.07006474388103598,
+    "mass_abs_error_kg": 0.11695295445778697,
+    "force_rms_N": 312.1989990904741
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.24846497503564113,
+    "stage_cost": 0.07019535826338233,
+    "mass_abs_error_kg": 0.11695295445778697,
+    "force_rms_N": 312.16540459611787
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.2513167016351536,
+    "stage_cost": 0.07183490906361174,
+    "mass_abs_error_kg": 0.04507387808975005,
+    "force_rms_N": 311.4434251006092
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.2506822987606982,
+    "stage_cost": 0.07150353576880263,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 312.2063734030008
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.2476741445716667,
+    "stage_cost": 0.0696505222074519,
+    "mass_abs_error_kg": 0.11695295445778697,
+    "force_rms_N": 313.09350534009576
+  },
+  {
+    "family": "multisine",
+    "mass": 200,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.24095251439454737,
+    "stage_cost": 0.06723717759257637,
+    "mass_abs_error_kg": 0.11695295445778697,
+    "force_rms_N": 311.05796222601845
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.1953934612840873,
+    "stage_cost": 0.042747141974295945,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 316.6301617486477
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.19466943364361708,
+    "stage_cost": 0.04250913519398731,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 317.3772972717799
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.19467091216649154,
+    "stage_cost": 0.042509809990014635,
+    "mass_abs_error_kg": 0.11695295445779645,
+    "force_rms_N": 317.37845084288637
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.19469455885841644,
+    "stage_cost": 0.042515264189760926,
+    "mass_abs_error_kg": 0.11695295445779645,
+    "force_rms_N": 317.28486720885394
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.19573459678051872,
+    "stage_cost": 0.0430292073090637,
+    "mass_abs_error_kg": 0.14850972599898168,
+    "force_rms_N": 315.36625232276356
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.1953934612840873,
+    "stage_cost": 0.042747141974295945,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 316.6301617486477
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.1945863124138021,
+    "stage_cost": 0.04247586344929879,
+    "mass_abs_error_kg": 0.11695295445779645,
+    "force_rms_N": 317.95952571497213
+  },
+  {
+    "family": "multisine",
+    "mass": 300,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.19184277212336567,
+    "stage_cost": 0.041596811833083454,
+    "mass_abs_error_kg": 0.11695295445779645,
+    "force_rms_N": 318.8337646419919
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.748874397659656,
+    "stage_cost": 0.5687894440672234,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 491.4427495266153
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.15465483280351291,
+    "stage_cost": 0.028017671056215016,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 322.7874039339026
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.1539726112000127,
+    "stage_cost": 0.027751740980287515,
+    "mass_abs_error_kg": 0.1169529544578154,
+    "force_rms_N": 322.0434083132787
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.15395455211458522,
+    "stage_cost": 0.027739858938679824,
+    "mass_abs_error_kg": 0.1169529544578154,
+    "force_rms_N": 321.9931280686587
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.15562980637462595,
+    "stage_cost": 0.02833479600855655,
+    "mass_abs_error_kg": 0.19943936300364196,
+    "force_rms_N": 321.4120563648531
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.15385245954556193,
+    "stage_cost": 0.027648519292022628,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 321.68102759318685
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.1536452074866966,
+    "stage_cost": 0.02768524023063119,
+    "mass_abs_error_kg": 0.1169529544578154,
+    "force_rms_N": 322.1606889994149
+  },
+  {
+    "family": "multisine",
+    "mass": 420,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.15388840270858148,
+    "stage_cost": 0.02779725751371936,
+    "mass_abs_error_kg": 0.1169529544578154,
+    "force_rms_N": 322.12259044952947
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.6092298057949413,
+    "stage_cost": 0.3813957982456356,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 495.6910905813191
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.24423886777454404,
+    "stage_cost": 0.07566298148431129,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 263.4597568357951
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.24279982043622125,
+    "stage_cost": 0.07509737052705923,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 283.9839226405301
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.24251692320247295,
+    "stage_cost": 0.07526040638260803,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 286.5686293039337
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.24332671814768414,
+    "stage_cost": 0.0743223357383707,
+    "mass_abs_error_kg": 0.036213569011288416,
+    "force_rms_N": 263.006890020428
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.2467814359426789,
+    "stage_cost": 0.07556848282450894,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 263.47559272137227
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.24081438362945148,
+    "stage_cost": 0.07423572822579456,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 300.2267714369687
+  },
+  {
+    "family": "bump",
+    "mass": 200,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.2504059360139661,
+    "stage_cost": 0.0782278604754277,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 252.19888031816438
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.18720972312369255,
+    "stage_cost": 0.043368382087586026,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 254.19771320795954
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.1847527497291698,
+    "stage_cost": 0.042899209868831334,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 252.75397352080805
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.1847529208000895,
+    "stage_cost": 0.04289953944736985,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 252.7731680145971
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.18457935166296635,
+    "stage_cost": 0.042979939607594525,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 255.86270650992
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.18650041828736177,
+    "stage_cost": 0.043309214474900125,
+    "mass_abs_error_kg": 0.1464644684828357,
+    "force_rms_N": 250.56235442586112
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.18720972312369255,
+    "stage_cost": 0.043368382087586026,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 254.19771320795954
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.18355779245233564,
+    "stage_cost": 0.04246901799405831,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 259.69608446584044
+  },
+  {
+    "family": "bump",
+    "mass": 300,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.19002532800172034,
+    "stage_cost": 0.04473841165471363,
+    "mass_abs_error_kg": 0.15399728986515507,
+    "force_rms_N": 252.08488578858206
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.42766155077732515,
+    "stage_cost": 0.19254245987668894,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 498.9115166133601
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.13981889103899622,
+    "stage_cost": 0.02471619744706732,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 233.12620501396088
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.1401731609460627,
+    "stage_cost": 0.024677267428074873,
+    "mass_abs_error_kg": 0.15399728986517403,
+    "force_rms_N": 222.29827779751528
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.14005206686807659,
+    "stage_cost": 0.02471873972345852,
+    "mass_abs_error_kg": 0.15399728986517403,
+    "force_rms_N": 225.16041088806637
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.14105507035935727,
+    "stage_cost": 0.025057141677271844,
+    "mass_abs_error_kg": 0.196647713959324,
+    "force_rms_N": 239.77516925294893
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 0.14172608992459904,
+    "stage_cost": 0.024885492549078635,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 219.74346224907697
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.1394229759967508,
+    "stage_cost": 0.024518840155238003,
+    "mass_abs_error_kg": 0.15399728986517403,
+    "force_rms_N": 228.8835087682224
+  },
+  {
+    "family": "bump",
+    "mass": 420,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.1429812047416457,
+    "stage_cost": 0.0277495154866536,
+    "mass_abs_error_kg": 0.15399728986517403,
+    "force_rms_N": 365.6533749328153
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.242352891206538,
+    "stage_cost": 0.06565828739315589,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 500.0
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0047749265767272064,
+    "stage_cost": 0.0016391951208438252,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 226.55234607886237
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.006059217934069577,
+    "stage_cost": 0.002829799604599722,
+    "mass_abs_error_kg": 0.25428465519749466,
+    "force_rms_N": 310.505689189935
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.005822928547662721,
+    "stage_cost": 0.002740018848147783,
+    "mass_abs_error_kg": 0.25428465519749466,
+    "force_rms_N": 306.5608792898726
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.003922372337740461,
+    "stage_cost": 0.00020883488181828647,
+    "mass_abs_error_kg": 0.054482505968645005,
+    "force_rms_N": 78.53795002840953
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 8.067091876057623e-05,
+    "stage_cost": 5.624683988091902e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 4.643760710836321
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.006043658355010425,
+    "stage_cost": 0.0030500203782005005,
+    "mass_abs_error_kg": 0.25428465519749466,
+    "force_rms_N": 320.7258047303371
+  },
+  {
+    "family": "low",
+    "mass": 200,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.009956855795668606,
+    "stage_cost": 0.0027466306926026743,
+    "mass_abs_error_kg": 0.25428465519749466,
+    "force_rms_N": 309.2630390937945
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 7.578844013073485e-05,
+    "stage_cost": 5.175598341215526e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 4.47157289996051
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0037896344154038004,
+    "stage_cost": 0.001673879926211115,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 231.45833468928456
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.0037876422136865653,
+    "stage_cost": 0.0016741302371413777,
+    "mass_abs_error_kg": 0.25428465519748517,
+    "force_rms_N": 231.5217702737392
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.0035511339322213662,
+    "stage_cost": 0.0016298592208900092,
+    "mass_abs_error_kg": 0.25428465519748517,
+    "force_rms_N": 229.30704124502245
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.00584362916362268,
+    "stage_cost": 0.0002247373786611594,
+    "mass_abs_error_kg": 0.13868456672753418,
+    "force_rms_N": 80.26325910069866
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 7.578844013073485e-05,
+    "stage_cost": 5.175598341215526e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 4.47157289996051
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.0036567918500222535,
+    "stage_cost": 0.0017496180751241082,
+    "mass_abs_error_kg": 0.25428465519748517,
+    "force_rms_N": 236.47083277273723
+  },
+  {
+    "family": "low",
+    "mass": 300,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.008618966341419893,
+    "stage_cost": 0.002868984821031663,
+    "mass_abs_error_kg": 0.25428465519748517,
+    "force_rms_N": 317.8994989723329
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.16201790675824423,
+    "stage_cost": 0.0331957133848684,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 500.0
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0030955584601298283,
+    "stage_cost": 0.0016965019780196013,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 234.40701127044278
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.0026798149545074917,
+    "stage_cost": 0.0008463519515027465,
+    "mass_abs_error_kg": 0.2542846551974283,
+    "force_rms_N": 163.07023993714745
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.0025914143197570613,
+    "stage_cost": 0.0007714351015633796,
+    "mass_abs_error_kg": 0.2542846551974283,
+    "force_rms_N": 157.40265487873646
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.005599777895236846,
+    "stage_cost": 0.0002132789303989432,
+    "mass_abs_error_kg": 0.18489088003152765,
+    "force_rms_N": 77.48195643978515
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 7.324588334533203e-05,
+    "stage_cost": 4.4991538562198596e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 4.190737524845726
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.002693073692530256,
+    "stage_cost": 0.0008388518601105016,
+    "mass_abs_error_kg": 0.2542846551974283,
+    "force_rms_N": 163.43475909923865
+  },
+  {
+    "family": "low",
+    "mass": 420,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.00942879049131751,
+    "stage_cost": 0.0027774579725341705,
+    "mass_abs_error_kg": 0.2542846551974283,
+    "force_rms_N": 311.6166870105896
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.24149550632920155,
+    "stage_cost": 0.06524351939805449,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 500.0
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0013303556847769503,
+    "stage_cost": 0.00012258867246305076,
+    "mass_abs_error_kg": 100.0,
+    "force_rms_N": 62.71572874595402
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.0014971939010561027,
+    "stage_cost": 0.00030337870476665756,
+    "mass_abs_error_kg": 0.05064390302683819,
+    "force_rms_N": 98.49809247329468
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.0010474205687985188,
+    "stage_cost": 0.00014612660275532664,
+    "mass_abs_error_kg": 0.05064390302683819,
+    "force_rms_N": 68.8994629201626
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.0031398540943868834,
+    "stage_cost": 0.00011796863560757512,
+    "mass_abs_error_kg": 0.04109152187902357,
+    "force_rms_N": 61.64837032193767
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 5.2626865373690594e-05,
+    "stage_cost": 3.236935348812073e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 3.4068772899629725
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.0014845513966935304,
+    "stage_cost": 0.000306589041989735,
+    "mass_abs_error_kg": 0.05064390302683819,
+    "force_rms_N": 98.26224977809096
+  },
+  {
+    "family": "flat",
+    "mass": 200,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.0029049266743351927,
+    "stage_cost": 0.0006964230294417038,
+    "mass_abs_error_kg": 0.05064390302683819,
+    "force_rms_N": 105.53520545492448
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 4.881993338996452e-05,
+    "stage_cost": 2.7016640364778567e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 3.1090086481168018
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0010272613691346597,
+    "stage_cost": 0.00013399397858005857,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 65.8070966284592
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.0010273236941220232,
+    "stage_cost": 0.0001340293871192606,
+    "mass_abs_error_kg": 0.05064390302686661,
+    "force_rms_N": 65.81196127349365
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.0007228490751132103,
+    "stage_cost": 6.499731588863594e-05,
+    "mass_abs_error_kg": 0.05064390302686661,
+    "force_rms_N": 46.0307591442382
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.005261238062690034,
+    "stage_cost": 6.861761192324425e-05,
+    "mass_abs_error_kg": 0.12474105570427906,
+    "force_rms_N": 36.236319535820094
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 4.881993338996452e-05,
+    "stage_cost": 2.7016640364778567e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 3.1090086481168018
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.0010119001538054964,
+    "stage_cost": 0.00013637515871357914,
+    "mass_abs_error_kg": 0.05064390302686661,
+    "force_rms_N": 65.44608975206397
+  },
+  {
+    "family": "flat",
+    "mass": 300,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.0035735168928200446,
+    "stage_cost": 0.0013311596689245375,
+    "mass_abs_error_kg": 0.05064390302686661,
+    "force_rms_N": 207.2361473250131
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "nominal",
+    "n": 3,
+    "acc_rms": 0.16185289875832262,
+    "stage_cost": 0.033141824251460984,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 500.0
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "reference_only",
+    "n": 3,
+    "acc_rms": 0.0008296439103926945,
+    "stage_cost": 0.00014072346308616998,
+    "mass_abs_error_kg": 120.0,
+    "force_rms_N": 67.61164183852416
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "static",
+    "n": 3,
+    "acc_rms": 0.0007605470419415868,
+    "stage_cost": 6.428137394568668e-05,
+    "mass_abs_error_kg": 0.05064390302682872,
+    "force_rms_N": 45.70181008365174
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "static_theory",
+    "n": 3,
+    "acc_rms": 0.0005343784544052169,
+    "stage_cost": 3.170205872137322e-05,
+    "mass_abs_error_kg": 0.05064390302682872,
+    "force_rms_N": 32.104455112274
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "continuous",
+    "n": 3,
+    "acc_rms": 0.0050593872892758,
+    "stage_cost": 5.9761232534404444e-05,
+    "mass_abs_error_kg": 0.16566387576577632,
+    "force_rms_N": 32.39255860761305
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "oracle",
+    "n": 3,
+    "acc_rms": 4.415685334472547e-05,
+    "stage_cost": 1.972848150234573e-07,
+    "mass_abs_error_kg": 0.0,
+    "force_rms_N": 2.6530031637293923
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "mpc_static",
+    "n": 3,
+    "acc_rms": 0.0007444152492992365,
+    "stage_cost": 6.521937001778648e-05,
+    "mass_abs_error_kg": 0.05064390302682872,
+    "force_rms_N": 45.180594766585024
+  },
+  {
+    "family": "flat",
+    "mass": 420,
+    "method": "baseline_static",
+    "n": 3,
+    "acc_rms": 0.003228029113174297,
+    "stage_cost": 0.0007006112303217368,
+    "mass_abs_error_kg": 0.05064390302682872,
+    "force_rms_N": 127.14246114848292
+  }
+]

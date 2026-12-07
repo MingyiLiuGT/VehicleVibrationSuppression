@@ -1,0 +1,44 @@
+{
+  "families": [
+    "sine",
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "masses_kg": [
+    200,
+    270,
+    300,
+    330,
+    420
+  ],
+  "methods": [
+    "nominal",
+    "parked_nominal",
+    "parked",
+    "continuous",
+    "oracle",
+    "mpc_parked",
+    "baseline_parked",
+    "static_theory"
+  ],
+  "policy_sha256": "e765442b6a4f3ca87c67f5a88bfdfccc925904088a31bcf7d42f30679daac338",
+  "calibration_samples": 100,
+  "calibration_duration_s": 1.0,
+  "calibration_noise": {
+    "body_channel_mm": 0.5,
+    "wheel_channel_mm": 0.1,
+    "force_N": 2.0
+  },
+  "dynamic_acceleration_noise": 0.05,
+  "force_limit_N": 500.0,
+  "reference": "Vibration displacements are measured relative to the settled pre-drive state. Their coordinate origin is reset at standstill; the noisy static deflection channel is used for mass estimation, not for re-offsetting the vibration-state feedback.",
+  "feedback": "Original exact vibration-state feedback assumption. Persistent position offsets are shared by the recorded origin and subsequent observations. Calibration-channel uncertainty is tested separately.",
+  "output_correction": "Subtract the final NN zero-input output at each mass head before interpolation/projection. No learned weights are retrained.",
+  "initial_state": "Every method starts from the same true physical settled position at the actual load and current road height.",
+  "timing": "Parked mass and reference are held; continuous RLS starts from the same estimate/covariance and updates its model-based equilibrium as in the previous implementation.",
+  "evaluation": "Entire driving record; measured profiles exclude their existing 2 s run-in. All six families and all five masses retained.",
+  "selection": "Protocol frozen after synthetic development; no final road selects a method or loss weight."
+}

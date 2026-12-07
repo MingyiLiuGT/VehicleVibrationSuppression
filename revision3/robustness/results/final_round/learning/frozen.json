@@ -1,0 +1,25 @@
+{
+  "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "validation": {
+    "paired": {
+      "action_rmse_N": 2.767120057723306,
+      "difference_rmse_N": 1.0180879352537293,
+      "raw_rmse_N": 3.091056232750246
+    },
+    "low": {
+      "action_rmse_N": 0.9328066436505792,
+      "difference_rmse_N": 0.27776452738373164,
+      "raw_rmse_N": 0.9433182421134287
+    },
+    "high": {
+      "action_rmse_N": 0.5374794979448416,
+      "difference_rmse_N": 0.06141175870699823,
+      "raw_rmse_N": 0.5374794979448416
+    }
+  },
+  "test": {
+    "action_rmse_N": 2.724063890112793,
+    "difference_rmse_N": 1.0200700909945197,
+    "raw_rmse_N": 3.1236721752295953
+  }
+}

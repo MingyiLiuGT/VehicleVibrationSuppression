@@ -1,0 +1,18 @@
+{
+  "weight": 0,
+  "seconds": 693.9655152499909,
+  "sha256": "12274b7ec434007d01f2aa9e0f2bcb3d8b339cb06cc481e5914a7c15fade3b3e",
+  "parameters": 21249,
+  "paired_validation": {
+    "action_rmse_N": 2.677635617319834,
+    "difference_rmse_N": 1.4274820265164432
+  },
+  "low_validation": {
+    "action_rmse_N": 0.7760322573442937,
+    "difference_rmse_N": 0.36915420790911146
+  },
+  "high_validation": {
+    "action_rmse_N": 0.38507632538748887,
+    "difference_rmse_N": 0.12073197146626036
+  }
+}

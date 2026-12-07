@@ -1,0 +1,17 @@
+{
+  "source": "The preceding complete switched-load protocol, with the same final NN and the common equilibrium output correction.",
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "mass_switches": [
+    200,
+    420
+  ],
+  "modes": [
+    "fixed",
+    "adaptive",
+    "oracle",
+    "reference_only",
+    "adaptive_reference_only"
+  ],
+  "plant": "Nominal-coordinate physical gravity and inertial-only cases kept separate.",
+  "initialization": "No stationary calibration available; RLS starts at 300 kg and covariance 100 exactly as before."
+}

@@ -1,0 +1,97 @@
+{
+  "learning_selection_sha256": "87fbbbe7f5a148144df47d75d6950aff35accf6c9c8c24fabf19e11192ce53fe",
+  "path": "revision3/robustness/results/nominal1.npz",
+  "methods": {
+    "old_direct": [
+      "revision3/load_study/results/wheelhop/policy_final.npz",
+      "original",
+      "NN"
+    ],
+    "new_direct": [
+      "revision3/robustness/results/nominal1.npz",
+      "original",
+      "NN"
+    ],
+    "new_observer": [
+      "revision3/robustness/results/nominal1.npz",
+      "kalman",
+      "NN"
+    ],
+    "mpc_direct": [
+      "revision3/robustness/results/nominal1.npz",
+      "original",
+      "MPC"
+    ],
+    "mpc_observer": [
+      "revision3/robustness/results/nominal1.npz",
+      "kalman",
+      "MPC"
+    ]
+  },
+  "conditions": [
+    [
+      "exact",
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_plus",
+      0.2,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "reference_minus",
+      -0.2,
+      0.001,
+      0.0,
+      1.0
+    ],
+    [
+      "mass_plus",
+      0.2,
+      0.001,
+      2.0,
+      1.0
+    ],
+    [
+      "mass_minus",
+      0.2,
+      0.001,
+      -2.0,
+      1.0
+    ],
+    [
+      "spring_plus",
+      0.2,
+      0.001,
+      0.0,
+      1.05
+    ],
+    [
+      "spring_minus",
+      0.2,
+      0.001,
+      0.0,
+      0.95
+    ]
+  ],
+  "masses": [
+    255,
+    345
+  ],
+  "families": [
+    "sine",
+    "multisine",
+    "bump",
+    "measured",
+    "low",
+    "flat"
+  ],
+  "scope": "Exact and positive reference-error conditions use every road family. Sign and model-uncertainty tests use every measured, low and flat road. Full records retained; measured metrics exclude the existing 2 s run-in.",
+  "observer": "Held-load velocity-innovation predictor, steady-state Kalman gain. Process acceleration scales 0.05 and 0.2 m/s2, velocity scale 0.001 m/s; no test tuning.",
+  "initialization": "Stored reference enters the initial vibration state. Observer uses only road, applied force and noisy velocities after initialization. Same velocity measurements enter direct feedback."
+}

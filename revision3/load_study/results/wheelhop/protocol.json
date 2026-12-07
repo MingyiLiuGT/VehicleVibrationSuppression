@@ -1,0 +1,69 @@
+{
+  "train_ids": [
+    47000,
+    47001,
+    47002,
+    47003,
+    47004,
+    47005,
+    47006,
+    47007,
+    47008,
+    47009,
+    47010,
+    47011,
+    47012,
+    47013,
+    47014,
+    47015,
+    47016,
+    47017,
+    47018,
+    47019,
+    47020,
+    47021,
+    47022,
+    47023,
+    47024,
+    47025,
+    47026,
+    47027,
+    47028,
+    47029,
+    47030,
+    47031
+  ],
+  "validation_ids": [
+    48000,
+    48001,
+    48002,
+    48003,
+    48004,
+    48005,
+    48006,
+    48007
+  ],
+  "motivation": "The original expanded training ends at 8 Hz, below the approximately 11.8 Hz wheel-hop frequency of the stated plant.",
+  "frequencies_hz": [
+    0.15,
+    20
+  ],
+  "components": 24,
+  "amplitude_spectrum": "1/f",
+  "road_rms_m": [
+    0.0005,
+    0.008
+  ],
+  "selection": "No measured roads. Final 300-epoch checkpoint. Require at least 10% new synthetic validation action-RMSE improvement, no more than 5% deterioration on either original validation split, and no more than 1% higher mean cost on the earlier 36000-series development roads.",
+  "loss_weights": [
+    0,
+    1,
+    25
+  ],
+  "fine_tuning_epochs": 300,
+  "learning_rate": [
+    3e-05,
+    9e-06
+  ],
+  "reuse": "All previous weights and data retained. Identical added data/order/schedule for loss variants; only their inherited loss weight differs."
+}

@@ -1,0 +1,22 @@
+{
+  "selected": "final",
+  "policy_path": "revision3/load_study/results/wheelhop/policy_final.npz",
+  "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "development_mean_cost": {
+    "final": 0.04830811259577119,
+    "input25": 0.04840864819735779
+  },
+  "family_cost_ratios": {
+    "sine": 1.000860460046678,
+    "multisine": 1.0004204272728898,
+    "bump": 1.0037916154220015,
+    "low": 0.9994580169692155
+  },
+  "validation_action_ratios": {
+    "paired_validation": 1.0598741997599435,
+    "low_validation": 1.078335375755206,
+    "high_validation": 0.8715499587056378
+  },
+  "criterion": "At least 1% mean development-cost improvement over the frozen final NN, no road-family cost deterioration greater than 3%, and no more than 2% action-RMSE degradation on any existing validation split. Otherwise preserve current final NN.",
+  "final_tests_used": false
+}

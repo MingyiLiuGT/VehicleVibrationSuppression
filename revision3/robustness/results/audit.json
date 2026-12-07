@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "files": 250,
+  "trajectories": 14764,
+  "maximum_errors": {
+    "dynamics": 4.440892098500626e-16,
+    "acceleration": 0.0,
+    "applied_force": 0.0,
+    "neural_raw": 6.252776074688882e-13,
+    "observer_step": 4.441163149043748e-16,
+    "observer_initial": 0.0
+  },
+  "min_contact_ratio": 0.20163907764244254,
+  "max_applied_force": 500.0,
+  "public_interface_replay_samples": 7200,
+  "policy_sha256": "d635c1a01b64e590436790906708654ca0e5366c1bf39824e234a3caf29d199f"
+}

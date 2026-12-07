@@ -1,0 +1,159 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "osqp": "1.1.3",
+  "threads": [],
+  "calls": 5000,
+  "warmup_per_path_per_sequence": 100,
+  "methods": {
+    "NN_fixed": {
+      "preprocess_ms": {
+        "mean": 0.007652972,
+        "sd": 0.004042439729545686,
+        "p95": 0.009542,
+        "max": 0.115792
+      },
+      "model_update_ms": {
+        "mean": 0.00011693880000000001,
+        "sd": 0.0001284766870151207,
+        "p95": 0.000167,
+        "max": 0.008541
+      },
+      "solve_ms": {
+        "mean": 0.0164581076,
+        "sd": 0.0084206002299877,
+        "p95": 0.020666050000000002,
+        "max": 0.397125
+      },
+      "total_ms": {
+        "mean": 0.0242280184,
+        "sd": 0.01116349751050247,
+        "p95": 0.030294050000000006,
+        "max": 0.433
+      }
+    },
+    "NN_adaptive": {
+      "preprocess_ms": {
+        "mean": 0.015914594,
+        "sd": 0.007674526368223599,
+        "p95": 0.018375,
+        "max": 0.339333
+      },
+      "model_update_ms": {
+        "mean": 0.0001251294,
+        "sd": 0.0002923593266013762,
+        "p95": 0.000167,
+        "max": 0.0155
+      },
+      "solve_ms": {
+        "mean": 0.0144377118,
+        "sd": 0.006260894068170082,
+        "p95": 0.01679405000000001,
+        "max": 0.163875
+      },
+      "total_ms": {
+        "mean": 0.030477435200000003,
+        "sd": 0.011729717740877532,
+        "p95": 0.0356271,
+        "max": 0.390541
+      }
+    },
+    "MPC_fixed": {
+      "preprocess_ms": {
+        "mean": 0.0074816804,
+        "sd": 0.005570195185012431,
+        "p95": 0.008208,
+        "max": 0.32125
+      },
+      "model_update_ms": {
+        "mean": 0.0002716716,
+        "sd": 8.574133232376163e-05,
+        "p95": 0.000334,
+        "max": 0.001709
+      },
+      "solve_ms": {
+        "mean": 0.0477327764,
+        "sd": 0.019084783995246896,
+        "p95": 0.07404615,
+        "max": 0.506958
+      },
+      "total_ms": {
+        "mean": 0.05548612840000001,
+        "sd": 0.02138980540930195,
+        "p95": 0.0835142500000002,
+        "max": 0.544
+      }
+    },
+    "MPC_rebuild": {
+      "preprocess_ms": {
+        "mean": 0.013453431999999998,
+        "sd": 0.02343824308390772,
+        "p95": 0.01591605,
+        "max": 1.55225
+      },
+      "model_update_ms": {
+        "mean": 0.2727375266,
+        "sd": 0.15151394474645502,
+        "p95": 0.38227915000000007,
+        "max": 2.497375
+      },
+      "solve_ms": {
+        "mean": 0.0725160574,
+        "sd": 0.0461545919715007,
+        "p95": 0.10996105,
+        "max": 1.74225
+      },
+      "total_ms": {
+        "mean": 0.35870701600000005,
+        "sd": 0.17910329367795388,
+        "p95": 0.48584345000000007,
+        "max": 3.199833
+      }
+    },
+    "MPC_reuse": {
+      "preprocess_ms": {
+        "mean": 0.015187517800000001,
+        "sd": 0.006694445794849876,
+        "p95": 0.018877050000000006,
+        "max": 0.128792
+      },
+      "model_update_ms": {
+        "mean": 0.11705141020000001,
+        "sd": 0.05973508288594412,
+        "p95": 0.15064375000000008,
+        "max": 1.188625
+      },
+      "solve_ms": {
+        "mean": 0.051816538200000005,
+        "sd": 0.021676466813141875,
+        "p95": 0.09467320000000003,
+        "max": 0.326292
+      },
+      "total_ms": {
+        "mean": 0.1840554662,
+        "sd": 0.0718169809209617,
+        "p95": 0.24829730000000003,
+        "max": 1.491792
+      }
+    }
+  },
+  "equivalence": {
+    "nn_replay_error": 4.547473508864641e-13,
+    "mpc_action_error": 0.0002919238865644047,
+    "reuse_residual": 1.510499250123587e-06,
+    "objective_error": 2.65324561610214e-06
+  },
+  "scope": "Identical recorded states, forces, noise and chronological RLS. Includes preview, RLS, estimated-equilibrium transformation, exact discretization, vectorized condensation, Hessian update/refactorization, solve and force projection. Rebuild and reuse use identical matrix builder. No precomputed mass grid, mass rounding or update skipping. OSQP automatic primal/dual warm start retained in reuse. Initialization excluded; garbage collector disabled. Sensor acquisition and physical actuation excluded.",
+  "sources": [
+    {
+      "path": "revision3/physics.py",
+      "sha256": "2e06b73a304206a68f0bd2834326602c5902cdf5ce90a73809a3abff28000d8a"
+    },
+    {
+      "path": "revision3/benchmark.py",
+      "sha256": "d470e59e5bee0f73207318bd5601780ca1ee4e3a310e2b3f56426effbc3c5a2b"
+    }
+  ]
+}

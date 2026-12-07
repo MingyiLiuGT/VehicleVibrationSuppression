@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "cases": 100,
+  "errors": {
+    "equilibrium": 9.094947017729282e-13,
+    "coordinate_reset": 4.440892098500626e-16,
+    "continuous_step": 2.6501023597802487e-12,
+    "static_mass": 2.8421709430404007e-13,
+    "specialization": 5.968558980384842e-13,
+    "zero_force": 1.9727433253720663e-13,
+    "contact_balance": 1.8189894035458565e-12
+  },
+  "reset_information": "Only observed stationary position and current road datum define the driving coordinate origin; true mass is not used to construct this controller input.",
+  "calibration_information": "Noisy static force/deflection samples supply the mass input. They do not redefine the vibration-state origin.",
+  "assumptions": "The original exact vibration-state feedback assumption is retained; calibration-channel noise and constant position offsets are separately represented.",
+  "train_validation_test_separation": true,
+  "zero_equilibrium_mpc_force_N": 0.0
+}

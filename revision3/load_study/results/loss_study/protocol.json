@@ -1,0 +1,22 @@
+{
+  "weights": [
+    0,
+    1,
+    25
+  ],
+  "reused_weights": [
+    0,
+    25
+  ],
+  "new_weight": 1,
+  "motivation": "A unit difference penalty tests a balanced absolute/contrast objective between the existing endpoints.",
+  "stages": [
+    1100,
+    800
+  ],
+  "initialization": "Identical original 300 kg baseline; final epoch of each stage.",
+  "selection": "Retain the deployed network unless the candidate reduces mean normalized development-road stage cost by at least 1% and does not increase either original or expanded validation action RMSE. Final tests are not used for selection.",
+  "development_roads": "The synthetic 36000-series pilot; true-mass inputs; identical physical initial states.",
+  "original_data_sha256": "875e8033e93d4338fe54fc085fc79bd10c67b7f5f7f18213224716494d25c6d5",
+  "expanded_data_sha256": "bfb3ce8b115b216915436e4d238d59c1e27a02cc0d4bb02a786e390e0e57496b"
+}

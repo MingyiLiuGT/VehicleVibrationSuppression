@@ -1,0 +1,168 @@
+{
+  "selected": "retained",
+  "policy_path": "revision3/load_study/results/wheelhop/policy_final.npz",
+  "policy_sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c",
+  "numerical_screen_candidate": "residual2",
+  "decision_before_confirmation_analysis": true,
+  "decision_time_utc": "2026-12-04T11:45:25.202803+00:00",
+  "basis": "The rank-two candidate passes numerical noninferiority on development roads but changes mean stage cost by only -0.0271%, raises wideband cost by 0.470%, and does not reduce the 34-128-128-1 held-load graph. Its SVD mass basis and separate fitting stage add a representation without a meaningful closed-loop or deployment advantage. Keep one mass-conditioned NN using the existing nodal representation, express its common action and mass correction algebraically, and retain all alternatives as ablations.",
+  "validation_evidence": {
+    "retained": {
+      "development_cost_ratio": 1.0,
+      "family_cost_ratios": {
+        "sine": 1.0,
+        "multisine": 1.0,
+        "bump": 1.0,
+        "wideband": 1.0,
+        "low": 1.0
+      },
+      "validation_action_ratios": {
+        "paired": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "accepted": false,
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.767120057723306,
+          "difference_rmse_N": 1.0180879352537293
+        },
+        "low": {
+          "action_rmse_N": 0.9328066436505792,
+          "difference_rmse_N": 0.27776452738373164
+        },
+        "high": {
+          "action_rmse_N": 0.5374794979448416,
+          "difference_rmse_N": 0.06141175870699823
+        }
+      },
+      "sha256": "1afed42b69adb8106bf2d5dacce977ff8f6d7544b42d206b762d8e65d537617c"
+    },
+    "input25": {
+      "development_cost_ratio": 0.9990897025343203,
+      "family_cost_ratios": {
+        "sine": 0.9975192022393696,
+        "multisine": 1.003049425736148,
+        "bump": 0.9964060780278384,
+        "wideband": 0.9995106589350071,
+        "low": 1.0014398522891177
+      },
+      "validation_action_ratios": {
+        "paired": 1.0598741997599435,
+        "low": 1.078335375755206,
+        "high": 0.8715499587056378
+      },
+      "accepted": false,
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.9327991568191774,
+          "difference_rmse_N": 1.1553641019234835
+        },
+        "low": {
+          "action_rmse_N": 1.0058784025879,
+          "difference_rmse_N": 0.30991327043201855
+        },
+        "high": {
+          "action_rmse_N": 0.46844023423895365,
+          "difference_rmse_N": 0.07090066964158807
+        }
+      },
+      "sha256": "336ccb408db95a47326a67a1e1874b1a5a4f136c2434551ad7e73f609487ea1f"
+    },
+    "residual2_initial": {
+      "development_cost_ratio": 0.9996631537784949,
+      "family_cost_ratios": {
+        "sine": 1.0000712974777948,
+        "multisine": 0.9999056652396007,
+        "bump": 0.9994842296418412,
+        "wideband": 1.0004684537640411,
+        "low": 1.0000089465940782
+      },
+      "validation_action_ratios": {
+        "paired": 0.9999127005197899,
+        "low": 1.0002459118304508,
+        "high": 0.9999334302639814
+      },
+      "accepted": true,
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.766878489580588,
+          "difference_rmse_N": 1.0206383803882273
+        },
+        "low": {
+          "action_rmse_N": 0.933036031839776,
+          "difference_rmse_N": 0.27846135272563155
+        },
+        "high": {
+          "action_rmse_N": 0.537443718076548,
+          "difference_rmse_N": 0.06291118886063674
+        }
+      },
+      "sha256": "582856a354001f07a968111a2594640a6cadb8eeccd9b10c18e2272c801dd66a"
+    },
+    "residual2": {
+      "development_cost_ratio": 0.9997289126583064,
+      "family_cost_ratios": {
+        "sine": 0.997503114702965,
+        "multisine": 0.9998250890566991,
+        "bump": 0.9997171485350076,
+        "wideband": 1.0046992538488857,
+        "low": 0.9995893954525757
+      },
+      "validation_action_ratios": {
+        "paired": 0.9965845173995026,
+        "low": 0.9978063132464486,
+        "high": 0.7736610113507937
+      },
+      "accepted": true,
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.7576690073126646,
+          "difference_rmse_N": 1.0216221745952998
+        },
+        "low": {
+          "action_rmse_N": 0.9307603580727782,
+          "difference_rmse_N": 0.27673981299520206
+        },
+        "high": {
+          "action_rmse_N": 0.415826931960323,
+          "difference_rmse_N": 0.05904604161134876
+        }
+      },
+      "sha256": "ce7245a51e9cb216b583004d029a79f4e969bf20f931d070c8ec4f779158f41b"
+    },
+    "residual7": {
+      "development_cost_ratio": 0.9998182406879615,
+      "family_cost_ratios": {
+        "sine": 0.997557444452658,
+        "multisine": 0.9998053056128807,
+        "bump": 0.9998821283640822,
+        "wideband": 1.005131566762581,
+        "low": 0.9996816597902533
+      },
+      "validation_action_ratios": {
+        "paired": 0.9967234512252959,
+        "low": 0.9989274795157308,
+        "high": 0.7735513419213885
+      },
+      "accepted": false,
+      "validation": {
+        "paired": {
+          "action_rmse_N": 2.7580534538887136,
+          "difference_rmse_N": 1.020874981190963
+        },
+        "low": {
+          "action_rmse_N": 0.9318061894174016,
+          "difference_rmse_N": 0.2760014561245947
+        },
+        "high": {
+          "action_rmse_N": 0.4157679868904664,
+          "difference_rmse_N": 0.0574579298285457
+        }
+      },
+      "sha256": "0ff2ee2988d2da8352d1d9ccb47e5072de6fa86375a0e1098ee676b158ffbc07"
+    }
+  },
+  "selection_sha256": "8e4d2dac39370991cf1e6c66a1286d5bcd327b28c9d738784cf51229add1c90e",
+  "confirmation_role": "After this deployment decision, confirm all trained candidates on the complete existing held-out road benchmark; no candidate or checkpoint is retuned."
+}
